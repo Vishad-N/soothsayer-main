@@ -1,0 +1,371 @@
+/* Styles for this page only: every selector is limited to .p-bespoke-ai without adding specificity. */
+:where(.p-bespoke-ai) .h-bespoke {
+  padding-bottom: 56px;
+}
+:where(.p-bespoke-ai) .hb-top {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 30px 56px;
+  align-items: end;
+  margin-bottom: 44px;
+  padding-top: 24px;
+}
+:where(.p-bespoke-ai) .hb-top h1 {
+  font-size: clamp(38px,5vw,72px);
+}
+:where(.p-bespoke-ai) .hb-top .lede {
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+:where(.p-bespoke-ai) .pipe {
+  background: #fff;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 40px 70px -50px rgba(35,31,32,.55);
+}
+:where(.p-bespoke-ai) .pipe-view {
+  height: clamp(220px,28vw,330px);
+  background: var(--deep);
+}
+:where(.p-bespoke-ai) .pipe-view canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+:where(.p-bespoke-ai) .pipe-steps {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+}
+:where(.p-bespoke-ai) .pipe-steps button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: 0;
+  border-bottom: 4px solid var(--mist);
+  padding: 18px 22px;
+  font-weight: 700;
+  font-size: 17px;
+  text-align: left;
+}
+:where(.p-bespoke-ai) .pipe-steps b {
+  font: 600 15px var(--display);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--mist);
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: .3s;
+}
+:where(.p-bespoke-ai) .pipe-steps [aria-selected=true] {
+  border-color: var(--sky);
+}
+:where(.p-bespoke-ai) .pipe-steps [aria-selected=true] b {
+  background: var(--sky);
+}
+:where(.p-bespoke-ai) .pipe-text {
+  padding: 22px 24px 26px;
+  min-height: 112px;
+}
+:where(.p-bespoke-ai) .st {
+  display: none;
+}
+:where(.p-bespoke-ai) .st.on {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 12px 40px;
+}
+:where(.p-bespoke-ai) .st p {
+  margin: 0;
+}
+:where(.p-bespoke-ai) .out span {
+  display: block;
+  font-size: 14.5px;
+}
+:where(.p-bespoke-ai) .pipe-text .out {
+  font: 600 21px/1.25 var(--display);
+  color: var(--text);
+}
+:where(.p-bespoke-ai) .out span {
+  font: 600 14.5px var(--body);
+  color: var(--muted);
+}
+@media (max-width:860px) {
+  :where(.p-bespoke-ai) .hb-top {
+    grid-template-columns: 1fr;
+  }
+  :where(.p-bespoke-ai) .pipe-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+  :where(.p-bespoke-ai) .pipe-steps button {
+    font-size: 15px;
+    padding: 14px;
+  }
+  :where(.p-bespoke-ai) .st.on {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-bespoke-ai) .capwrap {
+  display: grid;
+  grid-template-columns: 220px minmax(0,1fr);
+  gap: 56px;
+}
+:where(.p-bespoke-ai) .capnav {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  display: grid;
+  border-left: 2px solid var(--line);
+}
+:where(.p-bespoke-ai) .capnav a {
+  text-decoration: none;
+  padding: 9px 18px;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--muted);
+  border-left: 4px solid transparent;
+  margin-left: -3px;
+}
+:where(.p-bespoke-ai) .capnav a.on {
+  color: var(--text);
+  border-color: var(--sky);
+}
+:where(.p-bespoke-ai) .cap {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 44px;
+  padding: 56px 0;
+  border-top: 2px solid var(--ink);
+  align-items: start;
+}
+:where(.p-bespoke-ai) .cap:first-child {
+  padding-top: 36px;
+}
+:where(.p-bespoke-ai) .cap figure {
+  margin: 0;
+  border-radius: 22px;
+  background: var(--mist);
+  padding: 12px;
+}
+:where(.p-bespoke-ai) .cap:nth-child(even) figure {
+  order: 2;
+  background: var(--ink);
+}
+:where(.p-bespoke-ai) .cap:nth-child(even) {
+  grid-template-columns: 6fr 5fr;
+}
+:where(.p-bespoke-ai) .cap h3 {
+  font-size: clamp(26px,2.6vw,36px);
+  margin-bottom: 12px;
+}
+:where(.p-bespoke-ai) .cap .big {
+  font-size: 19px;
+}
+:where(.p-bespoke-ai) .uses {
+  margin: 20px 0;
+}
+:where(.p-bespoke-ai) .uses li {
+  position: relative;
+  padding: 5px 0 5px 26px;
+  font-weight: 600;
+}
+:where(.p-bespoke-ai) .uses li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--sky);
+}
+:where(.p-bespoke-ai) .cap .rows a span {
+  font-size: 16px;
+}
+:where(.p-bespoke-ai) .cap .rows a {
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+:where(.p-bespoke-ai) .more {
+  font-weight: 700;
+  color: var(--steel);
+}
+:where(.p-bespoke-ai) .cap .rows {
+  margin-bottom: 18px;
+}
+:where(.p-bespoke-ai) .mini {
+  width: 100%;
+}
+:where(.p-bespoke-ai) .mini .hi {
+  fill: var(--sky);
+}
+:where(.p-bespoke-ai) .mini .md {
+  fill: var(--steel);
+}
+:where(.p-bespoke-ai) .mini .lo {
+  fill: rgba(56,98,126,.24);
+}
+:where(.p-bespoke-ai) .mini .ink {
+  fill: var(--text);
+}
+:where(.p-bespoke-ai) .mini .ln {
+  fill: none;
+  stroke: var(--sky);
+  stroke-width: 3.5;
+}
+:where(.p-bespoke-ai) .mini .ln2 {
+  fill: none;
+  stroke: var(--steel);
+  stroke-width: 3;
+}
+:where(.p-bespoke-ai) .mini .ct {
+  fill: none;
+  stroke: var(--steel);
+  stroke-width: 1.6;
+  opacity: .6;
+}
+:where(.p-bespoke-ai) .mini .band {
+  fill: rgba(170,222,239,.45);
+}
+:where(.p-bespoke-ai) .mini .dash {
+  stroke-dasharray: 7 7;
+}
+:where(.p-bespoke-ai) .cap:nth-child(even) .mini .md {
+  fill: #6093B1;
+}
+:where(.p-bespoke-ai) .cap:nth-child(even) .mini .lo {
+  fill: rgba(152,192,219,.32);
+}
+:where(.p-bespoke-ai) .cap:nth-child(even) .mini .ln2,
+:where(.p-bespoke-ai) .cap:nth-child(even) .mini .ct {
+  stroke: #6093B1;
+}
+:where(.p-bespoke-ai) .cap:nth-child(even) .mini .ink {
+  fill: #fff;
+}
+@media (max-width:1000px) {
+  :where(.p-bespoke-ai) .capwrap {
+    grid-template-columns: 1fr;
+  }
+  :where(.p-bespoke-ai) .capnav {
+    display: none;
+  }
+}
+@media (max-width:700px) {
+  :where(.p-bespoke-ai) .cap,
+  :where(.p-bespoke-ai) .cap:nth-child(even) {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  :where(.p-bespoke-ai) .cap:nth-child(even) figure {
+    order: 0;
+  }
+}
+:where(.p-bespoke-ai) .layers {
+  display: grid;
+  gap: 10px;
+}
+:where(.p-bespoke-ai) .layers>div {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  align-items: center;
+  padding: 24px 30px;
+  border-radius: 16px;
+  background: rgba(152,192,219,.14);
+  border: 1px solid var(--line-d);
+  margin: 0 calc(var(--i)*30px);
+  translate: 0 calc(var(--i)*-14px);
+  opacity: .3;
+  transition: translate .8s var(--spring),opacity .5s;
+  transition-delay: calc(var(--i)*70ms);
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(1) {
+  --i: 4;
+  background: var(--sky);
+  color: var(--text);
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(1) p {
+  color: var(--text);
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(2) {
+  --i: 3;
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(3) {
+  --i: 2;
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(4) {
+  --i: 1;
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(5) {
+  --i: 0;
+  background: var(--steel);
+}
+:where(.p-bespoke-ai) .layers>div:nth-child(5) p {
+  color: #fff;
+}
+:where(.p-bespoke-ai) .layers.seen>div {
+  translate: 0 0;
+  opacity: 1;
+}
+:where(.p-bespoke-ai) .layers p {
+  margin: 0;
+}
+@media (max-width:700px) {
+  :where(.p-bespoke-ai) .layers>div {
+    grid-template-columns: 1fr;
+    margin: 0 calc(var(--i)*6px);
+    gap: 6px;
+    padding: 20px;
+  }
+}
+:where(.p-bespoke-ai) .trio {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 48px;
+}
+:where(.p-bespoke-ai) .trio svg {
+  width: 104px;
+  margin-bottom: 22px;
+}
+:where(.p-bespoke-ai) .trio h3 {
+  margin-bottom: 10px;
+}
+@media (max-width:760px) {
+  :where(.p-bespoke-ai) .trio {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-bespoke-ai) .h-bespoke {
+  color: #fff;
+}
+:where(.p-bespoke-ai) .h-bespoke .hb-top {
+  grid-template-columns: minmax(0,620px);
+  margin-bottom: 56px;
+}
+:where(.p-bespoke-ai) .h-bespoke .hb-top .lede {
+  color: var(--muted-d);
+}
+:where(.p-bespoke-ai) .h-bespoke .pipe {
+  color: var(--text);
+}
+:where(.p-bespoke-ai) .h-bespoke .pipe p {
+  color: var(--muted);
+}
+
+/* ---------- micro-labels: JetBrains Mono ---------- */
+:where(.p-bespoke-ai) .pipe-steps b {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+:where(.p-bespoke-ai) .out span,
+:where(.p-bespoke-ai) .pipe-text .out span {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}

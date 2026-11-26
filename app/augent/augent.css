@@ -1,0 +1,499 @@
+/* Styles for this page only: every selector is limited to .p-augent without adding specificity. */
+:where(.p-augent) .h-aug {
+  color: #fff;
+  padding-bottom: 36px;
+  text-align: center;
+}
+:where(.p-augent) .ha-top {
+  display: grid;
+  justify-items: center;
+  padding-top: 0;
+  margin-bottom: 32px;
+}
+:where(.p-augent) .ha-top h1 {
+  font-size: clamp(34px,4vw,58px);
+  max-width: 25ch;
+  margin-bottom: 18px;
+}
+:where(.p-augent) .ha-top .lede {
+  color: var(--muted-d);
+  margin-bottom: 28px;
+  max-width: 58ch;
+}
+:where(.p-augent) .cloud {
+  text-align: left;
+  border: 2px dashed var(--ice);
+  border-radius: 30px;
+  padding: 14px;
+  background: rgba(6,31,49,.7);
+}
+:where(.p-augent) .cloud-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding: 4px 6px 14px;
+}
+:where(.p-augent) .boundary {
+  margin-right: auto;
+  font-weight: 700;
+  color: var(--ice);
+}
+:where(.p-augent) .cloud select {
+  background: var(--ink);
+  color: #fff;
+  border: 1.5px solid var(--line-d);
+  border-radius: 999px;
+  height: 46px;
+  padding: 0 16px;
+  max-width: 100%;
+}
+:where(.p-augent) .cloud .btn {
+  min-height: 46px;
+}
+:where(.p-augent) .board {
+  position: relative;
+  height: 390px;
+  border-radius: 20px;
+  background: var(--deep) radial-gradient(rgba(152,192,219,.3) 1.2px,transparent 1.4px) 0 0/24px 24px;
+  touch-action: none;
+}
+:where(.p-augent) #wires {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+:where(.p-augent) #wires path {
+  fill: none;
+  stroke: rgba(152,192,219,.55);
+  stroke-width: 2;
+}
+:where(.p-augent) #wires path.live {
+  stroke: var(--sky);
+  stroke-width: 3;
+  stroke-dasharray: 9 7;
+  animation: flow 6s linear infinite;
+}
+:where(.p-augent) .node {
+  position: absolute;
+  width: 18%;
+  min-width: 150px;
+  background: #fff;
+  color: var(--text);
+  border-radius: 14px;
+  padding: 13px 16px;
+  cursor: grab;
+  user-select: none;
+  box-shadow: 0 18px 30px -18px #000;
+  transition: background .3s,scale .5s var(--spring);
+}
+:where(.p-augent) .node:active {
+  cursor: grabbing;
+}
+:where(.p-augent) .node strong {
+  display: block;
+  font-size: 16px;
+  line-height: 1.25;
+}
+:where(.p-augent) .node span {
+  display: block;
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+:where(.p-augent) .node.live {
+  background: var(--sky);
+  scale: 1.06;
+}
+:where(.p-augent) .node.live span {
+  color: var(--text);
+}
+:where(.p-augent) .trace {
+  padding: 16px 10px 4px;
+  min-height: 132px;
+  font-size: 15.5px;
+  color: var(--muted-d);
+}
+:where(.p-augent) .trace li {
+  padding: 2px 0 2px 20px;
+  position: relative;
+}
+:where(.p-augent) .trace li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 11px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ice);
+}
+:where(.p-augent) .ha-note {
+  margin: 14px auto 0;
+  color: var(--muted-d);
+}
+@media (max-width:760px) {
+  :where(.p-augent) .board {
+    height: auto;
+    display: grid;
+    gap: 10px;
+    padding: 14px;
+    touch-action: auto;
+  }
+  :where(.p-augent) #wires {
+    display: none;
+  }
+  :where(.p-augent) .node {
+    position: static;
+    width: auto;
+    cursor: default;
+  }
+}
+:where(.p-augent) .bento {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 18px;
+}
+:where(.p-augent) .b {
+  border-radius: 26px;
+  padding: 34px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+:where(.p-augent) .b h3 {
+  margin-bottom: 8px;
+}
+:where(.p-augent) .b-flow {
+  grid-column: span 6;
+  background: var(--mist);
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  align-items: center;
+  gap: 32px;
+}
+:where(.p-augent) .b-rag {
+  grid-column: span 4;
+  background: var(--ink);
+  color: #fff;
+}
+:where(.p-augent) .b-rag p {
+  color: var(--muted-d);
+}
+:where(.p-augent) .b-models {
+  grid-column: span 2;
+  background: var(--sky);
+}
+:where(.p-augent) .b-models p {
+  color: var(--text)!important;
+}
+:where(.p-augent) .b-code {
+  grid-column: span 3;
+  background: var(--deep);
+  color: #fff;
+}
+:where(.p-augent) .b-code p {
+  color: var(--muted-d);
+}
+:where(.p-augent) .b-data {
+  grid-column: span 3;
+  background: var(--steel);
+  color: #fff;
+}
+:where(.p-augent) .b-data p {
+  color: #E3F1F8;
+}
+:where(.p-augent) .scores {
+  margin-top: 20px;
+}
+:where(.p-augent) .scores li {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 0;
+}
+:where(.p-augent) .scores i {
+  height: 14px;
+  border-radius: 7px;
+  background: var(--ice);
+  transform-origin: left;
+  scale: 0 1;
+  transition: scale 1s var(--spring);
+  width: calc(var(--v)*100%);
+}
+:where(.p-augent) .scores.seen i {
+  scale: 1 1;
+}
+:where(.p-augent) .scores li:nth-child(3) i {
+  background: rgba(170,222,239,.4);
+}
+:where(.p-augent) .orbit {
+  position: relative;
+  height: 150px;
+  margin-top: auto;
+}
+:where(.p-augent) .orbit b {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 40px;
+  height: 40px;
+  margin: -20px;
+  border-radius: 12px;
+  background: var(--ink);
+}
+:where(.p-augent) .orbit i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--d);
+  height: var(--d);
+  margin: calc(var(--d)/-2);
+  border: 1.5px solid rgba(35,31,32,.45);
+  border-radius: 50%;
+  animation: spin var(--t) linear infinite;
+}
+:where(.p-augent) .orbit i::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  margin-left: -7px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+:where(.p-augent) .orbit i:nth-child(1) {
+  --d: 78px;
+  --t: 7s;
+}
+:where(.p-augent) .orbit i:nth-child(2) {
+  --d: 112px;
+  --t: 11s;
+}
+:where(.p-augent) .orbit i:nth-child(3) {
+  --d: 146px;
+  --t: 17s;
+}
+@keyframes spin {
+  to { rotate: 1turn; }
+}
+:where(.p-augent) pre {
+  margin: 18px 0 0;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: var(--ink);
+  overflow: auto;
+  font: 13.5px/1.8 var(--mono);
+  color: var(--ice);
+}
+:where(.p-augent) .merge {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 20px;
+  height: 150px;
+}
+:where(.p-augent) .merge span {
+  background: linear-gradient(#fff 2px,transparent 2px) 0 0/100% 26px,linear-gradient(90deg,#fff 2px,transparent 2px) 0 0/33.3% 100%;
+  opacity: .75;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+}
+:where(.p-augent) .merge em {
+  background: repeating-linear-gradient(#fff 0 6px,transparent 6px 18px);
+  opacity: .75;
+  -webkit-mask-image: linear-gradient(90deg,#000 60%,transparent);
+  mask-image: linear-gradient(90deg,#000 60%,transparent);
+}
+@media (max-width:900px) {
+  :where(.p-augent) .b-flow,
+  :where(.p-augent) .b-rag,
+  :where(.p-augent) .b-models,
+  :where(.p-augent) .b-code,
+  :where(.p-augent) .b-data {
+    grid-column: span 6;
+  }
+  :where(.p-augent) .b-flow {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width:560px) {
+  :where(.p-augent) .b {
+    padding: 24px;
+  }
+  :where(.p-augent) .scores li {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
+:where(.p-augent) .vs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+:where(.p-augent) .vs figure {
+  margin: 0;
+  border: 1px solid var(--line-d);
+  border-radius: 26px;
+  padding: 26px;
+  background: rgba(152,192,219,.07);
+}
+:where(.p-augent) .vs .win {
+  background: var(--ink);
+  border-color: var(--ice);
+}
+:where(.p-augent) .vs svg {
+  width: 100%;
+  margin-bottom: 20px;
+}
+:where(.p-augent) .vs text {
+  fill: #fff;
+  font: 700 17px var(--body);
+  text-anchor: middle;
+}
+:where(.p-augent) .vs text.tl {
+  fill: var(--ice);
+  text-anchor: start;
+}
+:where(.p-augent) .vs .you {
+  fill: var(--steel);
+}
+:where(.p-augent) .vs .them {
+  fill: rgba(170,222,239,.16);
+  stroke: #BBD6E4;
+  stroke-dasharray: 5 7;
+}
+:where(.p-augent) .vs .leak {
+  fill: none;
+  stroke: #BBD6E4;
+  stroke-width: 2.5;
+}
+:where(.p-augent) .vs .bound {
+  fill: none;
+  stroke: var(--ice);
+  stroke-width: 2;
+  stroke-dasharray: 9 8;
+}
+:where(.p-augent) .vs .aug {
+  fill: var(--sky);
+}
+:where(.p-augent) .vs .aug+text {
+  fill: var(--text);
+}
+:where(.p-augent) .vs .inside {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 3;
+  stroke-dasharray: 8 6;
+}
+@media (max-width:780px) {
+  :where(.p-augent) .vs {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-augent) .sibs {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  border-block: 2px solid var(--ink);
+}
+:where(.p-augent) .sibs a {
+  text-decoration: none;
+  padding: 34px 28px;
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: background .35s,color .35s;
+}
+:where(.p-augent) .sibs a:last-child {
+  border: 0;
+}
+:where(.p-augent) .sibs span {
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--steel);
+  padding-top: 14px;
+}
+:where(.p-augent) .sibs a:hover {
+  background: var(--ink);
+  color: #fff;
+}
+:where(.p-augent) .sibs a:hover p {
+  color: var(--muted-d);
+}
+:where(.p-augent) .sibs a:hover span {
+  color: var(--sky);
+}
+@media (max-width:780px) {
+  :where(.p-augent) .sibs {
+    grid-template-columns: 1fr;
+  }
+  :where(.p-augent) .sibs a {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+}
+:where(.p-augent) .two-q {
+  display: grid;
+  grid-template-columns: 4fr 7fr;
+  gap: 48px;
+}
+@media (max-width:860px) {
+  :where(.p-augent) .two-q {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-augent) .h-aug .vx-hero {
+  left: 0;
+  bottom: auto;
+  height: 720px;
+  --o: .34;
+  -webkit-mask-image: linear-gradient(#000 72%,transparent);
+  mask-image: linear-gradient(#000 72%,transparent);
+}
+@media (max-width:760px) {
+  :where(.p-augent) .h-aug .vx-hero {
+    --o: .2;
+    height: 520px;
+  }
+}
+
+/* ---------- micro-labels: JetBrains Mono ---------- */
+:where(.p-augent) .boundary {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+:where(.p-augent) .scores span {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+:where(.p-augent) pre,
+:where(.p-augent) pre code {
+  font-family: var(--mono);
+  font-size: 13.5px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+:where(.p-augent) .vs text.tl {
+  font-family: var(--mono);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+:where(.p-augent) #wires text {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}

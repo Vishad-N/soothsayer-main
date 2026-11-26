@@ -1,0 +1,62 @@
+# Soothsayer Analytics website
+
+Next.js 16 App Router, React 19, TypeScript, plain CSS. No Tailwind, UI library or animation library. Converted from an approved static HTML design, so keep the look unless asked to change it.
+
+## Commands
+
+`npm run dev`, `npm run typecheck`, `npm run build`, `npm start`. There is no test or lint setup yet.
+
+## Layout
+
+```
+app/                 one folder per route; page.tsx plus that page's CSS (home: page.tsx, home.css)
+app/globals.css      tokens, fonts, shared components, section surfaces, background placement
+components/          shared pieces at the top level, then ui/, layout/ and one folder per page
+lib/data.ts          all repeated content: cases, industries, offices, roles, team, clients, news
+lib/site.ts          public site URL for metadata, sitemap and robots (NEXT_PUBLIC_SITE_URL)
+lib/routes.ts        page list, header theme per page, footer columns, mega menu
+lib/vx/              the moving vector backgrounds (engine, drawings, world map)
+lib/canvas/          canvas drawings: home hero, capability preview, pipeline, globe
+lib/art/             static SVG generators: section dividers and industry illustrations
+```
+
+## Rules
+
+- **Server components by default.** Add `"use client"` only for interaction or browser APIs. Canvas and SVG engines are plain TypeScript that a client component starts in `useEffect` and destroys in the cleanup.
+- **Page CSS is scoped** with `:where(.p-<key>) selector`, which adds no specificity. Every page wraps its content in `<div className="p-<key>">` (`p-index` for home). Next keeps page CSS loaded after navigation, so unscoped selectors would leak.
+- Some CSS depends on ids: `#wires`, `#energy`, `#library`, `#list`, `#count`, `#enquiry`, `#status`.
+- **Type:** `--display` Clash Display for headings, `--body` Satoshi for text, `--mono` JetBrains Mono for micro-labels only (tags, counters, column headings, meta). Buttons, links and sentences stay in Satoshi.
+- **Motion** must respect `prefers-reduced-motion` (`prefersReducedMotion()` in `lib/stage.ts`) and pause off screen (the shared engines already do).
+- Server HTML cannot know the visitor's time. `LocalTime` and `OfficeClock` render a placeholder and fill it after mount; follow that pattern to avoid hydration errors.
+
+## Section backgrounds and dividers
+
+- `<Backdrop kind seed variant className pins />` draws a moving background sized to its section. Kinds are in `lib/vx/kinds.ts`.
+- Seeds are `n * 37 + base`, where `n` is the order of the background on that page. They reproduce the approved arrangements, so changing one changes that drawing.
+- `<Divider kind from to flip />` joins two section surfaces. `from` and `to` must match the sections above and below.
+
+## Content
+
+Facts, figures and client names come from soothsayeranalytics.com as read in late November 2026. Do not invent metrics, clients or claims. The AuGENT workflow board and the home hero animation are labelled as illustrative; keep those labels.
+
+## Checked so far
+
+- `npm run typecheck` and `npm run build` pass with Next.js 16.4.6; every route is static; `npm audit` reported 0 vulnerabilities.
+- Production server: all nine routes return 200 with one `h1`, unknown URLs return 404, internal links and anchors in the server HTML resolve, security headers are sent.
+- With the real fonts: no sideways scroll or header overlap on any route at 320, 375, 768, 1220, 1280, 1360 and 1440px.
+
+## Not yet checked
+
+- Visual comparison of each page with the approved design using the real fonts (only the top of the home page was looked at).
+- Interactions in the production build.
+- Safari, Firefox and real touch devices.
+- The CI workflow (runs once the repository is on GitHub).
+
+## Open items
+
+- **Links to the old site.** Case studies, service pages, media, blog and legal pages link to `soothsayeranalytics.com` (`live()` and `caseUrl()` in `lib/data.ts`). If this project replaces that site on the same domain, those pages need to be built or kept reachable first.
+- **Redirects.** Compare the old URLs with the routes here and add redirects in `next.config.ts`.
+- **Contact form** opens the visitor's email app. Sending from the site needs a server action or form service, plus spam protection.
+- **Office map labels** (`lib/vx/pins.ts`) show "Saudi Arabia & Bahrain" and "Bahrain" separately and omit Qatar and Kuwait, which are in the office list. Confirm with the client before changing.
+- **Careers** roles were listed on 25 November 2026 and are hard-coded. Confirm they are open, or connect a source.
+- **Fonts:** consider self-hosting Clash Display and Satoshi with `next/font/local` after reviewing the Fontshare licence.

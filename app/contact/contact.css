@@ -1,0 +1,291 @@
+/* Styles for this page only: every selector is limited to .p-contact without adding specificity. */
+:where(.p-contact) .h-con {
+  padding-bottom: 64px;
+  color: #fff;
+  overflow: hidden;
+}
+:where(.p-contact) .h-con h1 {
+  font-size: clamp(34px,4.4vw,62px);
+  max-width: 22ch;
+  margin: 16px 0 34px;
+}
+:where(.p-contact) #enquiry {
+  background: #fff;
+  color: var(--text);
+  border-radius: 28px;
+  padding: clamp(24px,4vw,52px);
+  box-shadow: 0 50px 70px -40px rgba(6,31,49,.7);
+}
+:where(.p-contact) #enquiry .letter {
+  font-size: clamp(22px,2.6vw,36px);
+  line-height: 2;
+  color: var(--text);
+  max-width: none;
+  margin-bottom: 26px;
+  font-weight: 600;
+}
+:where(.p-contact) .letter input,
+:where(.p-contact) .letter select {
+  border: 0;
+  border-bottom: 4px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--steel);
+  font-weight: 700;
+  padding: 0 4px;
+  max-width: 100%;
+  field-sizing: content;
+  min-width: 7ch;
+  transition: border-color .25s,background-color .25s;
+}
+:where(.p-contact) .letter select {
+  cursor: pointer;
+  background-color: var(--mist);
+  border-color: var(--sky);
+}
+:where(.p-contact) .letter input:focus,
+:where(.p-contact) .letter select:focus {
+  outline: 0;
+  border-color: var(--steel);
+  background: var(--mist);
+}
+:where(.p-contact) .letter input[aria-invalid=true] {
+  border-color: #C8153F;
+}
+:where(.p-contact) #enquiry>label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+:where(.p-contact) textarea {
+  width: 100%;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  resize: vertical;
+}
+:where(.p-contact) textarea:focus {
+  border-color: var(--steel);
+  outline: 0;
+}
+:where(.p-contact) #enquiry>.consent {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-weight: 400;
+  font-size: 15px;
+  margin: 18px 0 22px;
+}
+:where(.p-contact) .consent input {
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: var(--steel);
+  flex: none;
+}
+:where(.p-contact) #status {
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted)!important;
+}
+:where(.p-contact) #status.err {
+  color: #C8153F!important;
+  font-weight: 700;
+}
+:where(.p-contact) #enquiry .btn {
+  --liq: var(--ink);
+  --fgh: #fff;
+}
+:where(.p-contact) .direct {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+:where(.p-contact) .direct a {
+  background: var(--mist);
+  border-radius: 24px;
+  padding: 30px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  transition: background .25s,color .25s,translate .45s var(--spring);
+}
+:where(.p-contact) .direct a:hover {
+  background: var(--ink);
+  color: #fff;
+  translate: 0 -6px;
+}
+:where(.p-contact) .direct span {
+  font-weight: 700;
+  color: var(--steel);
+}
+:where(.p-contact) .direct a:hover span {
+  color: var(--sky);
+}
+:where(.p-contact) .direct strong {
+  font: 600 clamp(26px,3vw,40px)/1.15 var(--display);
+  overflow-wrap: anywhere;
+}
+:where(.p-contact) .direct strong.sm {
+  font: 700 19px/1.35 var(--body);
+}
+:where(.p-contact) .direct em {
+  font-style: normal;
+  margin-top: auto;
+  opacity: .75;
+}
+@media (max-width:860px) {
+  :where(.p-contact) .direct {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-contact) .offs {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+:where(.p-contact) .offs li {
+  border: 1px solid var(--line-d);
+  background: rgba(6,31,49,.55);
+  border-radius: 22px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+:where(.p-contact) .offs li>div:last-child {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+:where(.p-contact) .clock {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  position: relative;
+  background: #fff repeating-conic-gradient(from -1deg,var(--ink) 0 2deg,transparent 2deg 30deg);
+  flex: none;
+}
+:where(.p-contact) .clock::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border-radius: 50%;
+  background: #fff;
+}
+:where(.p-contact) .clock.night {
+  background-color: var(--steel);
+}
+:where(.p-contact) .clock.night::before {
+  background: var(--steel);
+}
+:where(.p-contact) .clock.night .h {
+  background: #fff;
+}
+:where(.p-contact) .clock i {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform-origin: 50% 100%;
+  border-radius: 3px;
+}
+:where(.p-contact) .clock .h {
+  width: 5px;
+  height: 20px;
+  margin-left: -2.5px;
+  background: var(--ink);
+}
+:where(.p-contact) .clock .m {
+  width: 3px;
+  height: 28px;
+  margin-left: -1.5px;
+  background: var(--sky);
+}
+:where(.p-contact) .offs span {
+  color: var(--ice);
+  font-weight: 700;
+  font-size: 15px;
+  margin: 4px 0 10px;
+}
+:where(.p-contact) .offs address {
+  font-style: normal;
+  color: var(--muted-d);
+  font-size: 15.5px;
+  margin-bottom: 14px;
+}
+:where(.p-contact) .offs p {
+  margin-top: auto;
+  font-size: 15px;
+}
+@media (max-width:900px) {
+  :where(.p-contact) .offs {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width:580px) {
+  :where(.p-contact) .offs {
+    grid-template-columns: 1fr;
+  }
+  :where(.p-contact) .offs li {
+    flex-direction: row;
+  }
+}
+:where(.p-contact) .partners {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+:where(.p-contact) .partners div {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  border-left: 8px solid var(--steel);
+}
+:where(.p-contact) .partners h3 {
+  margin-bottom: 12px;
+}
+:where(.p-contact) .partners p {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+@media (max-width:640px) {
+  :where(.p-contact) .partners {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-contact) .two-q {
+  display: grid;
+  grid-template-columns: 4fr 7fr;
+  gap: 48px;
+}
+:where(.p-contact) .rows b {
+  display: block;
+}
+@media (max-width:860px) {
+  :where(.p-contact) .two-q {
+    grid-template-columns: 1fr;
+  }
+}
+:where(.p-contact) .omap {
+  margin: 0 0 40px;
+  background: #fff;
+  border-radius: 26px;
+  padding: clamp(12px,2.4vw,30px);
+}
+
+/* ---------- micro-labels: JetBrains Mono ---------- */
+:where(.p-contact) .direct span,
+:where(.p-contact) .direct em {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+:where(.p-contact) .offs span {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}

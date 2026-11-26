@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+*.tsbuildinfo
+
+# environment files (.env.example is the committed template)
+.env*
+!.env.example
+
+# hosting, logs and local tools
+.vercel/
+*.log
+.claude/settings.local.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
