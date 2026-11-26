@@ -1,4 +1,4 @@
-import { CAPABILITIES, INDUSTRIES, live, type IndustryKey } from "./data";
+import { CAPABILITIES, live } from "./data";
 
 export type PageKey =
   | "index" | "bespoke-ai" | "augent" | "services" | "industries"
@@ -21,9 +21,21 @@ export const PAGES: readonly Page[] = [
 
 export const page = (key: PageKey) => PAGES.find((p) => p.key === key)!;
 
-export interface FooterLink { label: string; href: string }
+/* The pages under /industries. Kept here, apart from their copy, so the header does not ship all of it. */
+export const INDUSTRY_LINKS: readonly { href: string; name: string; summary: string }[] = [
+  { href: "/industries/manufacturing", name: "Manufacturing", summary: "Proven across the manufacturing landscape" },
+  { href: "/industries/energy", name: "Energy", summary: "From the pipe wall to the power grid" },
+  { href: "/industries/supply-chain-retail", name: "Supply Chain & Retail", summary: "From the forecast to the front door" },
+  { href: "/industries/finance", name: "Finance", summary: "From the invoice to the investment case" },
+  { href: "/industries/insurance", name: "Insurance", summary: "From the first notice of loss to the renewal" },
+  { href: "/industries/healthcare", name: "Healthcare", summary: "From the bedside to the back office" },
+];
 
-const industry = (k: IndustryKey): FooterLink => ({ label: INDUSTRIES[k].name, href: `/industries#${k}` });
+/** Industry pages open on a dark hero, like the hub above them. */
+export const headerTheme = (pathname: string) =>
+  PAGES.find((p) => p.href === pathname)?.header ?? (INDUSTRY_LINKS.some((l) => l.href === pathname) ? "dark" : "light");
+
+export interface FooterLink { label: string; href: string }
 
 export const FOOTER_COLUMNS: readonly { title: string; links: FooterLink[] }[] = [
   { title: "What we build", links: [
@@ -40,7 +52,7 @@ export const FOOTER_COLUMNS: readonly { title: string; links: FooterLink[] }[] =
     { label: "Corporate training", href: live("/corporate-training") },
     { label: "All services", href: "/services" },
   ] },
-  { title: "Industries", links: (["mfg", "retail", "ins", "energy", "health"] as const).map(industry) },
+  { title: "Industries", links: INDUSTRY_LINKS.map(({ name, href }) => ({ label: name, href })) },
   { title: "Resources", links: [
     { label: "Case studies", href: "/case-studies" },
     { label: "Blog", href: live("/blog") },

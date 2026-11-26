@@ -56,7 +56,7 @@ export default function AugentPage() {
         </div>
       </section>
 
-      <Divider kind="tree" from="ink" to="white" />
+      <Divider kind="learning" from="ink" to="white" />
 
       <section className="s s-white" id="features">
         <Backdrop kind="mesh" seed={seed(1)} variant="left" className="vx-left" />

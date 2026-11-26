@@ -1,5 +1,6 @@
 /* The ten section dividers, as SVG markup in a 1440 x 150 box. The bottom edge is always solid `to`. */
 import { generator } from "../random";
+import { CEILING, areaPath, curvePath, curveY } from "./learning";
 
 export const SURFACE = {
   ink: "#0F3147", deep: "#061F31", steel: "#38627E", sky: "#4AA5CC",
@@ -9,7 +10,7 @@ export const SURFACE = {
 export type Surface = keyof typeof SURFACE;
 export type DividerKind =
   | "fan" | "histogram" | "halftone" | "contour" | "bell"
-  | "signal" | "tree" | "ruler" | "network" | "steps";
+  | "signal" | "ruler" | "network" | "steps" | "learning";
 
 type Point = [number, number];
 const W = 1440, H = 150;
@@ -105,21 +106,21 @@ export function dividerMarkup(kind: DividerKind, from: Surface, to: Surface): st
       o.push(`<path class="dv-draw" d="${path(smooth)}" fill="none" stroke="${acc}" stroke-width="2.5"/>`);
       break;
     }
-    case "tree": {
-      o.push(`<path d="M0 118 L${W} 118 L${W} 150 L0 150Z" fill="${t}"/>`);
-      const branch = (x: number, y: number, spread: number, depth: number) => {
-        if (depth > 3) {
-          o.push(`<circle cx="${n0(x)}" cy="${n0(y + 4)}" r="${r.pick([7, 9, 11])}" fill="${t}"/>`);
-          return;
-        }
-        for (const d of [-1, 1]) {
-          const nx = x + d * spread, ny = y + 27;
-          o.push(`<path d="M${n0(x)} ${y} C ${n0(x)} ${y + 16}, ${n0(nx)} ${ny - 16}, ${n0(nx)} ${ny}" fill="none" stroke="${sec}" stroke-width="${n1(4.4 - depth)}" opacity=".85"/>`);
-          o.push(`<circle cx="${n0(x)}" cy="${y}" r="${7 - depth}" fill="${acc}"/>`);
-          branch(nx, ny, spread / 2, depth + 1);
-        }
-      };
-      branch(720, 6, 360, 0);
+    case "learning": {
+      /* drawn in its finished state; lib/learning-curve.ts replays how it gets there */
+      /* these sit on the section above, so they follow its colour: pale on dark, darker on light */
+      const above = ["ink", "deep", "steel"].includes(from) ? SURFACE.ice : SURFACE.steel;
+      o.push(`<line x1="0" x2="${W}" y1="${CEILING - 6}" y2="${CEILING - 6}" stroke="${above}" stroke-width="1" stroke-dasharray="3 9" opacity=".45"/>`);
+      o.push(`<path class="lc-area" d="${areaPath()}" fill="${t}"/>`);
+      /* practice runs: they sit closer to the curve as it levels off */
+      for (let x = 24; x < W; x += 22) {
+        const spread = 30 - 22 * (x / W);
+        const px = x + r.uniform(-8, 8), py = Math.max(8, curveY(px) - 7 - r.uniform(0, spread));
+        o.push(`<circle class="lc-run" cx="${n0(px)}" cy="${n0(py)}" r="${n1(r.uniform(1.8, 3.4))}" fill="${r.next() > 0.7 ? above : acc}"/>`);
+      }
+      o.push(`<path class="lc-line" d="${curvePath()}" fill="none" stroke="${acc}" stroke-width="3.5" stroke-linecap="round"/>`);
+      o.push(`<path class="lc-trace" d="${curvePath()}" fill="none" stroke="${above}" stroke-width="1.8" stroke-linecap="round" transform="translate(0 -5)"/>`);
+      o.push(`<g class="lc-marker" transform="translate(1180 ${n1(curveY(1180))})"><circle r="11" fill="${acc}" opacity=".28"/><circle r="5.5" fill="${acc}" stroke="#fff" stroke-width="2"/></g>`);
       break;
     }
     case "ruler": {

@@ -7,6 +7,7 @@ import { Tabs } from "@/components/Tabs";
 import { CapabilityExplorer } from "@/components/home/CapabilityExplorer";
 import { CompetencyWheel } from "@/components/home/CompetencyWheel";
 import { TriptychHero } from "@/components/home/TriptychHero";
+import { INDUSTRY_PAGES } from "@/lib/industries";
 import { Accordion } from "@/components/ui/Accordion";
 import { ArrowIcon } from "@/components/ui/ArrowIcon";
 import { Button } from "@/components/ui/Button";
@@ -21,6 +22,7 @@ import "./home.css";
 const seed = (n: number) => n * 37 + 712;
 
 const SECTORS = ["mfg", "retail", "ins", "energy", "health"] as const;
+const industryHref = (key: (typeof SECTORS)[number]) => INDUSTRY_PAGES.find((i) => i.key === key)!.href;
 
 const DARWIN: [letter: string, name: string, text: string][] = [
   ["D", "Data", "Know where data comes from, who may use it and how good it is."],
@@ -150,7 +152,7 @@ export default function HomePage() {
                   <div>
                     <strong>{cases.length}</strong>
                     <p>case {cases.length === 1 ? "study" : "studies"} in {name.toLowerCase()}</p>
-                    <Button href={`/industries#${k}`}>Open this industry</Button>
+                    <Button href={industryHref(k)}>Open this industry</Button>
                   </div>
                   <ul className="rows"><CaseRows cases={cases.slice(0, 4)} /></ul>
                 </div>
@@ -216,7 +218,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Divider kind="tree" from="ink" to="white" />
+      <Divider kind="learning" from="ink" to="white" />
 
       <section className="s s-white">
         <div className="wrap">

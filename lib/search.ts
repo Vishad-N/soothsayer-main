@@ -1,5 +1,5 @@
 import { CAPABILITIES, CASES, TRAINING, caseUrl, live } from "./data";
-import { PAGES } from "./routes";
+import { INDUSTRY_LINKS, PAGES } from "./routes";
 
 export interface SearchEntry { title: string; href: string; kind: string }
 
@@ -15,6 +15,7 @@ const LIVE_PAGES: [string, string][] = [
 
 const INDEX: readonly SearchEntry[] = [
   ...PAGES.map((p) => ({ title: p.label, href: p.href, kind: "Page" })),
+  ...INDUSTRY_LINKS.map((l) => ({ title: l.name, href: l.href, kind: "Industry" })),
   ...CAPABILITIES.map((c) => ({ title: c.name, href: `/bespoke-ai#${c.id}`, kind: "Capability" })),
   ...LIVE_PAGES.map(([title, path]) => ({ title, href: live(path), kind: "Live page" })),
   ...TRAINING.map((t) => ({ title: t.title, href: live(t.path), kind: "Training" })),

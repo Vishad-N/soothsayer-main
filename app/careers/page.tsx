@@ -56,7 +56,7 @@ export default function CareersPage() {
         </section>
       </RoleFilterProvider>
 
-      <Divider kind="tree" from="white" to="ink" />
+      <Divider kind="learning" from="white" to="ink" />
 
       <section className="s s-ink">
         <Backdrop kind="sphere" seed={seed(1)} className="vx-side" />

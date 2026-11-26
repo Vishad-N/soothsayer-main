@@ -1,7 +1,8 @@
 /* One line drawing per industry, in a 400 x 480 box. They take the text colour of their container. */
 import type { IndustryKey } from "../data";
 
-export type SectorKey = Exclude<IndustryKey, "cross">;
+/* finance has its own industry page, but the case library has no finance tag */
+export type SectorKey = Exclude<IndustryKey, "cross"> | "finance";
 
 const S = 'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"';
 const n1 = (v: number) => v.toFixed(1);
@@ -53,6 +54,13 @@ export function industryMarkup(key: SectorKey): string {
       }
       o.push(`<path d="M0 450 ${wave(0, 401, 8, (x) => 450 + 14 * Math.sin(x / 19))}" ${S}/>`);
       break;
+    case "finance": {
+      /* a ledger page with a rising line across it */
+      o.push(`<path d="M70 40 H280 L330 90 V430 H70Z M280 40 V90 H330" ${S}/>`);
+      for (let k = 0; k < 7; k++) o.push(`<path d="M100 ${130 + k * 40} H210 M240 ${130 + k * 40} H300" ${S}/>`);
+      o.push('<path d="M20 400 L100 340 L165 365 L245 250 L300 270 L380 150" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><circle cx="380" cy="150" r="8" fill="currentColor"/>');
+      break;
+    }
     case "health":
       for (let k = 1; k < 6; k++) o.push(`<circle cx="200" cy="215" r="${k * 37}" ${S} stroke-dasharray="${k * 2} ${k * 3}"/>`);
       o.push('<path d="M0 215 H110 L130 180 L155 275 L190 80 L222 320 L248 190 L265 215 H400" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>');

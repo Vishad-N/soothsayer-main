@@ -9,7 +9,7 @@ import { Button } from "../ui/Button";
 const VERBS = ["Explain the unknown.", "Predict the future.", "Optimize your business."];
 
 const CAPTIONS = [
-  { title: "Scattered records resolve into groups", text: "Pattern recognition finds the structure in data before anyone knows what to ask of it.", hint: "" },
+  { title: "Scattered records become an explanation", text: "Data analysis shows what moves an outcome, and which records do not fit the pattern.", hint: "" },
   { title: "History becomes a range of likely futures", text: "Predictive analytics forecasts demand, prices and failures, with the uncertainty shown.", hint: "Drag across the chart to move \"now\"." },
   { title: "Many options converge on the best plan", text: "Optimization searches routes, schedules and settings under your real constraints.", hint: "" },
 ];

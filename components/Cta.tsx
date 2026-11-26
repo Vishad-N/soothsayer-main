@@ -8,17 +8,21 @@ export function Cta({
   title, body, backdrop,
   primary = { label: "Schedule a consultation", href: "/contact" },
   secondary = { label: "Read the case studies", href: "/case-studies" },
-}: { title: string; body: string; backdrop?: ReactNode; primary?: Action; secondary?: Action }) {
+}: {
+  title: string; body?: string; backdrop?: ReactNode; primary?: Action;
+  /** Pass null to show the main button on its own. */
+  secondary?: Action | null;
+}) {
   return (
     <section className="s s-steel cta">
       {backdrop}
       <div className="wrap cta-in">
         <h2>{title}</h2>
         <div>
-          <p>{body}</p>
+          {body && <p>{body}</p>}
           <div className="row">
             <Button href={primary.href} kind="sky">{primary.label}</Button>
-            <Button href={secondary.href} kind="line">{secondary.label}</Button>
+            {secondary && <Button href={secondary.href} kind="line">{secondary.label}</Button>}
           </div>
         </div>
       </div>

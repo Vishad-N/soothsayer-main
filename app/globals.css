@@ -195,7 +195,8 @@ svg {
 /* dividers */
 .dv {
   position: relative;
-  height: clamp(72px,10.4vw,150px);
+  /* follows the 1440 x 150 viewBox: a lower cap makes "slice" crop the top on wide screens */
+  height: max(72px,10.4167vw);
   margin-bottom: -1px;
   line-height: 0;
 }
@@ -416,6 +417,13 @@ svg {
   opacity: 1;
   visibility: visible;
   translate: 0 0;
+}
+.mega-ind {
+  width: 600px;
+  left: -140px;
+}
+.links .mega a[aria-current] {
+  box-shadow: inset 3px 0 0 var(--sky);
 }
 .links .mega a {
   padding: 11px 13px;
@@ -765,16 +773,26 @@ svg {
   position: relative;
   margin-top: 24px;
 }
-.foot-fan {
-  position: absolute;
-  inset: -10% 0 0;
-  width: 100%;
-  height: 110%;
-}
-.foot-word {
+.foot-name {
   position: relative;
   width: 96%;
   margin: 0 auto;
+}
+.foot-word {
+  display: block;
+  width: 100%;
+}
+/* 1240 x 240 around the 1200 x 210 wordmark, leaving room for the glow and the glitch */
+.foot-name canvas {
+  position: absolute;
+  left: -1.6667%;
+  top: -7.1429%;
+  width: 103.3333%;
+  height: 114.2857%;
+  pointer-events: none;
+}
+.foot-name.live .foot-word {
+  visibility: hidden;
 }
 .foot-word text {
   font: 600 210px var(--display);
@@ -883,8 +901,27 @@ svg {
     visibility: hidden;
     transition: .35s;
   }
+  .drawer-group {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding-bottom: 4px;
+  }
+  .drawer-group>a:first-child {
+    grid-column: 1 / -1;
+  }
+  .drawer a.sub {
+    margin-left: 10px;
+    padding-block: 10px;
+    font-weight: 500;
+    background: none;
+    box-shadow: inset 2px 0 0 var(--sky);
+    border-radius: 0;
+  }
   .top.open .drawer {
-    max-height: 80vh;
+    max-height: calc(100svh - 84px);
+    overflow-y: auto;
     visibility: visible;
     padding: 12px 20px 24px;
   }

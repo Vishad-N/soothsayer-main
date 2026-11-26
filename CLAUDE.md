@@ -1,6 +1,6 @@
 # Soothsayer Analytics website
 
-Next.js 16 App Router, React 19, TypeScript, plain CSS. No Tailwind, UI library or animation library. Converted from an approved static HTML design, so keep the look unless asked to change it.
+Next.js 16 App Router, React 19, TypeScript, plain CSS. No Tailwind or UI library. Motion (`motion`) is the one animation library, used by the learning-curve divider (`lib/learning-curve.ts`); import it dynamically so other pages do not download it. Converted from an approved static HTML design, so keep the look unless asked to change it.
 
 ## Commands
 
@@ -14,17 +14,18 @@ app/globals.css      tokens, fonts, shared components, section surfaces, backgro
 components/          shared pieces at the top level, then ui/, layout/ and one folder per page
 lib/data.ts          all repeated content: cases, industries, offices, roles, team, clients, news
 lib/site.ts          public site URL for metadata, sitemap and robots (NEXT_PUBLIC_SITE_URL)
-lib/routes.ts        page list, header theme per page, footer columns, mega menu
+lib/routes.ts        page list, header theme per page, footer columns, mega menu, industry links
+lib/industries.ts    the six industry pages: layout choices and story links; copy is in lib/industry-copy.ts
 lib/vx/              the moving vector backgrounds (engine, drawings, world map)
-lib/canvas/          canvas drawings: home hero, capability preview, pipeline, globe
-lib/art/             static SVG generators: section dividers and industry illustrations
+lib/canvas/          canvas drawings: home hero, capability preview, pipeline, globe, footer wordmark
+lib/art/             static SVG generators: section dividers, industry illustrations and industry hero diagrams
 ```
 
 ## Rules
 
 - **Server components by default.** Add `"use client"` only for interaction or browser APIs. Canvas and SVG engines are plain TypeScript that a client component starts in `useEffect` and destroys in the cleanup.
 - **Page CSS is scoped** with `:where(.p-<key>) selector`, which adds no specificity. Every page wraps its content in `<div className="p-<key>">` (`p-index` for home). Next keeps page CSS loaded after navigation, so unscoped selectors would leak.
-- Some CSS depends on ids: `#wires`, `#energy`, `#library`, `#list`, `#count`, `#enquiry`, `#status`.
+- Some CSS depends on ids: `#wires`, `#library`, `#list`, `#count`, `#enquiry`, `#status`.
 - **Type:** `--display` Clash Display for headings, `--body` Satoshi for text, `--mono` JetBrains Mono for micro-labels only (tags, counters, column headings, meta). Buttons, links and sentences stay in Satoshi.
 - **Motion** must respect `prefers-reduced-motion` (`prefersReducedMotion()` in `lib/stage.ts`) and pause off screen (the shared engines already do).
 - Server HTML cannot know the visitor's time. `LocalTime` and `OfficeClock` render a placeholder and fill it after mount; follow that pattern to avoid hydration errors.
@@ -37,7 +38,9 @@ lib/art/             static SVG generators: section dividers and industry illust
 
 ## Content
 
-Facts, figures and client names come from soothsayeranalytics.com as read in late November 2026. Do not invent metrics, clients or claims. The AuGENT workflow board and the home hero animation are labelled as illustrative; keep those labels.
+Facts, figures and client names come from soothsayeranalytics.com as read in late November 2026. Do not invent metrics, clients or claims. The AuGENT workflow board, the home hero animation and the industry hero diagrams are labelled as illustrative; keep those labels.
+
+The six pages under `/industries/` take their wording from the client document "Soothsayer Website Industry Pages" (24 November 2026). `lib/industry-copy.ts` holds it word for word, including US spelling. `/industries/[slug]` renders all six. Names and menu summaries are repeated in `INDUSTRY_LINKS` (`lib/routes.ts`) so the header does not ship the full copy; change both together.
 
 ## Checked so far
 
@@ -54,6 +57,8 @@ Facts, figures and client names come from soothsayeranalytics.com as read in lat
 
 ## Open items
 
+- **Industry success stories** are marked in the document as candidates to be confirmed. Three are linked to case studies (`STORY_LINKS` in `lib/industries.ts`); confirm them and link the rest. Manufacturing has none in the document, so it lists six existing library studies. Finance has five candidates where the document says four cards.
+- **Hub wording.** The `/industries` headline, introduction and list heading are not from the document.
 - **Links to the old site.** Case studies, service pages, media, blog and legal pages link to `soothsayeranalytics.com` (`live()` and `caseUrl()` in `lib/data.ts`). If this project replaces that site on the same domain, those pages need to be built or kept reachable first.
 - **Redirects.** Compare the old URLs with the routes here and add redirects in `next.config.ts`.
 - **Contact form** opens the visitor's email app. Sending from the site needs a server action or form service, plus spam protection.
