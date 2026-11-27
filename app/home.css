@@ -1597,24 +1597,143 @@ body:has(.p-index) .top .btn-sky {
 
 /* ---------- closing call to action: the same night as the hero ---------- */
 :where(.p-index) .cta {
+  /* the words stand over the city, with a strip of it left clear below them */
+  padding: clamp(56px,5.2vw,80px) 0 clamp(108px,9.8vw,150px);
   background:
-    radial-gradient(55% 85% at 80% 8%, rgba(0,180,216,.24), transparent 70%),
-    radial-gradient(45% 75% at 0% 100%, rgba(16,150,150,.2), transparent 70%),
-    linear-gradient(165deg, #071B2D, var(--night));
+    radial-gradient(55% 90% at 80% 0%, rgba(0,180,216,.22), transparent 70%),
+    linear-gradient(180deg, #051523 0%, #07202F 62%, #0B3042 100%);
 }
 :where(.p-index) .cta h2 {
-  font-size: clamp(36px,4.8vw,68px);
+  font-size: clamp(34px,3.55vw,52px);
   max-width: 15ch;
 }
-:where(.p-index) .cta .vx-city {
-  --o: .3;
-}
 :where(.p-index) .cta p {
-  color: #D3E4EE;
+  color: #EAF6FB;
+  font-size: 19px;
+  margin-bottom: 22px;
 }
 :where(.p-index) .cta .btn-sky {
   --bg: var(--cyan);
   box-shadow: 0 14px 36px -14px rgba(53,208,234,.75);
+}
+/* the outlined button keeps a dark ground of its own, whatever block is behind it */
+:where(.p-index) .cta .btn-line {
+  background: rgba(4,19,31,.82);
+}
+
+:where(.p-index) .cta-in {
+  align-items: center;
+}
+/* each block of words carries a soft pool of night with it, so it reads at every width
+   while the city stays bright around and beneath */
+:where(.p-index) .cta-in > * {
+  position: relative;
+  isolation: isolate;
+  text-shadow: 0 1px 2px rgba(2,12,20,.9), 0 0 18px rgba(2,12,20,.85);
+}
+:where(.p-index) .cta-in > *::before {
+  content: "";
+  position: absolute;
+  inset: -10px -14px;
+  z-index: -1;
+  border-radius: 44px;
+  background: rgba(4,18,30,.86);
+  filter: blur(20px);
+  pointer-events: none;
+}
+:where(.p-index) .cta .btn {
+  text-shadow: none;
+}
+
+:where(.p-index) .cc {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+:where(.p-index) .cc svg {
+  overflow: visible;
+  width: 100%;
+  height: 100%;
+}
+/* solid faces in three clearly different shades, each edged: lit from above and the left */
+:where(.p-index) .cc-cell polygon {
+  stroke: rgba(166,226,242,.7);
+  stroke-width: 1.1;
+  stroke-linejoin: round;
+}
+:where(.p-index) .cc-block .t { fill: #3C7F9E; }
+:where(.p-index) .cc-block .l { fill: #1D5472; }
+:where(.p-index) .cc-block .r { fill: #0E3349; }
+:where(.p-index) .cc-pad .t { fill: #174A66; }
+:where(.p-index) .cc-pad .l { fill: #0F3750; }
+:where(.p-index) .cc-pad .r { fill: #092639; }
+:where(.p-index) .cc-pad polygon { stroke: rgba(139,210,230,.42); }
+:where(.p-index) .cc-bright .t { fill: #B4EFF9; }
+:where(.p-index) .cc-bright .l { fill: #39AFCB; }
+:where(.p-index) .cc-bright .r { fill: #1B7D99; }
+:where(.p-index) .cc-bright polygon { stroke: #E4FBFF; }
+:where(.p-index) .cc-route .t { fill: #35D0EA; }
+:where(.p-index) .cc-route .l { fill: #168CA8; }
+:where(.p-index) .cc-route .r { fill: #0F6B84; }
+:where(.p-index) .cc-route polygon { stroke: #D9FAFF; }
+:where(.p-index) .cc-beacon .t { fill: #EFFDFF; }
+:where(.p-index) .cc-beacon .l { fill: #45C6E0; }
+:where(.p-index) .cc-beacon .r { fill: #1B87A5; }
+:where(.p-index) .cc-beacon polygon { stroke: #fff; stroke-width: 1.4; }
+:where(.p-index) .cc-cell .w { fill: none; stroke: rgba(180,232,245,.55); stroke-width: 2.6; stroke-linecap: round; }
+:where(.p-index) .cc-cell .w.lit { stroke: #AFF4FF; stroke-width: 3; }
+:where(.p-index) .cc-bright .w, :where(.p-index) .cc-beacon .w { stroke: #F2FEFF; }
+
+/* distance: the far rows sink a little into the night, and the near ones stay sharp */
+/* shaded rather than faded, so every block stays solid */
+:where(.p-index) .cc-row-0 { filter: brightness(.56) saturate(.9); }
+:where(.p-index) .cc-row-1 { filter: brightness(.7); }
+:where(.p-index) .cc-row-2 > :not(g:has(.cc-beam)):not(.cc-beacon) { filter: brightness(.84); }
+:where(.p-index) .cc-row-3 { filter: brightness(.93); }
+:where(.p-index) .cc-row-2 .cc-beacon { filter: drop-shadow(0 0 18px rgba(125,235,255,.7)); }
+
+:where(.p-index) .cc-trail { fill: none; stroke: rgba(255,255,255,.75); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: .6 1.7; }
+:where(.p-index) .cc-spark { fill: none; stroke: #fff; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 7 100; stroke-dashoffset: 7; filter: drop-shadow(0 0 8px #35D0EA); }
+:where(.p-index) .cc-wave { fill: none; stroke: #AFF4FF; stroke-width: 1.4; opacity: 0; transform-box: fill-box; transform-origin: center; }
+
+:where(.p-index) .cc.live .cc-spark { animation: cc-travel 4.4s cubic-bezier(.45,.05,.35,1) infinite; }
+@keyframes cc-travel {
+  from { stroke-dashoffset: 7; }
+  80%, to { stroke-dashoffset: -100; }
+}
+/* each tile of the path brightens as the light reaches it */
+:where(.p-index) .cc.live .cc-route .t { animation: cc-step 4.4s ease-out calc(var(--n) * .3s) infinite; }
+@keyframes cc-step {
+  0%, 22%, to { fill: #35D0EA; }
+  6% { fill: #F4FEFF; }
+}
+:where(.p-index) .cc.live .cc-wave { animation: cc-wave 4.4s cubic-bezier(.23,1,.32,1) infinite; }
+:where(.p-index) .cc.live .cc-wave-0 { animation-delay: 3.3s; }
+:where(.p-index) .cc.live .cc-wave-1 { animation-delay: 3.6s; }
+:where(.p-index) .cc.live .cc-wave-2 { animation-delay: 3.9s; }
+@keyframes cc-wave {
+  0% { opacity: .9; transform: scale(1); }
+  55%, to { opacity: 0; transform: scale(3.4); }
+}
+:where(.p-index) .cc.live .cc-beam { animation: cc-breathe 3.2s ease-in-out infinite alternate; }
+@keyframes cc-breathe {
+  from { opacity: .55; }
+}
+:where(.p-index) .cc.live .w.lit { animation: cc-blink 5s ease-in-out infinite; }
+@keyframes cc-blink {
+  50% { stroke-opacity: .2; }
+}
+@media (prefers-reduced-motion:reduce) {
+  :where(.p-index) .cc-spark { display: none; }
+}
+@media (max-width:900px) {
+  :where(.p-index) .cta p {
+    font-size: 17px;
+  }
+  :where(.p-index) .cta-in {
+    gap: 22px;
+  }
 }
 /* the footer starts below a hairline, since it shares the night */
 :where(.p-index) .cta::after {

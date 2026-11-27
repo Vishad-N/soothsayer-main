@@ -6,6 +6,7 @@ import { Tabs } from "@/components/Tabs";
 import { CapabilityExplorer } from "@/components/home/CapabilityExplorer";
 import { AugentShowcase } from "@/components/home/AugentShowcase";
 import { CompetencyWheel } from "@/components/home/CompetencyWheel";
+import { CtaCity } from "@/components/home/CtaCity";
 import { Darwin } from "@/components/home/Darwin";
 import { Results, ResultsBackground } from "@/components/home/Results";
 import { TriptychHero } from "@/components/home/TriptychHero";
@@ -211,7 +212,7 @@ export default function HomePage() {
 
       <Cta title="Get started on your data science journey"
         body="Tell us the decision you want to make better. We will tell you whether AI is the right way to get there."
-        backdrop={<Backdrop kind="city" seed={seed(9)} />} />
+        backdrop={<CtaCity />} />
     </div>
   );
 }

@@ -46,6 +46,8 @@ DARWIN is `Darwin` (the six letters are its tabs) with the scene on each layer i
 
 The footer (every page) shows the four office clocks under a day and night map: `components/layout/OfficeDay.tsx`, drawn by `lib/canvas/daymap.ts`, with the sun's position from `lib/sun.ts`. Daylight and the sun and moon on each dial are calculated, not decoration, so keep them true.
 
+The home page's closing section draws its own city (`CtaCity`, geometry in `lib/art/city.ts`) behind the words, which carry their own dark shading so they stay readable over it (check contrast if either moves); other pages still use the `city` backdrop where they did.
+
 ## Content
 
 Facts, figures and client names come from soothsayeranalytics.com as read in late November 2026. Do not invent metrics, clients or claims. The AuGENT workflow board, the home hero animation and the industry hero diagrams are labelled as illustrative; keep those labels.
