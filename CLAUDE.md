@@ -48,6 +48,8 @@ The footer (every page) shows the four office clocks under a day and night map: 
 
 The home page's closing section draws its own city (`CtaCity`, geometry in `lib/art/city.ts`) behind the words, which carry their own dark shading so they stay readable over it (check contrast if either moves); other pages still use the `city` backdrop where they did.
 
+"From raw data to a system in daily use" is `Pipeline` (four stations on one track), with the scenes in `PipelineScenes`. The document processing section still uses the `.flow` list.
+
 ## Content
 
 Facts, figures and client names come from soothsayeranalytics.com as read in late November 2026. Do not invent metrics, clients or claims. The AuGENT workflow board, the home hero animation and the industry hero diagrams are labelled as illustrative; keep those labels.

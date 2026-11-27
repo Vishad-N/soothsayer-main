@@ -653,6 +653,263 @@ body:has(.p-index) .top .btn-sky {
   }
 }
 
+/* ---------- raw data to daily use: four stations on one line ---------- */
+:where(.p-index) .sec-flow {
+  padding: clamp(48px,4.4vw,68px) 0;
+  background:
+    radial-gradient(48% 52% at 100% 0%, rgba(53,208,234,.13), transparent 70%),
+    radial-gradient(40% 46% at 0% 100%, rgba(18,128,158,.09), transparent 70%),
+    linear-gradient(180deg, #fff, #F8FBFC);
+}
+/* a field of points behind the line */
+:where(.p-index) .sec-flow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(rgba(18,128,158,.22) 1px, transparent 1.5px) 0 0 / 24px 24px;
+  -webkit-mask-image: radial-gradient(70% 62% at 50% 58%, #000, transparent 82%);
+  mask-image: radial-gradient(70% 62% at 50% 58%, #000, transparent 82%);
+}
+/* the button sits beside the heading, in what was empty space */
+:where(.p-index) .sec-flow .wrap {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  column-gap: 32px;
+  align-items: end;
+}
+:where(.p-index) .sec-flow .head { grid-column: 1; grid-row: 1; margin-bottom: 30px; }
+:where(.p-index) .sec-flow .row { grid-column: 2; grid-row: 1; margin: 0 0 30px; }
+:where(.p-index) .sec-flow h2 { font-size: clamp(32px,3.5vw,50px); }
+:where(.p-index) .pl {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 18px;
+  counter-reset: step;
+}
+:where(.p-index) .pl li {
+  position: relative;
+  counter-increment: step;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 8px 24px;
+  background: rgba(255,255,255,.94);
+  border: 1px solid var(--card-line);
+  border-radius: var(--r-card);
+  box-shadow: var(--card-shadow);
+  transition: border-color .25s ease, translate .35s var(--ease-out), box-shadow .25s ease;
+}
+:where(.p-index) .pl li.on {
+  border-color: rgba(18,128,158,.55);
+  translate: 0 -6px;
+  box-shadow: 0 30px 48px -28px rgba(8,60,86,.5);
+}
+
+/* the stage: pale at rest, and night when its turn comes */
+:where(.p-index) .pl-stage {
+  position: relative;
+  border-radius: var(--r-item);
+  overflow: hidden;
+  background: linear-gradient(170deg, #EEF8FB, #DDF0F6);
+}
+:where(.p-index) .pl-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background:
+    radial-gradient(70% 60% at 50% 62%, rgba(53,208,234,.3), transparent 72%),
+    linear-gradient(170deg, #10344E, #061A2B);
+  transition: opacity .35s ease;
+}
+:where(.p-index) .pl li.on .pl-stage::before { opacity: 1; }
+:where(.p-index) .pl-stage svg {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* the step's number, counted by the list */
+:where(.p-index) .pl-stage::after {
+  content: counter(step);
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font: 700 13.5px var(--mono);
+  box-shadow: 0 0 0 5px rgba(53,208,234,.2);
+  transition: background-color .25s ease, color .25s ease;
+}
+:where(.p-index) .pl li.on .pl-stage::after { background: var(--cyan); color: #04202E; }
+
+:where(.p-index) .pl-base-t { fill: #fff; stroke: rgba(18,128,158,.45); stroke-width: 1; transition: fill .35s ease, stroke .35s ease; }
+:where(.p-index) .pl-base-l { fill: #B7E2EE; transition: fill .35s ease; }
+:where(.p-index) .pl-base-r { fill: #8CCCDD; transition: fill .35s ease; }
+:where(.p-index) .pl li.on .pl-base-t { fill: #123E5B; stroke: #35D0EA; }
+:where(.p-index) .pl li.on .pl-base-l { fill: #1B8DAB; }
+:where(.p-index) .pl li.on .pl-base-r { fill: #0F5F7C; }
+
+:where(.p-index) .pl-scene .ag-solid :is(.t,.l,.r) { stroke: rgba(214,247,253,.65); stroke-width: .8; stroke-linejoin: round; transition: fill .35s ease; }
+:where(.p-index) .pl-scene .ag-a .t { fill: #5FB4CE; }
+:where(.p-index) .pl-scene .ag-a .l { fill: #2F85A4; }
+:where(.p-index) .pl-scene .ag-a .r { fill: #1D6383; }
+:where(.p-index) .pl-scene .ag-b .t { fill: #C6F2FB; }
+:where(.p-index) .pl-scene .ag-b .l { fill: #3FC2DC; }
+:where(.p-index) .pl-scene .ag-b .r { fill: #1B93B1; }
+:where(.p-index) .pl-scene .ag-c .t { fill: #1B567A; }
+:where(.p-index) .pl-scene .ag-c .l { fill: #11405E; }
+:where(.p-index) .pl-scene .ag-c .r { fill: #0A2E47; }
+
+:where(.p-index) .pl-guide { fill: none; stroke: #12809E; stroke-opacity: .6; stroke-width: 1.2; stroke-dasharray: 2 5; }
+:where(.p-index) .pl-wires { fill: none; stroke: #12809E; stroke-opacity: .6; stroke-width: 1.3; }
+:where(.p-index) .pl-stem { fill: none; stroke: #12809E; stroke-opacity: .35; stroke-width: 1; stroke-dasharray: 2 3; }
+:where(.p-index) .pl-node { fill: #2F94B2; stroke: #fff; stroke-width: 1.6; }
+:where(.p-index) .pl-node.out { fill: #35D0EA; stroke-width: 2.6; }
+:where(.p-index) .pl-signal { fill: none; stroke: #0A9FC0; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-index) .pl-loop { fill: none; stroke: #12809E; stroke-width: 1.6; stroke-dasharray: 5 5; }
+:where(.p-index) .pl-screen { fill: #031724; stroke: rgba(139,227,242,.6); }
+:where(.p-index) .pl-title { fill: none; stroke: #E4FBFF; stroke-width: 4.5; stroke-linecap: round; }
+:where(.p-index) .pl-bar { fill: none; stroke: #2BA6C3; stroke-width: 9; stroke-linecap: butt; stroke-dasharray: 100; }
+:where(.p-index) .pl-b4 { stroke: #8BE9F8; }
+:where(.p-index) .pl-trend { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; }
+:where(.p-index) .pl-head { fill: #C6F2FB; stroke: #1B93B1; stroke-width: 1; }
+:where(.p-index) .pl-bed { fill: none; stroke: rgba(18,128,158,.22); stroke-width: 9; }
+:where(.p-index) .pl-run { fill: none; stroke: #0A9FC0; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 9 11; }
+:where(.p-index) .pl-led { fill: none; stroke: #E4FBFF; stroke-width: 3; stroke-linecap: round; }
+:where(.p-index) .pl-pulse { fill: none; stroke: #7DEBFF; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; }
+:where(.p-index) .pl li.on :is(.pl-guide,.pl-loop,.pl-run,.pl-signal) { stroke: #8BE9F8; }
+:where(.p-index) .pl li.on .pl-wires { stroke: #8BE9F8; stroke-opacity: .5; }
+:where(.p-index) .pl li.on .pl-stem { stroke: #8BE9F8; }
+:where(.p-index) .pl li.on .pl-signal { stroke: #fff; filter: drop-shadow(0 0 5px #35D0EA); }
+:where(.p-index) .pl li.on .pl-bed { stroke: rgba(139,233,248,.2); }
+
+/* each scene works while its step has the floor */
+:where(.p-index) .pl.live .on .pl-float { animation: pl-fall 2.4s ease-in-out infinite alternate; }
+:where(.p-index) .pl.live .on .pl-f1 { animation-delay: -.8s; }
+:where(.p-index) .pl.live .on .pl-f2 { animation-delay: -1.6s; }
+@keyframes pl-fall { to { translate: 6px 14px; } }
+:where(.p-index) .pl.live .on .pl-signal { animation: pl-draw 1.5s var(--ease-out) infinite; }
+:where(.p-index) .pl.live .on :is(.pl-bar,.pl-trend) { animation: pl-draw .8s var(--ease-out) both; }
+:where(.p-index) .pl.live .on .pl-b1 { animation-delay: .08s; }
+:where(.p-index) .pl.live .on .pl-b2 { animation-delay: .16s; }
+:where(.p-index) .pl.live .on .pl-b3 { animation-delay: .24s; }
+:where(.p-index) .pl.live .on .pl-b4 { animation-delay: .32s; }
+:where(.p-index) .pl.live .on .pl-trend { animation-delay: .5s; }
+@keyframes pl-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+:where(.p-index) .pl.live .on .pl-run { animation: pl-spin 1s linear infinite; }
+@keyframes pl-spin { to { stroke-dashoffset: -20; } }
+:where(.p-index) .pl.live .on .pl-pulse { animation: pl-draw 1.4s linear infinite; }
+:where(.p-index) .pl.live .on .pl-led { animation: pl-blink 1.2s steps(2) infinite; }
+:where(.p-index) .pl.live .on .pl-led1 { animation-delay: -.4s; }
+:where(.p-index) .pl.live .on .pl-led2 { animation-delay: -.8s; }
+@keyframes pl-blink { 50% { stroke-opacity: .25; } }
+
+/* the track, and the data on it */
+:where(.p-index) .pl-track {
+  position: relative;
+  height: 14px;
+  margin: 12px -8px 4px;
+}
+:where(.p-index) .pl-track::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 6px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(18,128,158,.5), rgba(53,208,234,.5));
+}
+/* across the gap to the next card */
+:where(.p-index) .pl li:not(:last-child) .pl-track::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 6px;
+  width: 20px;
+  height: 2px;
+  background: var(--cyan);
+}
+:where(.p-index) .pl-packets {
+  position: absolute;
+  inset: 0;
+}
+:where(.p-index) .pl-packets i {
+  position: absolute;
+  top: 2px;
+  left: calc(16% + var(--k) * 32%);
+  width: 10px;
+  height: 10px;
+  background: var(--cyan-deep);
+  box-shadow: 0 0 0 3px #fff;
+}
+/* after the first step the records are still mixed shapes; later they are alike and evenly spaced */
+:where(.p-index) .pl-p0 i:nth-child(1) { rotate: 24deg; border-radius: 2px; }
+:where(.p-index) .pl-p0 i:nth-child(2) { top: -1px; border-radius: 50%; width: 7px; height: 7px; }
+:where(.p-index) .pl-p0 i:nth-child(3) { top: 5px; rotate: 45deg; width: 8px; height: 8px; }
+:where(.p-index) .pl-p1 i { border-radius: 3px; }
+:where(.p-index) .pl-p2 i { border-radius: 50%; background: #0A9FC0; }
+:where(.p-index) .pl-p3 i { border-radius: 50%; background: var(--cyan); box-shadow: 0 0 0 3px #fff, 0 0 10px 3px rgba(53,208,234,.7); }
+:where(.p-index) .pl.live .pl-packets i { animation: pl-pass 3.6s linear infinite; animation-delay: calc(var(--k) * -1.2s); left: 0; }
+@keyframes pl-pass {
+  from { left: 2%; opacity: 0; }
+  12%, 88% { opacity: 1; }
+  to { left: 96%; opacity: 0; }
+}
+
+:where(.p-index) .pl h3 {
+  margin: 8px 12px 8px;
+  font-size: 18.5px;
+  color: var(--ink);
+}
+:where(.p-index) .pl p {
+  margin: 0 12px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+/* how long this step keeps the floor */
+:where(.p-index) .pl li > b {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 10px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--cyan-deep);
+  transform-origin: left;
+  scale: 0 1;
+}
+:where(.p-index) .pl li.on > b { scale: 1 1; }
+:where(.p-index) .pl.touring li.on > b { animation-name: ag-fill; animation-timing-function: linear; animation-fill-mode: both; }
+
+@media (max-width:1080px) {
+  :where(.p-index) .pl { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  :where(.p-index) .pl li:nth-child(2n) .pl-track::after { display: none; }
+  :where(.p-index) .pl-stage svg { height: 214px; }
+}
+@media (max-width:760px) {
+  :where(.p-index) .sec-flow .wrap { grid-template-columns: minmax(0,1fr); }
+  /* the button returns to the end on a narrow screen */
+  :where(.p-index) .sec-flow .row { grid-column: 1; grid-row: auto; margin: 28px 0 0; }
+}
+@media (max-width:600px) {
+  :where(.p-index) .pl { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  :where(.p-index) .pl-stage svg { height: 168px; }
+  :where(.p-index) .pl li { padding-bottom: 20px; }
+  :where(.p-index) .pl-track { margin-block: 8px 0; }
+  :where(.p-index) .pl li .pl-track::after { display: none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  :where(.p-index) .pl li { translate: none!important; }
+}
+
 /* ---------- process steps: cards joined by one line ---------- */
 :where(.p-index) .flow {
   gap: 20px;

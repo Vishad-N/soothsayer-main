@@ -8,6 +8,7 @@ import { AugentShowcase } from "@/components/home/AugentShowcase";
 import { CompetencyWheel } from "@/components/home/CompetencyWheel";
 import { CtaCity } from "@/components/home/CtaCity";
 import { Darwin } from "@/components/home/Darwin";
+import { Pipeline, type Step } from "@/components/home/Pipeline";
 import { Results, ResultsBackground } from "@/components/home/Results";
 import { TriptychHero } from "@/components/home/TriptychHero";
 import { INDUSTRY_PAGES } from "@/lib/industries";
@@ -26,6 +27,13 @@ const seed = (n: number) => n * 37 + 712;
 
 const SECTORS = ["mfg", "retail", "ins", "energy", "health"] as const;
 const industryHref = (key: (typeof SECTORS)[number]) => INDUSTRY_PAGES.find((i) => i.key === key)!.href;
+
+const DELIVERY: Step[] = [
+  ["Data engineering", "Ingest, store and prepare structured and unstructured data for machine learning."],
+  ["Machine learning modelling", "Build models that improve over time with limited human intervention."],
+  ["Application development", "Put a dashboard or interface in front of the people who need the answer."],
+  ["DevOps and MLOps", "Deploy, monitor and maintain the solution in production."],
+];
 
 const DARWIN: [letter: string, name: string, text: string][] = [
   ["D", "Data", "Know where data comes from, who may use it and how good it is."],
@@ -79,13 +87,8 @@ export default function HomePage() {
       <section className="s s-white sec-flow">
         <div className="wrap">
           <Head title="From raw data to a system in daily use" lede="We stay through deployment and model management, on major cloud or on-premise infrastructure." />
-          <ol className="flow" style={{ "--n": 4 } as CSSProperties}>
-            <li><h3>Data engineering</h3><p>Ingest, store and prepare structured and unstructured data for machine learning.</p></li>
-            <li><h3>Machine learning modelling</h3><p>Build models that improve over time with limited human intervention.</p></li>
-            <li><h3>Application development</h3><p>Put a dashboard or interface in front of the people who need the answer.</p></li>
-            <li><h3>DevOps and MLOps</h3><p>Deploy, monitor and maintain the solution in production.</p></li>
-          </ol>
-          <div className="row" style={{ marginTop: 44 }}><Button href="/bespoke-ai">How bespoke AI works</Button></div>
+          <Pipeline steps={DELIVERY} />
+          <div className="row"><Button href="/bespoke-ai">How bespoke AI works</Button></div>
         </div>
       </section>
 
