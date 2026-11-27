@@ -3,16 +3,36 @@
 import { seeded } from "../random";
 import { createStage, monoFont, prefersReducedMotion, type Size } from "../stage";
 
-interface Rect { x: number; y: number; w: number; h: number }
+export interface Rect { x: number; y: number; w: number; h: number }
 type Pair = [number, number];
 /* where a point should be, how it looks: x, y, colour, opacity, radius */
 type Target = [number, number, string, number, number];
 
 const TAU = Math.PI * 2;
-const CYAN = "#00B4D8", ICE = "#AADEEF", DUSK = "#6093B1", WHITE = "#FFFFFF";
+const WHITE = "#FFFFFF";
+
+/** What changes between the home hero and the redesign preview. */
+export interface TriptychLook {
+  signal: string;
+  /** The anomalies and the better plan. */
+  accent: string;
+  ice: string;
+  dusk: string;
+  /** Text on a filled label. */
+  onSolid: string;
+  /** Behind a label, and inside the history markers. */
+  backing: string;
+  font: (weight: number, size: number) => string;
+}
+const HOME_LOOK: TriptychLook = { signal: "#00B4D8", accent: WHITE, ice: "#AADEEF", dusk: "#6093B1", onSolid: "#0F3147", backing: "6,31,49", font: monoFont };
+
+export interface TriptychLabels { axes: [string, string][]; drivers: string[] }
 const TITLES = ["Exploratory analysis", "Forecasting", "Optimization"];
 /* horizontal and vertical axis names */
-const AXES: [string, string][] = [["Input", "Outcome"], ["Time", "Value"], ["Cost", "Service level"]];
+const HOME_LABELS: TriptychLabels = {
+  axes: [["Input", "Outcome"], ["Time", "Value"], ["Cost", "Service level"]],
+  drivers: ["Factor A", "Factor B", "Factor C", "Factor D"],
+};
 
 /* explain: dot-matrix bars for the drivers, as columns of four dots */
 const DRIVERS = [19, 14, 9, 5];
@@ -32,16 +52,22 @@ const frontier = (x: number) => .88 - .74 * (1 - Math.exp(-3.2 * (x - .08))) / (
 const BEST: Pair = [.38, frontier(.38)];
 const SEARCH: Pair[] = [[.74, .7], [.65, .56], [.67, .45], [.54, .5], [.5, .36], [.42, .46], BEST];
 
-export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
+export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag, look = HOME_LOOK, labels: first = HOME_LABELS, layout }: {
   canvas: HTMLCanvasElement;
   /** The headline buttons: the drawing starts to the right of them on wide screens. */
-  verbs: HTMLElement;
+  verbs?: HTMLElement;
+  look?: TriptychLook;
+  labels?: TriptychLabels;
+  /** Where to draw when the canvas has its own place in the layout. */
+  layout?: (s: Size) => Rect;
   /** The whole hero section, which receives the pointer. */
   hero: HTMLElement;
   /** Called when the visitor moves "now" on the forecast. */
   onDrag: () => void;
 }) {
   const reduce = prefersReducedMotion();
+  const { signal: CYAN, accent: ACCENT, ice: ICE, dusk: DUSK } = look;
+  let labels = first;
   const R = seeded(7), N = 560;
   const gauss = () => Math.sqrt(-2 * Math.log(R() + 1e-9)) * Math.cos(TAU * R());
   const P = Array.from({ length: N }, () => ({ u: R(), g: gauss(), g2: gauss(), a: R() * TAU, x: 0, y: 0, vx: 0, vy: 0, k: .006 + R() * .012 }));
@@ -53,6 +79,7 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
   let plot: Rect = { x: 0, y: 0, w: 120, h: 100 };
 
   const area = (s: Size): Rect => {
+    if (layout || !verbs) return layout ? layout(s) : { x: 16, y: 16, w: s.w - 32, h: s.h - 32 };
     if (s.w <= 900) return { x: 16, y: 20, w: s.w - 32, h: s.h - 50 };
     const left = verbs.getBoundingClientRect().left - cv.getBoundingClientRect().left;
     /* clear whichever runs furthest: a headline button or the paragraph under it */
@@ -82,7 +109,7 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
       }
       const u = .03 + p.u * .94, x = px(u * SCATTER_W);
       if (i % 43 === 0) { /* records the model does not explain */
-        return [x, py(clamp(fit(u) + (p.g > 0 ? 1 : -1) * (.2 + .05 * Math.abs(p.g2)), .05, .96)), WHITE, 1, 3.2];
+        return [x, py(clamp(fit(u) + (p.g > 0 ? 1 : -1) * (.2 + .05 * Math.abs(p.g2)), .05, .96)), ACCENT, 1, 3.2];
       }
       const off = clamp(p.g, -2.3, 2.3) * .048;
       return [x, py(clamp(fit(u) + off + Math.sin(t / 2200 + p.a) * .004, .02, .98)), Math.abs(p.g) < .8 ? ICE : DUSK, .85, 2];
@@ -126,14 +153,14 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
       const ring = (x: number, y: number, r: number, colour: string) => { g.strokeStyle = colour; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, r, 0, TAU); g.stroke(); };
       /* a label on its own backing, so it stays readable over the points; kept inside the box */
       const tag = (text: string, x: number, y: number, align: CanvasTextAlign = 'left', colour = '#DCEBF3', solid = '') => {
-        g.font = monoFont(600, small ? 10.5 : 12);
+        g.font = look.font(600, small ? 10.5 : 12);
         const w = g.measureText(text).width + 14;
         const left = clamp(align === 'left' ? x : align === 'right' ? x - w : x - w / 2, box.x, Math.max(box.x, box.x + box.w - w));
-        g.fillStyle = solid || 'rgba(6,31,49,.86)'; g.beginPath(); g.roundRect(left, y - 10, w, 20, 10); g.fill();
-        g.fillStyle = solid ? '#0F3147' : colour; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(text, left + 7, y + .5);
+        g.fillStyle = solid || `rgba(${look.backing},.86)`; g.beginPath(); g.roundRect(left, y - 10, w, 20, 10); g.fill();
+        g.fillStyle = solid ? look.onSolid : colour; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(text, left + 7, y + .5);
       };
       const text = (value: string, x: number, y: number, colour = '#BBD6E4', align: CanvasTextAlign = 'left') => {
-        g.font = monoFont(600, small ? 10.5 : 12); g.fillStyle = colour; g.textAlign = align; g.textBaseline = 'middle'; g.fillText(value, x, y);
+        g.font = look.font(600, small ? 10.5 : 12); g.fillStyle = colour; g.textAlign = align; g.textBaseline = 'middle'; g.fillText(value, x, y);
       };
 
       /* grid, axes and their names */
@@ -141,7 +168,7 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
       for (let i = 1; i <= 8; i++) line([[px((i / 8) * right), plot.y], [px((i / 8) * right), py(1)]], 'rgba(152,192,219,.11)');
       for (let j = 0; j < 5; j++) line([[plot.x, py(j / 5)], [px(right), py(j / 5)]], 'rgba(152,192,219,.11)');
       line([[plot.x, plot.y], [plot.x, py(1)], [px(right), py(1)]], 'rgba(170,222,239,.5)', 1.2);
-      const [across, up] = AXES[mode];
+      const [across, up] = labels.axes[mode];
       text(`${across} →`, px(right), py(1) + 14, '#98C0DB', 'right');
       g.save(); g.translate(plot.x - 13, plot.y); g.rotate(-Math.PI / 2); text(`${up} →`, 0, 0, '#98C0DB', 'right'); g.restore();
       g.fillStyle = CYAN; g.fillRect(box.x, box.y + 8, 3, 14);
@@ -199,17 +226,17 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
           let first: Pair | null = null;
           for (let i = Math.ceil(BAR_DOTS / 43) * 43; i < N; i += 43) {
             const pulse = reduce ? 0 : (Math.sin(t / 380 + i) + 1) * 1.5;
-            ring(P[i].x, P[i].y, 7 + pulse, 'rgba(255,255,255,.75)');
+            g.globalAlpha = found * .75; ring(P[i].x, P[i].y, 7 + pulse, ACCENT); g.globalAlpha = found;
             /* the label goes on the highest anomaly in the middle of the chart */
             const u = (P[i].x - plot.x) / (plot.w * SCATTER_W);
             if (u > .12 && u < .6 && (!first || P[i].y < first[1])) first = [P[i].x, P[i].y];
           }
-          if (first) tag('Anomaly', first[0], first[1] - 22, 'center', WHITE);
+          if (first) tag('Anomaly', first[0], first[1] - 22, 'center', ACCENT);
           g.globalAlpha = 1;
         }
 
         text('What drives it', px(BARS_X), py(.045), WHITE);
-        DRIVERS.forEach((_, bar) => text(`Factor ${'ABCD'[bar]}`, px(BARS_X), py(barY(bar))));
+        DRIVERS.forEach((_, bar) => text(labels.drivers[bar], px(BARS_X), py(barY(bar))));
       }
 
       if (mode === 1) {
@@ -219,7 +246,7 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
         past.push([nx, ey]);
         line(past, WHITE, 2.2);
         /* regular readings along the history */
-        for (let u = .04; u < nowT - .02; u += .08) { dot(px(u), py(obs(u)), 3.6, '#061F31'); ring(px(u), py(obs(u)), 3.6, WHITE); }
+        for (let u = .04; u < nowT - .02; u += .08) { dot(px(u), py(obs(u)), 3.6, `rgb(${look.backing})`); ring(px(u), py(obs(u)), 3.6, WHITE); }
         /* the central forecast flows away from now */
         const reach = show(.3, 1.6), ahead: Pair[] = [];
         for (let u = nowT; u <= nowT + (1 - nowT) * reach + .001; u += .02) { const d = u - nowT; ahead.push([px(u), py(obs(nowT) - d * .3 + .025 * Math.sin(d * 18))]); }
@@ -252,12 +279,12 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
         tag('Current plan', start[0], start[1] + 24, 'center', WHITE);
 
         const done = walk >= SEARCH.length - 1.02, best: Pair = [px(BEST[0]), py(BEST[1])];
-        if (done && !reduce) { const wave = (t / 1100) % 1; g.globalAlpha = 1 - wave; ring(best[0], best[1], 12 + wave * 24, CYAN); g.globalAlpha = 1; }
+        if (done && !reduce) { const wave = (t / 1100) % 1; g.globalAlpha = 1 - wave; ring(best[0], best[1], 12 + wave * 24, ACCENT === WHITE ? CYAN : ACCENT); g.globalAlpha = 1; }
         if (!done) { dot(here[0], here[1], 6, CYAN); ring(here[0], here[1], 11, 'rgba(0,180,216,.6)'); }
-        g.fillStyle = done ? WHITE : CYAN; g.beginPath();
+        g.fillStyle = done ? ACCENT : CYAN; g.beginPath();
         for (let i = 0; i < 10; i++) { const r = i % 2 ? 5 : 12, a = i * TAU / 10 - TAU / 4; g[i ? 'lineTo' : 'moveTo'](best[0] + Math.cos(a) * r, best[1] + Math.sin(a) * r); }
         g.fill();
-        tag('Better plan', best[0] - 16, best[1] - 18, 'right', '', done ? WHITE : CYAN);
+        tag('Better plan', best[0] - 16, best[1] - 18, 'right', '', done ? ACCENT : CYAN);
         tag('Efficient frontier', px(.94), py(frontier(.94)) - 20, 'right', ICE);
         tag('Possible plans', px(.94), py(.92), 'right');
       }
@@ -272,6 +299,7 @@ export function createTriptych({ canvas: cv, verbs, hero: heroEl, onDrag }: {
   heroEl.addEventListener('pointermove', move);
 
   return {
+    setLabels(next: TriptychLabels) { labels = next; view.draw(); },
     setMode(next: number) {
       if (next !== mode) since = -1;
       mode = next; cv.style.cursor = next === 1 ? 'ew-resize' : 'default'; view.draw();

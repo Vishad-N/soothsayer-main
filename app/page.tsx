@@ -2,10 +2,12 @@ import type { CSSProperties } from "react";
 import { Backdrop } from "@/components/Backdrop";
 import { Cta } from "@/components/Cta";
 import { Divider } from "@/components/Divider";
-import { Seen } from "@/components/Seen";
 import { Tabs } from "@/components/Tabs";
 import { CapabilityExplorer } from "@/components/home/CapabilityExplorer";
+import { AugentShowcase } from "@/components/home/AugentShowcase";
 import { CompetencyWheel } from "@/components/home/CompetencyWheel";
+import { Darwin } from "@/components/home/Darwin";
+import { Results, ResultsBackground } from "@/components/home/Results";
 import { TriptychHero } from "@/components/home/TriptychHero";
 import { INDUSTRY_PAGES } from "@/lib/industries";
 import { Accordion } from "@/components/ui/Accordion";
@@ -45,8 +47,6 @@ export default function HomePage() {
     <div className="p-index">
       <TriptychHero seed={seed(0)} />
 
-      <Divider kind="fan" from="deep" to="white" />
-
       <section className="s-white clients" aria-label="Companies we have helped">
         <div className="wrap clients-in">
           <h2>Companies we have helped</h2>
@@ -59,41 +59,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="s s-white grid-bg">
-        <Backdrop kind="mesh" seed={seed(1)} variant="right" className="vx-right" />
+      <section className="s s-mist sec-results">
+        <ResultsBackground />
         <div className="wrap">
           <Head title="Results that matter" lede="Four measures Soothsayer publishes about the effect of its work." />
-          <Seen className="results">
-            <div className="r r-money">
-              <strong>$150M+</strong>
-              <p>in procurement impact</p>
-              <svg viewBox="0 0 600 130" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 118 C80 112 120 120 180 96 S290 100 350 70 S470 66 600 8 L600 130 L0 130Z" fill="#38627E" opacity=".12" />
-                <path pathLength="1" d="M0 118 C80 112 120 120 180 96 S290 100 350 70 S470 66 600 8" fill="none" stroke="#38627E" strokeWidth="3" vectorEffect="non-scaling-stroke" />
-              </svg>
-            </div>
-            <div className="r r-waffle">
-              <div className="waffle" aria-hidden="true">
-                {Array.from({ length: 100 }, (_, i) => <i key={i} style={delay(i)} className={i < 70 ? "on" : undefined} />)}
-              </div>
-              <div><strong>70%</strong><p>reduction in manual processes</p></div>
-            </div>
-            <div className="r r-ten">
-              <strong>10x</strong>
-              <p>return on investment, forecasting to fulfilment</p>
-              <div className="tenx" aria-hidden="true">
-                <b />
-                <span>{Array.from({ length: 10 }, (_, i) => <i key={i} style={delay(i * 7)} />)}</span>
-              </div>
-            </div>
-            <div className="r r-people"><strong>25,000+</strong><p>leaders and professionals trained</p></div>
-          </Seen>
+          <Results />
         </div>
       </section>
 
-      <Divider kind="histogram" from="white" to="ink" />
-
-      <section className="s s-ink" id="capabilities">
+      <section className="s s-ink sec-cap" id="capabilities">
         <Backdrop kind="circuit" seed={seed(2)} />
         <div className="wrap">
           <Head title="Eight ways we apply AI" lede="Point at a capability to see the shape of the problem it solves." />
@@ -101,9 +75,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Divider kind="halftone" from="ink" to="mist" />
-
-      <section className="s s-mist dots-bg">
+      <section className="s s-white sec-flow">
         <div className="wrap">
           <Head title="From raw data to a system in daily use" lede="We stay through deployment and model management, on major cloud or on-premise infrastructure." />
           <ol className="flow" style={{ "--n": 4 } as CSSProperties}>
@@ -116,29 +88,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Divider kind="contour" from="mist" to="steel" />
-
-      <section className="s s-steel aug">
-        <Backdrop kind="neural" seed={seed(3)} className="vx-promo" />
-        <div className="wrap aug-in">
-          <div>
+      <section className="s s-deep aug">
+        <div className="wrap">
+          <AugentShowcase>
             <h2>AuGENT, enterprise generative AI inside your own cloud</h2>
             <p>It goes beyond chat to reason, automate and adapt to your workflows, while your data stays under your control.</p>
             <div className="row"><Button href="/augent" kind="sky">Explore AuGENT</Button></div>
-          </div>
-          <Seen as="ul" className="stack3d">
-            <li><strong>Visual no-code workflow builder</strong></li>
-            <li><strong>Multi-model orchestration</strong></li>
-            <li><strong>Retrieval with scoring, versioning and traceability</strong></li>
-            <li><strong>Live code execution</strong></li>
-            <li><strong>Structured and unstructured data</strong></li>
-          </Seen>
+          </AugentShowcase>
         </div>
       </section>
 
-      <Divider kind="bell" from="steel" to="white" />
-
-      <section className="s s-white">
+      <section className="s s-mist sec-ind">
         <Backdrop kind="mesh" seed={seed(4)} variant="left" className="vx-left" />
         <div className="wrap">
           <Head title="Work grounded in your industry" lede="Pick a sector to see recent problems we have taken on." />
@@ -162,19 +122,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Divider kind="signal" from="white" to="deep" />
-
-      <section className="s s-deep grid-bg">
-        <Backdrop kind="grid" seed={seed(5)} />
+      <section className="s s-ink sec-comp">
         <div className="wrap">
           <Head title="Building digital competency" lede="A six-domain framework for organisations that want AI capability to last beyond the first project." />
           <CompetencyWheel />
         </div>
       </section>
 
-      <Divider kind="ruler" from="deep" to="mist" />
-
-      <section className="s s-mist">
+      <section className="s s-white sec-idp">
         <Backdrop kind="mesh" seed={seed(6)} variant="right" className="vx-right" />
         <div className="wrap">
           <Head title="Intelligent document processing" lede="Agentic processing that carries a document from inbox to ERP, with checks along the way." />
@@ -189,21 +144,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Divider kind="steps" from="mist" to="white" />
-
-      <section className="s s-white darwin">
-        <Backdrop kind="mesh" seed={seed(7)} variant="left" className="vx-left" />
+      <section className="s s-mist darwin">
         <div className="wrap">
-          <Head title="Responsible AI by design" lede="Our DARWIN framework puts governance into the build instead of adding it afterwards." />
-          <Tabs className="darwin-t" label="DARWIN framework" tabs={DARWIN.map(([letter, name, text], i) => ({
-            tabId: `dt${i}`, panelId: `dp${i}`, label: letter, panel: <><h3>{name}</h3><p>{text}</p></>,
-          }))} />
+          <Darwin items={DARWIN}>
+            <Head title="Responsible AI by design" lede="Our DARWIN framework puts governance into the build instead of adding it afterwards." />
+          </Darwin>
         </div>
       </section>
 
-      <Divider kind="network" from="white" to="ink" />
-
-      <section className="s s-ink dots-bg">
+      <section className="s s-ink dots-bg sec-train">
         <div className="wrap train">
           <div>
             <h2>Your team learns while the work gets built</h2>
@@ -220,7 +169,7 @@ export default function HomePage() {
 
       <Divider kind="learning" from="ink" to="white" />
 
-      <section className="s s-white">
+      <section className="s s-white sec-pods">
         <div className="wrap">
           <Head title="SoothSight podcast" lede="Conversations about data science with people who lead and practise it." />
           <ul className="pods">
@@ -237,7 +186,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="s s-mist">
+      <section className="s s-mist sec-news">
         <Backdrop kind="mesh" seed={seed(8)} variant="bottom" className="vx-bottom" />
         <div className="wrap two">
           <div>

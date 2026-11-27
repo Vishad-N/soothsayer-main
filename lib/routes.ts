@@ -33,7 +33,8 @@ export const INDUSTRY_LINKS: readonly { href: string; name: string; summary: str
 
 /** Industry pages open on a dark hero, like the hub above them. */
 export const headerTheme = (pathname: string) =>
-  PAGES.find((p) => p.href === pathname)?.header ?? (INDUSTRY_LINKS.some((l) => l.href === pathname) ? "dark" : "light");
+  PAGES.find((p) => p.href === pathname)?.header ??
+  (pathname.startsWith("/preview/") || INDUSTRY_LINKS.some((l) => l.href === pathname) ? "dark" : "light");
 
 export interface FooterLink { label: string; href: string }
 

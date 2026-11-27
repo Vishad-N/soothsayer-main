@@ -36,11 +36,27 @@ lib/art/             static SVG generators: section dividers, industry illustrat
 - Seeds are `n * 37 + base`, where `n` is the order of the background on that page. They reproduce the approved arrangements, so changing one changes that drawing.
 - `<Divider kind from to flip />` joins two section surfaces. `from` and `to` must match the sections above and below.
 
+The home page is the exception. Since the visual refresh of 27 November 2026 its sections meet edge to edge, and it keeps only the animated `learning` divider, whose surfaces (`ink` to `white`) must still match its neighbours. Its card, accent and surface styles are in `app/home.css`.
+
+"Results that matter" (`components/home/Results.tsx`, geometry in `lib/art/results.ts`) counts each figure out in units: 150 coins, 100 tiles with 70 removed, 1 and 10 blocks, 250 seats. Keep the counts and the unit keys true to the figures. The icons in `app/assets/3d` are the clay renders from 3dicons.co (CC0), with the white background removed and recoloured in teal.
+
+On the home page, AuGENT is `AugentShowcase` with the drawing in `AugentCloud` (modules are in the order of the five features; it is an idea of the architecture, not a product screen). Digital competency is `CompetencyWheel`, with its geometry and symbols in `lib/art/competency.ts`.
+
+DARWIN is `Darwin` (the six letters are its tabs) with the scene on each layer in `DarwinLayers`. `IsoShapes` and `components/useEased.ts` are shared by these home drawings.
+
+The footer (every page) shows the four office clocks under a day and night map: `components/layout/OfficeDay.tsx`, drawn by `lib/canvas/daymap.ts`, with the sun's position from `lib/sun.ts`. Daylight and the sun and moon on each dial are calculated, not decoration, so keep them true.
+
 ## Content
 
 Facts, figures and client names come from soothsayeranalytics.com as read in late November 2026. Do not invent metrics, clients or claims. The AuGENT workflow board, the home hero animation and the industry hero diagrams are labelled as illustrative; keep those labels.
 
 The six pages under `/industries/` take their wording from the client document "Soothsayer Website Industry Pages" (24 November 2026). `lib/industry-copy.ts` holds it word for word, including US spelling. `/industries/[slug]` renders all six. Names and menu summaries are repeated in `INDUSTRY_LINKS` (`lib/routes.ts`) so the header does not ship the full copy; change both together.
+
+## Landing page redesign (preview)
+
+`/preview/a` and `/preview/b` hold the three screens for client approval from the redesign plan of 27 November 2026: hero, capabilities and close, in two headline options (`lib/preview.ts`). They are `noindex` and leave `/` unchanged. Their colours and fonts (Source Serif 4, IBM Plex Mono) are scoped to `.p-preview` and do not follow the type rule above. The plan suggests Tailwind-based component libraries; those behaviours are written in plain CSS instead.
+
+Needs client approval: all headlines (option B is our own alternative), the grouping of the eight capabilities under Explain, Predict and Optimize, and the illustrative axis and driver names in the hero. The other six sections, navigation and footer are not built. They also wait on approved logos, evidence for the four numbers, AuGENT screenshots and one measured result per featured case.
 
 ## Checked so far
 
