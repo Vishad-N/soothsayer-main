@@ -19,3 +19,11 @@ out/
 .DS_Store
 Thumbs.db
 .idea/
+
+# private copy of the old site, taken during migration
+migration/snapshot/
+
+# videos are served from Cloudflare R2 or Cloudinary and are never committed
+*.mp4
+*.webm
+*.mov

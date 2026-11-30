@@ -4,7 +4,7 @@ The redesigned site as a Next.js 16 project (App Router, TypeScript, plain CSS).
 
 ## Run it
 
-You need Node.js 20.9 or newer.
+You need Node.js 22.12 or newer (22.22.2 or newer avoids warnings from Sanity's tools).
 
 ```bash
 npm install
@@ -23,17 +23,7 @@ A good first message:
 
 ## Pages
 
-| Route | Page |
-| --- | --- |
-| `/` | Home |
-| `/bespoke-ai` | Bespoke AI |
-| `/augent` | AuGENT |
-| `/services` | Services |
-| `/industries` | Industries |
-| `/case-studies` | Case studies |
-| `/about` | About |
-| `/careers` | Careers |
-| `/contact` | Contact |
+Main pages: `/`, `/bespoke-ai`, `/augent`, `/services`, `/industries` (and six industry pages), `/case-studies`, `/about`, `/careers`, `/contact`. The old site's other pages are served at their old addresses, with case studies, blog posts, media articles and jobs read from Sanity, or from `content/` while Sanity is not configured. See [docs/editing.md](docs/editing.md).
 
 ## Fonts
 
@@ -44,19 +34,13 @@ A good first message:
 
 Every page is prerendered, but the site runs on the Next.js server (`next start`), which also sends the security headers in `next.config.ts`.
 
-Set one environment variable on the host **before building**:
-
-| Variable | Value |
-| --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Public address with no trailing slash, e.g. `https://example.com` |
-
-It sets canonical links, social cards, `sitemap.xml` and `robots.txt`. If unset, Vercel's production domain is used, and elsewhere `https://soothsayeranalytics.com`.
+Set the variables listed in `.env.example` on the host **before building**. `NEXT_PUBLIC_SITE_URL` sets canonical links, social cards, `sitemap.xml` and `robots.txt`, and defaults to `https://soothsayeranalytics.com`.
 
 - **Vercel:** import the Git repository. The Next.js defaults work. Preview deployments are blocked from search engines.
-- **Other Node hosts** (Railway, Render, a VM): use Node 22, build with `npm ci && npm run build`, start with `npm start`. The server reads `PORT`.
+- **Other Node hosts** (Railway, Render, a VM): use Node 22.22.2 or newer, build with `npm ci && npm run build`, start with `npm start`. The server reads `PORT`.
 
 GitHub Actions (`.github/workflows/ci.yml`) runs the type check and build on pull requests and pushes to `main`.
 
 ### Before replacing the live site
 
-Case studies, service pages, media, blog and legal pages still link to `soothsayeranalytics.com`. If this project takes over that domain, those links will return "Page not found" until the pages are rebuilt or moved to another address (update `SITE` in `lib/data.ts`) and old URLs are redirected. See "Open items" in `CLAUDE.md`.
+Work through [migration/launch-checklist.md](migration/launch-checklist.md).

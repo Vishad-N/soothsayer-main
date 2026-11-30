@@ -105,8 +105,8 @@ export function Header() {
               ))}
             </div>
           )))}
-          <a href="https://soothsayeranalytics.com/media" target="_blank" rel="noopener">Media</a>
-          <a href="https://soothsayeranalytics.com/blog" target="_blank" rel="noopener">Blog</a>
+          <Link href="/media">Media</Link>
+          <Link href="/blog">Blog</Link>
         </div>
       </header>
     </>

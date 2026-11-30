@@ -1,0 +1,2752 @@
+[
+ {
+  "slug": "closing-the-ai-gap-in-manufacturing",
+  "title": "Closing the AI Gap in Manufacturing",
+  "publishedAt": "2026-01-09",
+  "cover": {
+   "src": "/public/home/assets/blog-images/closing-the-ai-gap.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Deep Learning",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Why structure, mindset, and human partnership now matter more than models",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "In boardrooms and plant control rooms alike, AI has moved from curiosity to expectation. Investments are ramping up quickly. In manufacturing alone, annual AI spending is already around ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "1.77 billion USD in the United States, 1.31 billion in Europe, and 1.2 billion in the GCC,",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": " with sharp year-over-year growth. Yet the results on the ground tell a different story. Around ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "70 percent of digital manufacturing investments fail to meet their goals, and 80 percent of AI projects never reach deployment.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": " One in four companies does not even measure value from AI initiatives. This is the AI Gap. Capital and enthusiasm are abundant. Real, measurable impact is not.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "This article looks at how to close that gap through three lenses:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "How AI has evolved into today’s agentic, action-taking systems",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Why executives need a copilot mindset, not a replacement mindset",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "How the ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": "DARWIN",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": " framework and disciplined rollout turn pilots into plant-wide value",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Along the way, we will ground these ideas in a concise case study and a practical view of ROI and responsible metrics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "From statistics to agents: why the gap is not about technology",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "AI is often equated with one experience: a chat interface that responds to prompts. In manufacturing, that picture is incomplete. If you zoom out, AI in industry follows a clear technology evolution. The journey starts with ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "statistics",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": " in the 1800s, when plants first began to summarize historical data such as yield and defect counts.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "From there:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kv",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "1950s – Artificial Intelligence:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ku",
+      "text": "Early attempts to “build a brain” through rules and logic, which seeded modern automation.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kw",
+      "text": "1980s – Machine Learning:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": " Algorithms started to learn patterns from data, enabling predictive maintenance and yield estimation.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k11",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "2000s – Data Science:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k10",
+      "text": " Engineering practices for running these models on very large datasets as historians, PLCs, and SCADA systems matured.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k12",
+      "text": "2010s – Deep Learning:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "Perception entered the factory, with models that can “see” defects, read text, or analyze audio",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k17",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "2017 onward – Generative AI:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k16",
+      "text": " Systems that not only predict but also generate designs, plans, and code.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k18",
+      "text": "2022 onward – Agentic AI:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": " Multiple models working together to generate outputs and trigger actions, such as placing an order or recommending a control move.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "In other words, technology is no longer the bottleneck. The real constraints are structural: picking the right problems, aligning data, integrating with workflows, and governing deployment.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "That is the heart of the AI Gap.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "AI as a copilot, not a replacement",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1l",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": "In many plants, AI discussions still trigger a quiet question among operators and engineers: “Is this meant to replace me?” The answer should be clear: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1i",
+      "text": "No.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": " Framed correctly, AI is an ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1k",
+      "text": "enabler:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1n",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1m",
+      "text": "It surfaces issues earlier, so experts can act while there is still room to maneuver.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1p",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1o",
+      "text": "It compresses the time between event, insight, and response.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1r",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1q",
+      "text": "It makes expert judgment scalable, by encoding patterns and playbooks that once lived in a few experienced heads.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1t",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1s",
+      "text": "To see what this looks like in practice, it helps to ground the mindset shift in a real operational setting. Consider a straightening line operator at a seamless pipe facility. His challenge had nothing to do with algorithms -it was timing. By the time a pipe cooled and its straightness measurement became available, every corrective adjustment he made was already 40 minutes behind the process.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1u",
+      "text": "In contexts like this, AI’s value is not in stepping into his role, but in giving him earlier visibility so his expertise can shape outcomes in real time. That shift -from delayed reaction to informed anticipation - captures the essence of the copilot model: better foresight, better instrumentation, and better decisions without displacing human judgment.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1w",
+      "text": "Examples like this illustrate why successful AI adoption depends less on the power of the model and more on the structure around it. Turning isolated wins into repeatable, scalable value requires a consistent engineering approach - one that ensures data, workflows, and deployment practices mature together. That is where the DARWIN framework provides discipline.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1z",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1y",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Data Science Consultants | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions.",
+  "excerpt": "Why structure, mindset, and human partnership now matter more than models"
+ },
+ {
+  "slug": "building-an-analytics-center-of-excellence-a-practical-guide",
+  "title": "Building An Analytics Center Of Excellence A Practical Guide",
+  "publishedAt": "2022-08-24",
+  "cover": {
+   "src": "/public/home/assets/blog-images/Center-of-excellence.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Deep Learning",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "For companies newly endeavoring in establishing capabilities in Data Science, it is important to keep a few crucial points in mind. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": "Clean data, applicable models, and business intuition are all key to success. Do not remove any of them from the equation. ",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Data Science is essentially about identifying and/or creating the cleanest possible data set, and then searching mathematically for patterns within it. The goal should be to help business users make important data-driven decisions, prove or disprove their intuitions, predict the future, or optimize outcomes and processes. The following is an introduction to what it takes to establish an Analytics Center of Excellence in a systematic way.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Brainstorm & Prioritize",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "There is a clear difference in the approach followed by Data Scientists and business users, so it is vital that everyone is on the same page before embarking on a first project. Start by convening a stakeholder discussion with as many departments as possible, and brainstorm on problems that can be solved. For instance, if you are working with customer data, think about things such as analyzing patterns of good and bad customers to predict churn or identify opportunities for cross-selling and upsell. If you are working with supply chain data, think about things such as demand forecasting or inventory optimization.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Once opportunities have been identified, it is important to prioritize them by complexity, time to solve, and ROI. Though a complex problem may seemingly have more value, it is often best to start with low-hanging fruit. It is easy to lose business support when it takes several months to deliver a solution, so it is important to split projects into phases, each with demonstrable value. This is especially important for companies starting out in analytics, as they may not have the technical capability or internal support to invest significant money and time.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "Agree on a Scope",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Once there is a firm understanding of the business problem and desired outcome of the project, it is important to agree on an initial scope. An understanding of how the business will consume the output, including a precise business definition of the desired results and how they should be reported, must be determined. Also, consider how the project is going to be implemented into your existing workflow. Is the output going to be a dashboard, simple visualizations, or a score? Is it going to be a standalone application or is it going to be integrated into existing infrastructure? How are business users going to consume the output?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "Infrastructure & Tools",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "There are many canned products for analytics, however, there has been an ongoing shift towards open source solutions. Relevant policies and governance are now well-established, so this should no longer be a business concern. The benefits of this approach include no licensing fees, access to more algorithms, and access to the latest and greatest packages being developed by researchers and professors. Actively encourage your teams to explore open source options such as R and Python. These provide the benefits mentioned above and can provide all the functionality, if not more, than out-of-the-box tools.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Assemble a Team",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "When assembling a team house, or while working with a partner, figure out what skill-sets everyone brings to the table.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "An ideal Data Scientist has a combination of programming skills, math and stats knowledge, and some domain expertise, but finding someone who fits all three categories is almost impossible. Most Data Scientists have a background in Computer Science, Engineering, Math, or Statistics – which means they likely are not adept at communication. Thus, it is typically advisable to also include a business user that can logically explain the results. A solid analytics team should include at least three members: a programmer, a math guy, and a domain expert (that can creatively tell stories). It is also good to have a senior Data Scientist for particularly tricky problems or during the architecting phase.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "Cleanliness is King",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "Complexity and ROI are both important factors for moving forward with an analytics project, but the most important component is data quality. Recognize that 50-60% of the time will go into cleaning data, and input from business users is very important during this process. A great model built on bad data will almost always lose to an average model built on great data.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ku",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "Data cleaning and munging are vital steps in any analytics project. During this stage, patience is key, and you should trust your team. Just because a data set needs to be “cleaned” does not mean that it is of poor quality. Even the most rigorously maintained data sets will need to undergo pre-processing before a model can be built on top. This process involves checking the quality of data, understanding it through descriptive statistics, and ascertaining the need and use of additional engineered features and external sources.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kw",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": "When collecting new data, it is important to focus on reliable recording, governance, and storage in an easily accessible centralized location.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "Model Building & Validation",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "Most analytics problems can be broken down into classification, clustering, forecasting, pattern recognition, or optimization. Once a problem is categorized, it is time to think about the types of models that are best suited. For example, if you are looking to implement a predictive analytics use case and require explicable patterns, it is best to stick with linear models such as Logistic Regression or Decision Trees. If explicability is not important and you only need a high-accuracy black box prediction, consider more advanced, non-linear techniques such as Random Forests or Deep Learning.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "When building a model, it is important to be able to test and validate your model. For any model that is predicting a result, such as classification, this involves splitting your initial data set into training and testing data. Train your model and test it on held-out data (usually 20-30% of the data). This can be complemented by repeating this process by what is called cross validation (creating multiple sets of test and training data by randomly selecting data for your test sets). Other models, such as time series, require more effort than that mentioned above due to the ordered nature of the data. Sometimes the solution you are developing does not lend itself to easy validation. As such, it is the responsibility of the team to rigorously address these issues and determine alternative options.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "Solution Delivery",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "Once a fully vetted solution has been developed, it is important to report the results and insights gained from the project. This should include necessary documentation including assumptions behind the models and modelling process as well as practical guidelines on how to run and manage the model.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "If the output of the solution is intended to be used by non-technical folks, training to ensure the solution is fully functional and usable should also be undertaken. This process is as important as the development itself. If the end user cannot use the model, then it does not matter how good it is. To ensure that this does not happen, the end user should be included in the process of formulating the usability of the model, and it should be tailored to their needs.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "Building an Analytics Center of Excellence",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Soothsayer can work with your business and technical teams to provide in-depth training and a blueprint for short, medium, and long-term analytics success. Based on brainstorming sessions with your internal stakeholders, Soothsayer will develop a custom and comprehensive blueprint of the analytics problems that can be solved with maximum impact; the recommended prioritization of the problems; and architecture for tools, data management and governance to ensure that data-driven decision making can be carried out efficiently. We will also provide recommendations on tools to be utilized, processes to be followed while building analytics solutions, and guidelines on how to assemble effective teams for executing these solutions. We also provide information specific to the identified problems including problem definition; relevant data sources; high-level solution architectures; the format and nature of the output from an IT-perspective; and the processes to be followed to ensure that business users are able to consume the results.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Soothsayer will also identify required technical talent, train them in advanced problem-specific methods, and ensure that business users possess the skills to actively guide and measure their success. We can also audit your existing data sources, identify important data that is not currently being stored, and recommend relevant external sources. We can help you understand where data comes from, its interconnectedness and importance, and provide suggestions for optimal storage (data warehouses, lakes, cloud, etc.).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "Summary",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": "Soothsayer Analytics has cross-industry experience and expertise in best practices. All of our Data Scientists hold a PhD or Masters and come from varied backgrounds such as Rocket Science, Physics, Computer Science, Statistics, and Engineering. This multifarious assemblage of talent allows us to successfully solve any data science problem and work with any data source.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": "We are well-versed in state-of-the-art Artificial Intelligence techniques but realize that most compan",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Building an Analytics Center of Excellence | Soothsayer Analytics",
+  "seoDescription": "Here is brief about how Soothsayer helps in implementing an Analytics Center of Excellence and delivering on quick win, low-hanging fruit type opportunities",
+  "excerpt": "For companies newly endeavoring in establishing capabilities in Data Science, it is important ..."
+ },
+ {
+  "slug": "a-i-optimization-demystified",
+  "title": "A.I. Optimization Demystified",
+  "publishedAt": "2022-06-14",
+  "cover": {
+   "src": "/public/home/assets/blog-images/AI-Optimization.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Deep Learning",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Most business problems faced by a modern enterprise can be represented in terms of optimization. Companies usually seek to maximize desirable traits like profit and customer satisfaction, or minimize unwanted traits like material wastage and churn. Achieving these objectives is non-trivial, especially when confronting real life constraints imposed on their operation. The ability to build complex, optimization-based solutions for solving critical business problems is essential to competing in today’s data driven era.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The Goal of Solving Optimization Problems",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "The goal of solving an optimization problem is to find the optimal solution out of all possible solutions. These problems can be looked at as either minimizing or maximizing an objective function. An objective function is a mathematical expression that represents the quality of a possible solution in the context of a specific problem, while taking the constraints and variables of the problem into consideration.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Source: http://www.scielo.br/img/revistas/prod/2015nahead//0103-6513-prod-0103-6513170514-gf1.jpg",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "For example, a logistics company may want to minimize the distance traveled by vehicles and maximize on-time delivery, so the objective function would be the total travel time. Constraints might include: the number of vehicles available, the delivery schedule, the storage capacity of a vehicle, etc. There may be several possible routes that can be generated, and each will have a varying degree of optimality with respect to the objective function. Each possible route constitutes a solution, and the collection of routes is the solution space. Optimization algorithms work towards navigating possible solution spaces in an iterative process to arrive at a best possible solution.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "Traditional Optimization Methods",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Traditional methods of optimization use differential calculus or brute force search to guide the exploration of the solution space – a space consisting of all possible solutions. These are deterministically based on the changes in the objective function evaluation over iterations. These types of methods tend to be less generalized in their design and often suffer from getting stuck in a locally-optimum space.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "To understand the concept of local optimum, imagine that you are climbing a mountain. The goal of optimization is to reach the summit of the mountain. Since scaling mountains is rarely a nonstop incline climb, you will likely have to go up and down small peaks while attempting to reach the summit.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Source: https://sosailaway.files.wordpress.com/2013/01/maxima_local_vs_global1.png",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Solving optimization problems is very similar to the aforementioned example; however, traditional algorithms find it difficult to differentiate between a plateau midway up the mountain (local optimum) and the summit (global optimum). This is easy to visualize if you consider the above picture. If a climber reaches the first plateau of the mountain (local maximum), while in the clouds, they may incorrectly believe that they have scaled the entire mountain (global maximum). Because they are in the clouds, they cannot see that the actual summit is much higher up. Similarly, if the climber represents a traditional optimization algorithm, it may get stuck at this point and stop.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "The fundamental problem with traditional optimization methods is that they can mislead you into believing that you have optimized a problem, when in reality you have only reached the local maximum. This is because they often only maximize the local problem and do not have the ability to analyze the global problem. For example, imagine that you are running a national retailer based in Minnesota. If you optimize inventory purely based on local sales (local maximum), then all you will carry is heavy flannel clothing. But that neglects growing your business beyond Minnesota (global maximum).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "Advanced Optimization Methods",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "Advanced methods, like Genetic Algorithms and Simulated Annealing, leverage several interesting ‘tricks’ that allow them to handle complex objective functions that are difficult to solve using traditional methods. These methods are stochastic (inherently random) in nature and employ heuristics to approximate the global optimum for large solution spaces. To further explain, we will look at Simulated Annealing as a representative example.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "Simulated Annealing optimization is inspired by the cooling process of molten metals, called ‘annealing’. In metallurgy, the annealing process heats metal to a high temperature and cools it down slowly. This increases the quality of metals in terms of hardness and ductility. In Simulated Annealing, there is a temperature variable, ‘T’, at all times that dictates how the algorithm progresses throughout the iterations in the optimization. This ’T’ value starts out high at the beginning and then decreases with each iteration. Similarly, Simulated Annealing starts with a random initial solution and perturbs the previous solution in each subsequent iteration to arrive at a new solution.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ku",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "This can be visualized in terms of climbing the mountain. Note that in the iterative process of Simulated Annealing, the new solution may be better or worse than the previous solution. An interesting feature of Simulated Annealing is that it accepts a less optimal solution probabilistically, with the probability proportional to the temperature variable ‘T’. One should ask, “why would we want to accept a worse solution at all?” This is to effectively avoid getting stuck in local optimum. Again, the mountain climbing analogy helps here. If you reach a plateau during your climb, you will have to descend for a while before ascending again. This is similar to the difference between the green path and the blue path in the image above. For the green path to reach the highest possible point, it has to go towards the red peak and then move back down. Moving back down is an example of accepting a less optimal solution because it is a smaller value, since the goal of the algorithm is to find the most optimal solution. Similarly, Simulated Annealing avoids the local optimum by allowing solutions to get worse before they get better, thus avoiding the trap of local optimums. Simulated Annealing optimization converges and approaches the final solution when the value of ‘T’ is sufficiently low, and when further perturbations cease to result in better solutions.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kw",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": "Source: http://www.frankfurt-consulting.de/img/SimAnn.jpg",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "Simulated Annealing has been proven to be extremely useful for faster optimization. This is especially true in cases where the number of possible solutions is huge, and traditional techniques either take prohibitively long to optimize or get stuck in a local optimum. Recently, there has been a steady increase in the application of such probabilistic optimization techniques for solving real world business problems.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "Optimize Your Business",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "Companies looking to gain a competitive advantage by embracing these types of advanced techniques should reach out to Soothsayer Analytics. Our team includes several people with deep backgrounds in optimization such as Physicists and Material Scientists. We have diverse experience ranging from optimizing inventory to optimizing vehicle routes and from optimizing supply chains to optimizing intercontinental ballistic missiles. We synthesize our skills in Artificial Intelligence, Advanced Math, and Data Science to solve a variety of business problems, likely relevant to you.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "For more details, contact Christopher Dole at Soothsayer Analytics:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "Chris@SoothsayerAnalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "614-902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Building an Analytics Center of Excellence | Soothsayer Analytics",
+  "seoDescription": "Understand how AI and ML processes can help your organization reach its goals. Learn what data scientists do, and how they use AI to analyze a company's data.",
+  "excerpt": "Most business problems faced by a modern enterprise can be represented in terms of optimizatio..."
+ },
+ {
+  "slug": "spectral-clustering-how-math-is-redefining-decision-making",
+  "title": "Spectral Clustering How Math Is Redefining Decision Making",
+  "publishedAt": "2022-05-08",
+  "cover": {
+   "src": "/public/home/assets/blog-images/math.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Deep Learning",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "In today’s world of big data and the internet of things, it is common for a business to find itself sitting atop a mountain of data. Possessing it is one thing, but leveraging it for data driven decision making is a much different ball game. Gut-feelings and institutionalized heuristics have traditionally been used to guide development of protocol and decision making, but the world of artificial intelligence and big disparate data is changing that.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Everyone is trying to make sense of, and extract value from, their data. Those that are not will be left behind. This challenge (and opportunity) is not limited to certain industries. For instance, most companies are exploring how they can use data to make better marketing decisions, most retailers are using data to optimize their supply chains, and most manufacturers are using data for quality control of final products.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Almost all business problems (with surrounding data) can be broken down into two categories: supervised and unsupervised learning. Take for example facial recognition software. One method of recognizing faces is to train a program based off of a data set of pictures and associated tags. Tags may include “Face”, “Face, male”, or anything else. These tags allow algorithms to identify and learn what a face looks like and differentiate between male and female faces, or more granular subtleties if desired. This task can be reformulated as an unsupervised learning problem. The difference being tags in the supervised learning example are no longer present. Rather, the algorithm has to learn how to identify faces on its own. Technically speaking, the algorithm will not be able to identify faces as faces, but rather as sets of objects/images distinct from other objects/images. It is up to the user to tell the computer that those are faces it has identified. Google is an interesting example of how unsupervised learning was used to identify cats in YouTube videos (look here, or for a more technical treatment here).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Clustering (or segmentation) is a commonly encountered form of unsupervised learning in business. This involves grouping different data points (customers, products, movies, etc.) into clusters. Ideally each element contained in a cluster is similar to every other element in that cluster while being as different as possible from elements in other clusters. The goal of clustering is to minimize the difference between items in a cluster and maximize the difference between separate clusters.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Why is the ability to cluster well so important?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "Clustering provides businesses the ability to achieve better results for initiatives and understand customers and processes at a much deeper level than a human can achieve alone. If you are a marketer, you may be interested in developing target marketing strategies. Before you do this, you must know who to market to. This can be accomplished through the grouping of customers based off of similar attributes of existing customers. This is a problem where clusters are determined by attributes used to define a customer: age, payment history, purchase history, etc.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Suppose you are a publishing firm and want to decide how to sell new books or determine how to reprice or market old books. Books can be grouped together using a clustering scheme based around the attributes of the books. These may include length, subject matter, reoccurring groups of words, etc. Clustering even pops up in insurance, city-planning, and identifying land usage. These can express themselves in identifying groups of insurance policy holders that have a higher than average claim cost, identifying groups of houses based around location, type and value, or identification of parcels of land around usage.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "It is important that the original purpose of clustering is met in all of these examples: minimize differences between elements in a cluster while maximizing differences between clusters. Data complexity and algorithms in use today can make this a nontrivial problem. Basic algorithms often do not achieve desired results, so something more is needed. Below we will walk you through some common methods used for clustering and articulate the power that Soothsayer brings to the table.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Traditional Clustering",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Hierarchical clustering and k-means clustering are the two most basic and widely used methods of clustering.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "Hierarchical clustering is based around organizing data points into a set of similar clusters, then recursively grouping clusters together until you are left with a single cluster. In essence, this algorithm assigns a hierarchy to data points. The benefit of this method is that it allows users to select the number of clusters they want and see the relationship between each cluster.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "One major drawback of this method is the time it takes to run. Because the algorithm has to run through every data point and compare groups of data points to other groups of data points, the run time increases dramatically.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "How Math is Redefining Decision Making | Soothsayer Analytics",
+  "seoDescription": "Spectral Clustering is an unsupervised data analysis technique that's been used to make predictions and can help you make better decisions in every industry.",
+  "excerpt": "In today’s world of big data and the internet of things, it is common for a business to ..."
+ },
+ {
+  "slug": "12-questions-before-embarking-on-a-data-science-journey",
+  "title": "12 Questions Before Embarking On A Data Science Journey",
+  "publishedAt": "2022-03-11",
+  "cover": {
+   "src": "/public/home/assets/blog-images/data-science.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Deep Learning",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "As the advanced and connected technologies of Industry 4.0 make their way into our daily operations, companies should consider how the use of Data Science can help them explain the unknown, optimize their business and predict the future. In anticipation of Soothsayer’s Data Science panel discussion and presentation at Automation Alley’s Integr8 conference on Nov. 14, here are 12 questions to consider before embarking on a Data Science journey.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Q1: How is Data Science different than Business Intelligence & Statistics?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "A: Business Intelligence provides a view of the past, and traditional statistics (in the context of Analytics) use simplified models (such as Logistic Regression) on samples of past data to give estimates of the future. The fundamental difference between that and Data Science, also known as Advanced Analytics, is the use of non-parametric, Machine Learning-based models that evolve automatically from data, and that have the ability to self-learn and adapt when presented with new inputs.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "This often translates to deeper insights, higher accuracy predictions, and in many cases the ability to positively perturb the future. Data Scientists are also not limited to structured data (i.e. rows & columns), which enables new sources of knowledge to be tapped for business value (e.g. text, images, and audio).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Q2: What does the board want to know about Data Science, Analytics, and Big Data?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "A: Doing your homework is a big must when internally selling a new path forward. Prior to speaking with leadership, meet with relevant colleagues and stakeholders about issues and opportunities that they would like to address. Once you have some ideas, work with your data team to identify relevant data (that is preferably clean and comprehensive).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "When speaking to the C-suite or Board, start by clearly defining where you are currently at in in the Analytics journey – are you currently at descriptive, diagnostic, predictive, or prescriptive? Gartner has a nice infographic for this, which essentially amounts to: “What happened, why did it happen, what will happen, and what should we do about it?”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "Present your list of opportunities, and if possible, draw on examples of how competitors or adjacent industries did something similar – do not forget to talk about the value it created for them. For example, if you are starting an analytics initiative at a telecom provider, talk about how a competitor tapped into their stream of customer data to reduce churn, resulting in a savings of $10 million per year.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Though it runs counter to the aforementioned example – try to start with problems that will increase revenue as opposed to decrease cost. Making money is often seen as sexier than saving money.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Q3: How do I narrow in on a first problem to solve with Data Science, and how long do these projects take?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "A: Quick, meaningful wins can typically be achieved within a few months. In order to minimize the time it takes to garner a return on investment, begin by identifying low hanging fruit where you already have access to quality data – it may be on customers, processes, or even in the form of unstructured data such as text.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "If possible, start with a larger problem that can be easily split into sub-projects. For instance, if you decide to focus on customer understanding, begin with scientific customer segmentation. Once you know who your customers are, you can start to solve other problems such as identifying opportunities for cross-sell and upsell, predicting and preventing churn, and forecasting customer lifetime value.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "Q4: What are my internal/external resource needs?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "A: Whether you are building internal capabilities or working with external partners, it is important that your data science team includes some combination of programming skills, math & stats knowledge, and domain expertise. Since you are unlikely to find someone who fits all three, and due to the comparatively high cost of hiring data scientists internally, it often makes sense for a company to provide the domain expertise and to rely on external partners to provide the other skill sets.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ku",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "Q5: What will be the impact on our internal staff?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kw",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": "Assuming that you are working with an external partner, the impact on your internal staff should usually be minimal. Most engagements will start with a Business & Data Understanding phase. During this time, your data science partner will work with your domain experts to elucidate project objectives and requirements, and to formulate an initial project plan. Depending on the size and scope of the project, this may consist of a few hour-long conversations with key stakeholders, or it may consist of several discussions over a period of a few weeks. After this, a weekly touch base will usually suffice.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "Q6: How much training will my team need to use the models that are developed?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "Depending on the requirements and technical skills of your internal team, there may also need to be time allocated for training. If you do not already have an internal data scientist, it is important to partner with vendors that can either work with you to integrate their deliverables into your existing BI systems, or other such applications, or that can build stand-alone tools that shield the complexity from non-technical users.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "Q7: This is a lot of time and money, what’s the payback?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "A: The payback is dependent on a company’s current level of analytics maturity, the problem being solved, and how invested – both financially and strategically – stakeholders are.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "Reputable studies say that companies average a 13-to-1 return on investing in analytics. That figure appears correct, though, we have seen cases in excess of 40-to-1 ROI at Soothsayer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "Q8: How do I frame this in terms of ROI, so that leadership does not get sticker shock?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "A: It is often difficult to calculate potential ROI of a data science project before digging into the data. Many times, a project can result in tertiary insight that is valuable far beyond the initial problem statement. If a company is new into Analytics, it may be that the ROI generated from an initial engagement opens the door to new possibilities and visibility into previously unknown aspects of their business.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Broadly speaking, you can calculate ROI by quantifying how a problem is currently being solved versus what can be achieved if a data science approach is implemented instead. For example, assume you are a distributor of perishable products. If your company’s current method for forecasting regularly results in 10% more inventory than required, you can easily map each percent of accuracy improvement to a significant savings. Because you will be able to better anticipate customer demand, you will also likely be able to more effectively satisfy their needs and improve your loyalty metrics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Q9: How do I set proper expectations?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "A: It is important to set clear expectations. Much of what a Data Scientist does involves identifying, collecting, cleaning, and compiling clean data into usable formats – in many cases, this can take up as much as 60% of their time. It may take a month or two for any snippets of insight, so stakeholders need to be patient. If the initial work is foundational, make sure they understand that future initiatives X & Y are dependent on the success of this first step.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": "Q10: How do I articulate the results of our first Data Science project?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": "A: Always start with the most interesting insights and all of the opportunities that they present. The focus here should be on what actions you can take and how those actions will change the business for the better.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": "It is important that whoever is enlisted internally for domain knowledge also has strong communication skills, otherwise it may be hard for non-technical leaders to understand the value of your deliverables. Make sure to also provide rich visualizations where possible. It is easier to understand a graphic than an equation, so remember the KISS principle.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1n",
+      "text": "Q11: What technologies should we use for Data Science? Who are the vendors that can satisfy these needs?",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1p",
+      "text": "A: There are many off-the-shelf tools designed for self-service “analytics” by relatively non-technical users. The issue with such tools, however, is that they often fit your data to their solution, as opposed to fitting their solution to your data – they also often come attached with significant financial strings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1r",
+      "text": "Because of this, we usually recommend starting by exploring powerful, open-source tools such as R and Python – neither requires licensing fees, and they tend to be several months, or years, ahead in terms of the sophistication of algorithms. These tools also have great and very active online communities with quality tutorials that help lower the barrier to entry to these technologies. Both also provide native visualizations, though this is an area where open source is still a bit behind. Products such as Tableau, Qlik, and Power BI lower the barrier of entry to rich, aesthetically pleasing, and interactive visualizations.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1t",
+      "text": "Q12: How do we integrate what we build into our existing workflow, a",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1w",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1v",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   }
+  ],
+  "seoTitle": "12 Questions Before Embarking On A Data Science Journey | Soothsayer Analytics",
+  "seoDescription": "All companies will have questions before embarking on a Data Science journey. Here are 12 such questions and responses that will help you decide if A.I. is the right path for you.",
+  "excerpt": "As the advanced and connected technologies of Industry 4.0 make their way into our daily opera..."
+ },
+ {
+  "slug": "a-i-driven-supply-chain-and-inventory-optimization",
+  "title": "A.I. Driven Supply Chain And Inventory Optimization",
+  "publishedAt": "2022-01-05",
+  "cover": {
+   "src": "/public/home/assets/blog-images/supply-chain-blog.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Auto Encoders",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Analytics has traditionally helped companies achieve improvements in all areas of their business. Today, the boundaries of analytics are being thrust forward by the application of Data Science and Artificial Intelligence. Deep Learning and other algorithmic methods are opening up new possibilities and disrupting the current status quo, allowing for new and exciting problems to be solved for businesses of all sizes and verticals.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "For example, an efficient supply chain is vital to the success of many companies. Without a properly functioning supply chain, manufacturers, retailers, and other businesses would not be able to get the materials required to produce their goods, let alone deliver a product to a customer on time. As such, many businesses are seeking a competitive edge by relying on sophisticated algorithms over human intuition and basic statistics alone.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Today’s supply chains are far more complicated than those of the past. Companies are transitioning from having one customer-facing distribution center, which is also connected to its suppliers, towards having multiple levels. This involves having customer-facing distribution centers that are connected to regional distribution centers, which are in turn connected to suppliers.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Traditionally, each node of the supply chain is locally-optimized, meaning they maintain their own safety stock to protect themselves against fluctuations in lead times and demand. This is a very risky situation. Having excess inventory removes capital that can be allocated towards other things. Moreover, excess inventory takes up limited warehouse space and can become obsolete, both of which drive up costs. When each facility attempts to optimize its own decisions without taking other parts of the supply chain into consideration, the entire supply chain ends up having high inventory levels and low returns.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "More advanced methods of optimizing inventory across the entire supply chain are required for future competitive success. Rather than optimizing each node of the supply chain locally, a multi-echelon approach allows an enterprise to look at its entire supply chain holistically.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "In a traditional single echelon supply chain, inventory can be optimized by using several methods. These methods typically involve starting with a fundamental assumption, such as constant demand or assuming well behaved probability distributions for demand by SKUs, and then optimizing to find minimal inventory. However, when moving to a multi-echelon system, one can no longer simply rely on the basic assumptions that make a single echelon system work.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "While there are many ways of dealing with inventory optimization in a multi-echelon supply chain (stochastic versus deterministic, guaranteed service model, etc.), they all have drawbacks and short comings. Using these methods, businesses can still be subject to the Bullwhip effect (as you move up the supply chain away from the end-customer, forecast accuracy decreases) or end up with excess stock at regional distribution centers.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "More advanced capabilities can be achieved by leveraging Artificial Intelligence. For example, traditional models for handling inventory in a multi-echelon supply chain can be used in conjunction with sophisticated algorithms to increase the speed of computation. Artificial Intelligence can also augment this process by generating new features to run these models on.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "This can be further enhanced by adopting recent advancements in Deep Learning. With Deep Learning, a Neural Network is used to take the initial input data from the supply chain to generate optimal inventory levels. This is accomplished by building an incredible amount of non-linearity into the data and taking into account all of the constraints, risks, and variables that can affect a supply chain, all while imitating the functionality of a human brain. This leads to reduced inventory costs and more effective allocation of warehouse space.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Multi-echelon supply chain optimization is just one example of how companies can increase profitability and improve customer satisfaction. Soothsayer Analytics is actively pushing the boundaries of Data Science and Artificial Intelligence, and re-imagining the complexity and diversity of problems that can be solved. Reach out to us to discuss how we can help your business explain the unknown, optimize outcomes, and predict the future.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "AI Driven Supply Chain and Inventory Optimization | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a leading firm providing a comprehensive AI-driven supply chain and inventory optimization solution to help you grow your business.",
+  "excerpt": "Analytics has traditionally helped companies achieve improvements in all areas of their busine..."
+ },
+ {
+  "slug": "deep-learning-demystified",
+  "title": "Deep Learning Demystified",
+  "publishedAt": "2021-12-10",
+  "cover": {
+   "src": "/public/home/assets/blog-images/bolg-12.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "tag": "Deep Learning",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Deep Learning is one of the most revolutionary and disruptive technologies ever developed in Data Science. Essentially, this is a class of algorithms inspired by how the human brain works, and it has the ability to automate and replace most of the world’s jobs. This is what enables self-driving cars to function and what allows Spotify to create very customized playlists and recommendations. This is how YouTube is able to identify faces and animals in videos and how Siri can understand and process free speech in milliseconds. Deep Learning has also led to several recent advancements in healthcare.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Deep Learning can be utilized to improve the efficiency of traditional models by automatically extracting new features. Processes that previously took experts prohibitive amounts of time, can now be automated and accomplished in a fraction of the time. It can also be used for extremely accurate forecasting and prediction. While the goal of this paper is to demystify Deep Learning, it does require a certain level of mathematical knowledge, and it is intended for a more technical audience.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "A Brief History of Neural Networks",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "The history of Neural Networks (NN) is diverse, and their origins date back to the 1940’s. However, a functioning version of a Neural Network did not appear until 1957. The Perceptron, developed by Frank Rosenblatt, Charles Wightman, and others, was a two layer network designed for pattern recognition. Perceptrons are limited in the sense that the output is essentially a linear combination of the inputs. Hence, Perceptrons failed to address certain problems like classification tasks that required modeling nonlinear boundaries. This inherent limitation led to the first spurn in this area of research.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "The final note of this era was brought about by a campaign from Marvin Minsky and Seymour Papert to get funding diverted to the field of Artificial intelligence. In their 1969 book, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Perceptrons",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": ", they noted that Perceptrons were unable to handle a simple XOR problem (Figure 1). This led to a rapid decrease in the number of active researchers, and the field went underground until the 1980’s.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Figure 1: There is no way to partition the 1’s and 0’s into their own sections groups using a straight line.",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "In the early 1980’s, Neural Networks saw a renaissance due to the work of John Hopfield and other established researchers. Hopfield popularized the idea of a hybrid network with multiple layers. The most common architecture of such a network is",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Figure 2: A Feed Forward Neural Network",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "A Feed Forward Neural Network is comprised of an input layer, an output layer, and any number of hidden layers – usually just one, in a typical, non-deep neural network. The input layer is the first layer, while the output layer is the last layer. Each layer sends its outputs to the next layer without layers communicating with the layers “behind” them. The benefit of such a network is that every neuron in the internal layer is a nonlinear combination of the previous layer. While any level of non-linearity can be described using a single layer, the richness of the features is greatly enhanced when multiple layers are used. To use an analogy, human brains excel at capturing raw data at a sensor level (e.g. eyes and ears), and using layers of neurons to build multiple levels of representations of the input information using meta-features. Due to this, the brain perceives a different but more relevant description of the input. In a Neural Network, each layer creates better representations of the previous layers. In that sense, Neural Networks can be seen as feature generators. While a perceptron is a single neuron that can only do a linear separation of data spaces, a FNN can separate data in a non-linear fashion, which allows for much broader applications.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "This architecture led to a new problem of how to train the multiple layers on data, which eventually led to the idea of back propagation, or Neural Networks with connections between neurons that could go both forward and backward. To train a FNN on a training set, one needs to find the weight vectors that minimize some error metric between predicted and actual values.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "When a sample is run through a FNN in back propagation, the error is calculated, and then the weight vectors on the output layer are adjusted to reduce this error. These adjusted weight vectors are then propagated backwards through the network, so that all the weight vectors of previous layers can also be modified. This has to take place several times on the training data to achieve the desired accuracy. The adjustment of the weights is carried out using stochastic gradient descent:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "w",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kq",
+      "text": "= ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "w -n∇ Err (LinkedIn does not allow for the full equation, but you get the point)",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "Where ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ku",
+      "text": "n",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": " is called the learning rate and ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kw",
+      "text": "Err",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": " is the defined error function, typically squared error. The gradient is operating on ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ky",
+      "text": "Err",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": " with respect to the weight vectors.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "Unfortunately, back propagation with multiple hidden layers posed substantial challenges like vanishing gradients and over-fitting. For example, while propagating the error in cases where there are multiple layers, the gradient would simply vanish after the first couple of layers. This made convergence more difficult and sub-optimal, and there was a high chance of getting stuck in local minima and model over-fitting.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "Deep Neural Networks",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "In 2005, the problem of optimizing these networks was solved, in parallel, by a group of researchers from Stanford and the University of Toronto. The researchers figured out how to train each layer, one at a time, and used back propagation as a fine tuning element. This led to the ability of having unsupervised training and automatic feature extraction using these types of networks. During this time, the term Deep Learning was coined to describe these deep layered Neural Networks. These solutions were namely Auto Encoders and Restricted Boltzmann Machines. Both techniques are unsupervised, unlike back propagation, which is supervised.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "Auto Encoders",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "The idea behind the use of Auto Encoders is to build richer feature sets that are by definition more compact than the input. This follows the argument made earlier regarding the human brain striving to create such compact representations for efficient reasoning. Auto-encoders consist of an encoder and a decoder. This represents itself as three layers of neurons, with an input and output layer, as well as a hidden layer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Figure 3: Example of an Auto Encoder.",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "An Auto Encoder typically has fewer nodes in the hidden layer than in the input/output layers which share the same number of nodes. The reason for this is that Data Scientists typically seek to reduce the dimensionality of the data. For example, if the activation functions of the nodes in the hidden (k-nodes) layer are linear, then the auto-encoder is essentially copying the method of PCA and mapping the variables onto the k-principle axis. However, if the activation function is non-linear, then this allows the auto-encoder to capture multi-modal behavior in the input data.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "As we do not have explicit target labels, we fix the target labels equal to the input, and force the hidden layer to contain fewer nodes. After an input vector, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1g",
+      "text": "x",
+      "marks": [
+       "strong",
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": ", is entered into the auto-encoder, a hidden vector, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1i",
+      "text": "y",
+      "marks": [
+       "strong",
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": ", is created by the hidden layer. This hidden vector represents the new encoding representation of the data based off of new features. On the output layer, the hidden vector is used to attempt to reconstruct the input vector, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1k",
+      "text": "x’",
+      "marks": [
+       "strong",
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": ". To train the auto-encoder, an error function is defined using the output and input vectors, typically using squared error. This concept can be extended to multiple layers, where each subsequent layer ‘encodes’ the previous layer using significantly fewer neurons. Once this is found, back propagation is used to redefine all the weights as defined for FNN’s. This simple reduction of nodes at each layer, along with unsupervised learning, has led to phenomenal automated feature engineering and has dramatically outperformed the past 30 years of human feature engineering in many tasks.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1n",
+      "text": "For example, the image below shows a representation of a stack of layers in a DNN with each layer being more compact than the previous one. Let us assume that the task at hand is to identify objects in images. If we reconstruct sections of neurons at different points in the network, we can find a progression of feature hierarchies for corners and edges related to human and cat faces.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1p",
+      "text": "Figure 4: Hierarchical feature representation in deep neural networks. (Source: Google)",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1r",
+      "text": "Sparse Auto Encoders",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1t",
+      "text": "The inspiration for Sparse Auto Encoders came from the realization t",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1w",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1v",
+      "text": "If you would like to explore how Soothsayer can help your company become more data driven, visit us at www.SoothsayerAnalytics.com, call us at 1-844-44-SOOTH, or e-mail us at info@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Deep Learning Demystified | Soothsayer Analytics",
+  "seoDescription": "While the goal of this blog is to demystify Deep Learning, it does require a certain level of mathematical knowledge and is intended for a more technical audience.",
+  "excerpt": "Deep Learning is one of the most revolutionary and disruptive technologies ever developed in D..."
+ }
+]

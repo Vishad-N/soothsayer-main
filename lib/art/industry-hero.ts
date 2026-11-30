@@ -4,20 +4,20 @@
 import { generator } from "../random";
 import type { SectorKey } from "./industry";
 
-const SKY = "#4AA5CC", CYAN = "#00B4D8", ICE = "#AADEEF", DUSK = "#6093B1", WHITE = "#FFFFFF", DEEP = "#061F31";
-const HAIR = "rgba(170,222,239,.18)", PANEL = "rgba(152,192,219,.09)";
+export const SKY = "#4AA5CC", CYAN = "#00B4D8", ICE = "#AADEEF", DUSK = "#6093B1", WHITE = "#FFFFFF", DEEP = "#061F31";
+export const HAIR = "rgba(170,222,239,.18)", PANEL = "rgba(152,192,219,.09)";
 
-const n = (v: number) => v.toFixed(1);
-const delay = (s: number) => `style="animation-delay:${s.toFixed(2)}s"`;
-const text = (x: number, y: number, value: string, fill: string = ICE, anchor: "start" | "middle" | "end" = "start", extra = "") =>
+export const n = (v: number) => v.toFixed(1);
+export const delay = (s: number) => `style="animation-delay:${s.toFixed(2)}s"`;
+export const text = (x: number, y: number, value: string, fill: string = ICE, anchor: "start" | "middle" | "end" = "start", extra = "") =>
   `<text x="${x}" y="${y}" fill="${fill}" text-anchor="${anchor}" ${extra}>${value}</text>`;
-const box = (x: number, y: number, w: number, h: number, fill: string, extra = "") =>
+export const box = (x: number, y: number, w: number, h: number, fill: string, extra = "") =>
   `<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}" rx="10" fill="${fill}" ${extra}/>`;
-const line = (d: string, stroke: string, width = 2, extra = "") =>
+export const line = (d: string, stroke: string, width = 2, extra = "") =>
   `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
 /* a line that draws itself once */
-const drawn = (d: string, stroke: string, width: number, at: number) => line(d, stroke, width, `class="ha-draw" pathLength="1" ${delay(at)}`);
-const appear = (at: number, body: string) => `<g class="ha-in" ${delay(at)}>${body}</g>`;
+export const drawn = (d: string, stroke: string, width: number, at: number) => line(d, stroke, width, `class="ha-draw" pathLength="1" ${delay(at)}`);
+export const appear = (at: number, body: string) => `<g class="ha-in" ${delay(at)}>${body}</g>`;
 const chip = (cx: number, y: number, value: string, w: number, fill: string = CYAN, ink: string = DEEP) =>
   `<rect x="${cx - w / 2}" y="${y}" width="${w}" height="30" rx="15" fill="${fill}"/>${text(cx, y + 20, value, ink, "middle")}`;
 

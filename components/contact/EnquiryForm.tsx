@@ -1,61 +1,65 @@
 "use client";
 
-import { useRef, useState, type FormEvent } from "react";
-import { SmartLink } from "@/components/ui/SmartLink";
-import { EMAIL, live } from "@/lib/data";
+import { Announcement, Consent, Failure, Honeypot, Sent, SubmitButton, errorProps } from "@/components/forms/parts";
+import { useFormspree } from "@/components/forms/useFormspree";
+import { LEAD_MESSAGES } from "@/components/forms/LeadForm";
 
+const FORM_ID = process.env.NEXT_PUBLIC_FORMSPREE_CONTACT_ID;
 const TOPICS = ["a bespoke AI solution", "the AuGENT platform", "an AI strategy and roadmap", "training for our team", "a case study", "something else"];
 
-/** The enquiry written as a letter. There is no server: it opens the visitor's own email app. */
+/* the order the fields appear in the letter, so the list of problems reads the same way */
+const ORDER = ["name", "company", "email", "phone", "consent"];
+
+/** The enquiry written as a letter, with its blanks for the visitor to fill in. */
 export function EnquiryForm() {
-  const name = useRef<HTMLInputElement>(null);
-  const org = useRef<HTMLInputElement>(null);
-  const topic = useRef<HTMLSelectElement>(null);
-  const email = useRef<HTMLInputElement>(null);
-  const msg = useRef<HTMLTextAreaElement>(null);
-  const ok = useRef<HTMLInputElement>(null);
-  const [invalid, setInvalid] = useState<{ name?: boolean; email?: boolean }>({});
-  const [status, setStatus] = useState({ text: "Opens in your email app so you can check it before sending.", error: false });
+  const { errors, status, reason, announcement, formProps } = useFormspree(FORM_ID, (data) => `Website enquiry: ${data.get("topic")}`, LEAD_MESSAGES);
 
-  const submit = (e: FormEvent) => {
-    e.preventDefault();
-    const who = name.current!.value.trim(), reply = email.current!.value.trim();
-    const badName = !who;
-    const badEmail = !reply || !email.current!.checkValidity();
-    setInvalid({ name: badName, email: badEmail });
+  if (status === "sent") {
+    return (
+      <div id="enquiry" className="fx">
+        <Sent title="Your enquiry has been sent">
+          <p>Thank you. We will reply to the email address you gave.</p>
+        </Sent>
+      </div>
+    );
+  }
 
-    const problems: string[] = [];
-    if (badName) problems.push("add your name");
-    if (badEmail) problems.push("add a valid work email");
-    if (!ok.current!.checked) problems.push("agree to the privacy policy and terms");
-    if (problems.length) {
-      setStatus({ text: `To continue, ${problems.join(", ")}.`, error: true });
-      return;
-    }
-
-    const company = org.current!.value.trim(), subject = topic.current!.value, note = msg.current!.value.trim();
-    const body = `Hello, my name is ${who}${company ? ` and I work at ${company}` : ""}. I would like to talk about ${subject}.\nReply to ${reply}.\n\n${note}`;
-    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(`Enquiry: ${subject}`)}&body=${encodeURIComponent(body)}`;
-    setStatus({ text: `Email written. Send it from your email app, or write to ${EMAIL}.`, error: false });
-  };
+  /* each blank is a labelled field set inside the sentence */
+  const blank = (name: string, label: string, props: React.InputHTMLAttributes<HTMLInputElement>) => (
+    <span>
+      <label className="sr" htmlFor={`c-${name}`}>{label}</label>
+      <input id={`c-${name}`} name={name} maxLength={200} {...props} {...errorProps(`c-${name}`, errors[name])} />
+    </span>
+  );
+  const problems = ORDER.filter((name) => errors[name] && name !== "consent");
 
   return (
-    <form id="enquiry" noValidate onSubmit={submit}>
+    <form id="enquiry" className="fx" aria-label="Enquiry" {...formProps}>
       <p className="letter">
-        Hello, my name is <span><label className="sr" htmlFor="name">Your name</label><input ref={name} id="name" name="name" placeholder="your name" autoComplete="name" required aria-invalid={invalid.name} /></span>{" "}
-        and I work at <span><label className="sr" htmlFor="org">Company</label><input ref={org} id="org" name="org" placeholder="company" autoComplete="organization" /></span>. I would like to talk about{" "}
-        <span><label className="sr" htmlFor="topic">Topic</label><select ref={topic} id="topic" name="topic">{TOPICS.map((t) => <option key={t}>{t}</option>)}</select></span>. Reply to{" "}
-        <span><label className="sr" htmlFor="email">Work email</label><input ref={email} id="email" name="email" type="email" placeholder="work email" autoComplete="email" required aria-invalid={invalid.email} /></span>.
+        Hello, my name is {blank("name", "Your name (required)", { placeholder: "your name", autoComplete: "name", required: true })}{" "}
+        and I work at {blank("company", "Company (required)", { placeholder: "company", autoComplete: "organization", required: true })}{" "}
+        as {blank("title", "Job title (optional)", { placeholder: "title, optional", autoComplete: "organization-title" })}. I would like to talk about{" "}
+        <span><label className="sr" htmlFor="c-topic">Topic</label><select id="c-topic" name="topic">{TOPICS.map((t) => <option key={t}>{t}</option>)}</select></span>. Reply to{" "}
+        {blank("email", "Email (required)", { type: "email", placeholder: "work email", autoComplete: "email", spellCheck: false, required: true })}{" "}
+        or call {blank("phone", "Phone (required)", { type: "tel", placeholder: "phone", autoComplete: "tel", required: true })}.
       </p>
-      <label htmlFor="msg">Anything we should know first?</label>
-      <textarea ref={msg} id="msg" name="msg" rows={3} placeholder="The decision you want to improve, and the data you have" />
-      <label className="consent">
-        <input ref={ok} type="checkbox" id="ok" required />
-        <span>I have read and agree to the <SmartLink href={live("/privacy-policy")}>privacy policy</SmartLink> and <SmartLink href={live("/terms-conditions")}>terms and conditions</SmartLink>.</span>
-      </label>
+      {/* a blank inside a sentence has no room beside it, so its message is listed underneath */}
+      {problems.length > 0 && (
+        <ul className="fx-summary">
+          {problems.map((name) => (
+            <li key={name} className="fx-error" id={`c-${name}-error`}><b aria-hidden="true">!</b> <a href={`#c-${name}`}>{errors[name]}</a></li>
+          ))}
+        </ul>
+      )}
+      <label htmlFor="msg">Anything we should know first? <small>(optional)</small></label>
+      <textarea id="msg" name="message" rows={3} maxLength={4000} placeholder="The decision you want to improve, and the data you have" />
+      <Honeypot />
+      <Announcement text={announcement} />
+      <Consent id="c-consent" error={errors.consent} />
+      <Failure status={status} reason={reason} />
       <div className="row">
-        <button className="btn btn-sky" type="submit"><span>Write the email</span></button>
-        <p id="status" role="status" className={status.error ? "err" : undefined}>{status.text}</p>
+        <SubmitButton status={status}>Send enquiry</SubmitButton>
+        <p id="status" role="status">{status === "sending" ? "Sending your enquiry." : "Fields in the letter are required, except your title."}</p>
       </div>
     </form>
   );

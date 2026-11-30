@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { CASES, caseUrl, type IndustryKey } from "@/lib/data";
+import { caseHref, type IndustryKey } from "@/lib/data";
 import { SHORT, useCaseFilter } from "./CaseFilter";
 
 type Point = [number, number];
@@ -14,7 +15,7 @@ const CENTRE: Point = [0.5, 0.47];
 
 /** One dot per case study, gathered by industry. */
 export function DotField() {
-  const { filter } = useCaseFilter();
+  const { cases, filter } = useCaseFilter();
   const field = useRef<HTMLDivElement>(null);
   const tip = useRef<HTMLDivElement>(null);
   const dots = useRef<(HTMLAnchorElement | null)[]>([]);
@@ -29,7 +30,7 @@ export function DotField() {
       const gap = narrow ? 17 : Math.min(30, w / 40);
       const spread = (focus: boolean) => (focus ? Math.min(gap * 1.65, (narrow ? w : h) / 13) : gap);
       const seen: Partial<Record<IndustryKey, number>> = {};
-      CASES.forEach((c, i) => {
+      cases.forEach((c, i) => {
         const dot = dots.current[i];
         if (!dot) return;
         const k = c.industry, n = (seen[k] = (seen[k] ?? -1) + 1), focus = filter === k;
@@ -57,11 +58,11 @@ export function DotField() {
     layout();
     document.fonts.ready.then(layout);
     return () => sizes.disconnect();
-  }, [filter]);
+  }, [cases, filter]);
 
   const show = (i: number) => {
     const t = tip.current!, f = field.current!;
-    t.textContent = CASES[i].title;
+    t.textContent = cases[i].title;
     const [x, y] = places.current[i] ?? [0, 0];
     t.style.left = `${Math.max(t.offsetWidth / 2, Math.min(f.clientWidth - t.offsetWidth / 2, x))}px`;
     t.style.top = `${y > f.clientHeight - 110 ? y - t.offsetHeight - 26 : y + 26}px`;
@@ -71,11 +72,11 @@ export function DotField() {
 
   return (
     <div ref={field} className="field">
-      {CASES.map((c, i) => {
+      {cases.map((c, i) => {
         const on = filter === "all" || filter === c.industry;
         return (
-          <a key={c.slug} ref={(el) => { dots.current[i] = el; }} className={`dot k-${c.industry}${on ? "" : " off"}`} tabIndex={on ? 0 : -1}
-            data-k={c.industry} href={caseUrl(c.slug)} target="_blank" rel="noopener" aria-label={c.title}
+          <Link key={c.slug} prefetch={false} ref={(el) => { dots.current[i] = el; }} className={`dot k-${c.industry}${on ? "" : " off"}`} tabIndex={on ? 0 : -1}
+            data-k={c.industry} href={caseHref(c.slug)} aria-label={c.title}
             onPointerEnter={() => show(i)} onFocus={() => show(i)} onPointerLeave={hide} onBlur={hide}
             onClick={(e) => {
               /* without hover, the first tap shows the title and the second opens the study */

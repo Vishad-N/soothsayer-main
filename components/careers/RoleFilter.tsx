@@ -1,9 +1,10 @@
 "use client";
 
 import { createContext, useContext, useMemo, useState, type ReactNode } from "react";
-import { ROLES, type Role } from "@/lib/data";
+import type { Role } from "@/lib/data";
 
 interface State {
+  roles: readonly Role[];
   group: string;
   setGroup: (g: string) => void;
   /** The roles in the chosen location. */
@@ -13,9 +14,9 @@ interface State {
 const Context = createContext<State | null>(null);
 
 /** One location choice drives both the departure board and the list of roles. */
-export function RoleFilterProvider({ children }: { children: ReactNode }) {
+export function RoleFilterProvider({ roles, children }: { roles: readonly Role[]; children: ReactNode }) {
   const [group, setGroup] = useState("all");
-  const value = useMemo(() => ({ group, setGroup, matching: group === "all" ? ROLES : ROLES.filter((r) => r.group === group) }), [group]);
+  const value = useMemo(() => ({ roles, group, setGroup, matching: group === "all" ? roles : roles.filter((r) => r.group === group) }), [roles, group]);
   return <Context value={value}>{children}</Context>;
 }
 

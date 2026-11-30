@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { EMAIL, casesFor, caseUrl, live, type IndustryKey } from "@/lib/data";
+import { EMAIL, caseHref, casesIn, type CaseStudy, type IndustryKey } from "@/lib/data";
 import { ASK_INDUSTRIES } from "@/lib/preview";
 import { ArrowIcon } from "../ui/ArrowIcon";
 import { SmartLink } from "../ui/SmartLink";
@@ -16,7 +16,7 @@ const MESSAGES: Record<Field, string> = {
 const ORDER: Field[] = ["decision", "email", "consent"];
 
 /** The closing question. There is no server yet: it opens the visitor's own email app. */
-export function AskForm() {
+export function AskForm({ cases }: { cases: readonly CaseStudy[] }) {
   const [industry, setIndustry] = useState<IndustryKey | null>(null);
   const [errors, setErrors] = useState<Partial<Record<Field, boolean>>>({});
   const [written, setWritten] = useState(false);
@@ -51,7 +51,7 @@ export function AskForm() {
   });
   const error = (name: Field) => errors[name] && <p className="pv-error" id={`ask-${name}-error`} role="alert">{MESSAGES[name]}</p>;
 
-  const related = industry ? casesFor(industry).slice(0, 2) : [];
+  const related = industry ? casesIn(cases, industry).slice(0, 2) : [];
 
   return (
     <div className="pv-ask">
@@ -80,7 +80,7 @@ export function AskForm() {
         <div className="pv-field">
           <label className="pv-consent">
             <input name="consent" type="checkbox" required {...invalid("consent")} />
-            <span>I have read and agree to the <SmartLink href={live("/privacy-policy")}>privacy policy</SmartLink> and <SmartLink href={live("/terms-conditions")}>terms and conditions</SmartLink>.</span>
+            <span>I have read and agree to the <SmartLink href="/privacy-policy">privacy policy</SmartLink> and <SmartLink href="/terms-conditions">terms and conditions</SmartLink>.</span>
           </label>
           {error("consent")}
         </div>
@@ -96,7 +96,7 @@ export function AskForm() {
           <>
             <ul>
               {related.map((c) => (
-                <li key={c.slug}><SmartLink href={caseUrl(c.slug)}><span>{c.title}</span><ArrowIcon /></SmartLink></li>
+                <li key={c.slug}><SmartLink href={caseHref(c.slug)}><span>{c.title}</span><ArrowIcon /></SmartLink></li>
               ))}
             </ul>
             <SmartLink className="pv-all" href="/case-studies">Browse the case study library</SmartLink>

@@ -1,17 +1,17 @@
 "use client";
 
 import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
-import { search } from "@/lib/search";
+import { search, type SearchEntry } from "@/lib/search";
 import { SmartLink } from "../ui/SmartLink";
 import { SEARCH_EVENT } from "./openSearch";
 
 /** Search over every page, capability, training course and case study. Ctrl K or Cmd K. */
-export function SearchDialog() {
+export function SearchDialog({ published }: { published: readonly SearchEntry[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const list = useRef<HTMLUListElement>(null);
   const [query, setQuery] = useState("");
-  const results = search(query);
+  const results = search(published, query);
 
   useEffect(() => {
     const open = () => {

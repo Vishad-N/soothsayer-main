@@ -8,6 +8,8 @@ export function OnScreen({ className, style, markup }: { className: string; styl
 
   useEffect(() => {
     const el = ref.current!;
+    /* says that something is watching, so styles may hold an entrance back until it is seen */
+    el.dataset.watched = "";
     const view = new IntersectionObserver(([e]) => el.classList.toggle("on", e.isIntersecting), { rootMargin: "120px 0px" });
     view.observe(el);
     return () => view.disconnect();

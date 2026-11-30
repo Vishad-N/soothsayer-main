@@ -3,16 +3,23 @@
    (.vx-name) to app/globals.css. */
 import { TAU, clamp, delaunay, dot, f, len, line, path, pulse, uniqueEdges, type Edge, type Point, type Random, type Triangle } from "./geometry";
 import { LAND } from "./land";
+import { nexus } from "./nexus";
+import { outcomes } from "./outcomes";
+import { roomFinder, type Box } from "./room";
 import type { Pin } from "./pins";
 
-export type VxKind = "mesh" | "rain" | "circuit" | "city" | "tunnel" | "neural" | "sphere" | "plant" | "rings" | "grid" | "world";
-export interface Box { x: number; y: number; w: number; h: number }
+export type VxKind = "mesh" | "rain" | "foresight" | "city" | "tunnel" | "neural" | "sphere" | "plant" | "rings" | "grid" | "world" | "nexus" | "outcomes";
+export type { Box };
 export interface Art {
   html?: string;
   tiles?: (Box & { html: string })[];
   tick?: (time: number, root: Element) => void;
 }
-export interface DrawOptions { uid: string; pins?: readonly Pin[] }
+export interface DrawOptions {
+  uid: string; pins?: readonly Pin[];
+  /** Where the words and pictures in front of a `foresight` sky are, so its constellations keep clear. */
+  avoid?: readonly Box[];
+}
 type Draw = (w: number, h: number, r: Random, variant: string, options: DrawOptions) => Art;
 interface Region { x0: number; x1: number; y0: number; y1: number; s: number; inner: (x: number) => number }
 
@@ -98,48 +105,152 @@ export const KIND: Record<VxKind, Draw> = {
     return { html: fade + path('l soft', stem, ` style="stroke:url(#${id})"`) + tops.map((d, i) => path(`nd tw t${i}`, d)).join('') + run };
   },
 
-  /* circuit traces on one grid: straight runs, 45 degree bends, pads at the ends */
-  circuit(w, h, r) {
-    const g = 24, cols = Math.ceil(w / g), rows = Math.ceil(h / g), used = new Set<string>(), key = (x: number, y: number) => x + ',' + y;
-    let chips = '', wires = '', pads = '', run = '', hush = '';
-    const centre = (x: number, y: number) => w >= 760 && ((x - w / 2) / (w * .36)) ** 2 + ((y - h / 2) / (h * .4)) ** 2 < 1;
-    const free = (x: number, y: number) => !used.has(key(x, y));
-    const nChip = clamp(Math.round(cols * rows / 420), 1, 6);
-    for (let c = 0; c < nChip; c++) {
-      const left = c % 2 === 0, cx = left ? 1 : cols - 6, cy = 1 + (r() * Math.max(1, rows - 7) | 0);
-      let ok = true; for (let x = cx - 1; x <= cx + 5; x++) for (let y = cy - 1; y <= cy + 5; y++) ok = ok && free(x, y);
-      if (!ok || centre((cx + 2) * g, (cy + 2) * g)) continue;
-      for (let x = cx; x <= cx + 4; x++) for (let y = cy; y <= cy + 4; y++) used.add(key(x, y));
-      const X = cx * g, Y = cy * g;
-      chips += `<rect class="vchip" x="${X + g / 2}" y="${Y + g / 2}" width="${g * 3}" height="${g * 3}" rx="8"/><rect class="vcore" x="${X + g * 1.25}" y="${Y + g * 1.25}" width="${g * 1.5}" height="${g * 1.5}" rx="4"/>`;
-      for (let k = 1; k <= 3; k++) wires += `M${X + k * g} ${Y + g / 2}V${Y}M${X + k * g} ${Y + g * 3.5}V${Y + g * 4}M${X + g / 2} ${Y + k * g}H${X}M${X + g * 3.5} ${Y + k * g}H${X + g * 4}`;
+  /* the soothsayer's sky: signs, the patterns read among them, and paths whose way ahead is forecast.
+     The nested orbits echo the sphere of the logo. */
+  foresight(w, h, r, _v, { avoid = [] }) {
+    const narrow = w < 760;
+    const { covered, room } = roomFinder(w, h, r, avoid, narrow);
+    const centre = ([x, y]: Point) => !narrow && ((x - w / 2) / (w * .34)) ** 2 + ((y - h / 2) / (h * .38)) ** 2 < 1;
+
+    /* scattered signs: three sizes of faint light, quieter behind the middle */
+    const stars = ['', '', ''];
+    let quiet = '';
+    for (let i = 0, n = clamp(Math.round(w * h / 8500), 28, 190); i < n; i++) {
+      const p: Point = [r() * w, r() * h];
+      if (centre(p) || covered(...p, ...p, 4)) quiet += dot(...p); else stars[i % 3] += dot(...p);
     }
-    const want = Math.round(cols * rows / 34);
-    for (let i = 0, made = 0; i < want * 5 && made < want; i++) {
-      const side = r(), dir = side < .45 ? 1 : side < .9 ? -1 : r() < .5 ? 1 : -1;
-      let x = side < .45 ? 0 : side < .9 ? cols : r() * cols | 0, y = r() * (rows + 1) | 0;
-      if (!free(x, y)) continue;
-      const dy = r() < .5 ? 1 : -1, plan: [number, number, number][] = [[dir, 0, 3 + r() * 8 | 0], [dir, dy, 1 + r() * 4 | 0], [dir, 0, 2 + r() * 8 | 0]];
-      const pts: Point[] = [[x, y]], mine = [key(x, y)]; let steps = 0;
-      walk: for (const [sx, sy, n] of plan) {
-        for (let k = 0; k < n; k++) {
-          const nx = x + sx, ny = y + sy, cross = sy ? 'd' + key(x + nx, y + ny) : '';
-          if (nx < 0 || nx > cols || ny < 0 || ny > rows || !free(nx, ny) || (cross && used.has(cross))) break walk;
-          x = nx; y = ny; steps++; mine.push(key(x, y)); if (cross) mine.push(cross);
-        }
-        pts.push([x, y]);
+    let out = path('fs-star hush', quiet) + stars.map((d, i) => path(`fs-star s${i} tw t${i}`, d)).join('');
+
+    /* a traveller on a path, its trail behind and its forecast ahead. Positions are in thousandths of
+       the path; a negative offset puts a dash that far along it. */
+    const travel = (d: string, start: number, seconds: number) => {
+      const part = (kind: string, from: number, dashes: string) =>
+        `<path class="fs-go ${kind}" d="${d}" pathLength="1000" style="--at:${-from}px;stroke-dasharray:${dashes};animation-duration:${seconds}s"/>`;
+      const ahead = '5 9 '.repeat(11) + `5 ${1000 - 11 * 14 - 5}`;
+      return [170, 100, 45].map((long) => part('trail', start - long, `${long} ${1000 - long}`)).join('')
+        + part('ahead', start + 16, ahead) + part('halo', start, '.1 999.9') + part('now', start, '.1 999.9');
+    };
+
+    /* orbits: the whole path faintly, then its travellers */
+    const system = (cx: number, cy: number, R: number, tilt: number, rings: number[], travellers: [ring: number, start: number, seconds: number][]) => {
+      const a = tilt * Math.PI / 180, cos = Math.cos(a), sin = Math.sin(a);
+      const orbit = (s: number) => {
+        const rx = R * s, ry = rx * .42, arc = `A${f(rx)} ${f(ry)} ${tilt} 1 1 `;
+        return `M${f(cx + rx * cos)} ${f(cy + rx * sin)}${arc}${f(cx - rx * cos)} ${f(cy - rx * sin)}${arc}${f(cx + rx * cos)} ${f(cy + rx * sin)}`;
+      };
+      let art = rings.map((s, i) => path(i === rings.length - 1 ? 'fs-orbit far' : 'fs-orbit', orbit(s))).join('');
+      /* graduations on one ring, as on an instrument for reading the sky */
+      const graduated = rings[Math.max(0, rings.length - 2)];
+      let marks = '';
+      for (let k = 0; k < 90; k++) {
+        const t = k / 90 * TAU, long = k % 5 ? 4 : 10;
+        const at = (gap: number): Point => {
+          const x = (R * graduated + gap) * Math.cos(t), y = (R * graduated * .42 + gap) * Math.sin(t);
+          return [cx + x * cos - y * sin, cy + x * sin + y * cos];
+        };
+        marks += line([at(3), at(3 + long)]);
       }
-      if (steps < 4) continue;
-      pts.push([x, y]); mine.forEach(k => used.add(k)); made++;
-      const px = pts.map(([a, b]): Point => [a * g, b * g]).filter((p, i, a) => !i || len(p, a[i - 1]) > 0);
-      const d = line(px), mid = px[px.length >> 1];
-      if (centre(...mid)) { hush += d; continue; }
-      wires += d;
-      const ring = ([a, b]: Point) => `M${a - 4} ${b}a4 4 0 1 0 8 0a4 4 0 1 0-8 0`;
-      pads += ring(px[px.length - 1]) + (px[0][0] > 0 && px[0][0] < cols * g ? ring(px[0]) : '');
-      if (r() < .5) run += pulse(d, 3 + r() * 5, r() * 8, 110);
+      art += path('fs-orbit marks', marks);
+      for (const [ring, start, seconds] of travellers) art += travel(orbit(rings[ring]), start, seconds);
+      return art;
+    };
+    const R = clamp(Math.min(w * .27, h * .6), 150, 440);
+    out += system(w * (narrow ? .96 : .79), h * (narrow ? .72 : .5), R, -18, [.52, .82, 1.14, 1.55], [[0, 620, 34], [1, 90, 52], [2, 410, 78]]);
+    if (narrow) out += system(w * 1.02, Math.min(h * .2, 190), R * .9, 24, [.62, 1], [[1, 330, 44]]);
+    if (!narrow) out += system(w * .03, h * .9, R * .62, 22, [.6, 1, 1.45], [[1, 760, 46]]);
+
+    /* the chart the sky is read on: long meridians and parallels, faint enough to sit behind anything */
+    let chart = '';
+    for (let i = 1; i <= 3; i++) {
+      const y = h * (i / 4);
+      chart += `M-20 ${f(y + h * .16)}Q${f(w / 2)} ${f(y - h * .2)} ${f(w + 20)} ${f(y + h * .06)}`;
     }
-    return { html: path('l hush', hush) + path('l', wires) + path('l pad', pads) + chips + run };
+    for (let x = w * .1, i = 0; x < w; x += clamp(w / 5, 150, 320), i++)
+      chart += `M${f(x)} -20Q${f(x + (x - w / 2) * .24)} ${f(h / 2)} ${f(x - 30 + (i % 2) * 60)} ${f(h + 20)}`;
+    out = path('fs-chart', chart) + out;
+
+    /* two long courses across the whole section, each travelled with its forecast ahead */
+    const courses = [
+      `M-40 ${f(h * .78)}C${f(w * .24)} ${f(h * .42)} ${f(w * .52)} ${f(h * 1.04)} ${f(w + 40)} ${f(h * .3)}`,
+      `M-40 ${f(h * .2)}C${f(w * .3)} ${f(h * .1)} ${f(w * .62)} ${f(h * .16)} ${f(w + 40)} ${f(h * .66)}`,
+    ];
+    courses.forEach((d, i) => { out += path('fs-orbit course', d) + travel(d, i ? 640 : 180, i ? 38 : 30); });
+
+    /* everything below goes where there is most room clear of the words */
+    const circle = (x: number, y: number, rx: number, ry = rx) => ell(x, y, rx, ry);
+    const turning = (x: number, y: number, seconds: number, art: string) =>
+      `<g class="spin" style="--d:${seconds}s;transform-origin:${f(x)}px ${f(y)}px">${art}</g>`;
+
+    /* armillary spheres, the logo's globe drawn as the instrument it recalls */
+    const spheres = narrow ? 1 : clamp(Math.round(w * h / 420000), 1, 3);
+    for (let i = 0; i < spheres; i++) {
+      const rad = narrow ? 30 : i ? 40 : 58, spot = room(rad * 2.7, rad * 2.4);
+      if (!spot) continue;
+      const x = spot[0] + rad * 1.35, y = spot[1] + rad * 1.2;
+      out += path('fs-orbit', circle(x, y, rad) + circle(x, y, rad * .62, rad) + circle(x, y, rad * .22, rad) + circle(x, y, rad, rad * .3))
+        + path('fs-orbit far', circle(x, y, rad * 1.18))
+        + turning(x, y, 36 + i * 14, path('fs-orbit band', circle(x, y, rad * 1.34, rad * .36)) + path('fs-bead', dot(x + rad * 1.34, y)))
+        + path('fs-node', dot(x, y));
+    }
+
+    /* readings: a sign picked out and being examined */
+    for (let i = 0, n = narrow ? 2 : clamp(Math.round(w * h / 230000), 2, 5); i < n; i++) {
+      const size = narrow ? 40 : 66, spot = room(size, size);
+      if (!spot) continue;
+      const x = spot[0] + size / 2, y = spot[1] + size / 2, a = size * .26, b = size * .46;
+      out += path('fs-orbit', circle(x, y, a) + `M${f(x - b)} ${f(y)}h${f(b - a + 5)}M${f(x + a - 5)} ${f(y)}h${f(b - a + 5)}M${f(x)} ${f(y - b)}v${f(b - a + 5)}M${f(x)} ${f(y + a - 5)}v${f(b - a + 5)}`)
+        + path('fs-bead', dot(x, y))
+        + `<circle class="ping" cx="${f(x)}" cy="${f(y)}" r="${f(size * .12)}" style="transform-origin:${f(x)}px ${f(y)}px;animation-delay:${(-i * .9).toFixed(1)}s"/>`;
+    }
+
+    /* dials, graduated like an astrolabe, with a rule that sweeps round */
+    for (let i = 0, n = narrow ? 1 : clamp(Math.round(w * h / 520000), 1, 2); i < n; i++) {
+      const rad = narrow ? 32 : 54, spot = room(rad * 2.2, rad * 2.2);
+      if (!spot) continue;
+      const x = spot[0] + rad * 1.1, y = spot[1] + rad * 1.1;
+      let marks = '';
+      for (let k = 0; k < 48; k++) {
+        const t = k / 48 * TAU, from = rad - (k % 4 ? 4 : 9);
+        marks += line([[x + from * Math.cos(t), y + from * Math.sin(t)], [x + rad * Math.cos(t), y + rad * Math.sin(t)]]);
+      }
+      out += path('fs-orbit', circle(x, y, rad) + circle(x, y, rad * .55)) + path('fs-orbit marks', marks)
+        + turning(x, y, 26 + i * 12, path('fs-orbit band', `M${f(x - rad * .55)} ${f(y)}H${f(x + rad)}`) + path('fs-bead', dot(x + rad, y)));
+    }
+
+    /* constellations: signs joined into a pattern, which is traced, held and let go */
+    for (let c = 0, n = narrow ? 5 : clamp(Math.round(w * h / 95000), 6, 12); c < n; c++) {
+      /* smaller on a phone, where the room between words is tight */
+      const scale = narrow ? .52 : 1;
+      const pts: Point[] = [];
+      let x = 0, y = 0;
+      for (let i = 0, count = narrow ? 5 : 5 + (r() * 3 | 0); i < count; i++) {
+        pts.push([x, y]);
+        x += (24 + r() * 34) * scale;
+        y += (r() - .5) * 78 * scale;
+      }
+      const spur: Point = [pts[2][0] + (r() - .5) * 40 * scale, pts[2][1] + (r() < .5 ? -1 : 1) * (36 + r() * 30) * scale];
+      const all = [...pts, spur];
+      const left = Math.min(...all.map((p) => p[0])), top = Math.min(...all.map((p) => p[1]));
+      const spot = room(Math.max(...all.map((p) => p[0])) - left, Math.max(...all.map((p) => p[1])) - top);
+      if (!spot) continue;
+      const move = ([px, py]: Point): Point => [px - left + spot[0], py - top + spot[1]];
+      const joined = pts.map(move), end = move(spur);
+      const [kx, ky] = joined[1 + (r() * (joined.length - 2) | 0)], g = narrow ? 8 : 11, mid = `Q${f(kx)} ${f(ky)} `;
+      out += `<path class="fs-link" d="${line(joined)}${line([joined[2], end])}" pathLength="1" style="animation-delay:${(-c * 3.1).toFixed(1)}s"/>`;
+      out += path('fs-node', [...joined, end].map((p) => dot(...p)).join(''));
+      out += path(`fs-glint tw t${c % 3}`, `M${f(kx)} ${f(ky - g)}${mid}${f(kx + g)} ${f(ky)}${mid}${f(kx)} ${f(ky + g)}${mid}${f(kx - g)} ${f(ky)}${mid}${f(kx)} ${f(ky - g)}Z`);
+    }
+    return { html: out };
+  },
+
+  /* the frame around an industry's success stories; the variant names the industry */
+  outcomes(w, h, r, v, { avoid = [] }) {
+    return { html: outcomes(w, h, r, v, avoid) };
+  },
+
+  /* neural networks wired to one industry; the variant names which */
+  nexus(w, h, r, v, { avoid = [] }) {
+    return { html: nexus(w, h, r, v, avoid) };
   },
 
   /* an isometric city with lit windows and traffic on its streets */

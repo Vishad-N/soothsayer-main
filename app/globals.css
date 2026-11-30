@@ -1,5 +1,6 @@
 /* JetBrains Mono (SIL Open Font License, see app/fonts) carries the micro-labels.
-   Clash Display and Satoshi come from Fontshare, linked in app/layout.tsx. */
+   Montserrat (headings) is loaded in app/layout.tsx; Satoshi and Clash Display, kept for the footer
+   wordmark, come from Fontshare. */
 @font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-Regular.ttf') format('truetype'); font-weight: 400 500; font-display: swap; }
 @font-face { font-family: 'JetBrains Mono'; src: url('./fonts/JetBrainsMono-Bold.ttf') format('truetype'); font-weight: 600 800; font-display: swap; }
 
@@ -17,11 +18,24 @@
   --muted-d: #BBD6E4;
   --line: rgba(35,31,32,.14);
   --line-d: rgba(170,222,239,.2);
-  --display: 'Clash Display','Segoe UI',system-ui,sans-serif;
+  --display: var(--font-montserrat),'Segoe UI',system-ui,sans-serif;
   --body: 'Satoshi','Segoe UI',system-ui,sans-serif;
   --mono: 'JetBrains Mono',ui-monospace,'Cascadia Mono',Consolas,monospace;
   --dotgrid: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='162' fill='%2300B4D8'><rect x='0' y='0' width='6' height='6' rx='1.8'/><rect x='26' y='0' width='6' height='6' rx='1.8'/><rect x='52' y='0' width='6' height='6' rx='1.8'/><rect x='78' y='0' width='6' height='6' rx='1.8'/><rect x='104' y='0' width='6' height='6' rx='1.8'/><rect x='0' y='26' width='6' height='6' rx='1.8'/><rect x='26' y='26' width='6' height='6' rx='1.8'/><rect x='52' y='26' width='6' height='6' rx='1.8'/><rect x='78' y='26' width='6' height='6' rx='1.8'/><rect x='104' y='26' width='6' height='6' rx='1.8'/><rect x='0' y='52' width='6' height='6' rx='1.8'/><rect x='26' y='52' width='6' height='6' rx='1.8'/><rect x='52' y='52' width='6' height='6' rx='1.8'/><rect x='78' y='52' width='6' height='6' rx='1.8'/><rect x='104' y='52' width='6' height='6' rx='1.8'/><rect x='0' y='78' width='6' height='6' rx='1.8'/><rect x='26' y='78' width='6' height='6' rx='1.8'/><rect x='52' y='78' width='6' height='6' rx='1.8'/><rect x='78' y='78' width='6' height='6' rx='1.8'/><rect x='104' y='78' width='6' height='6' rx='1.8'/><rect x='0' y='104' width='6' height='6' rx='1.8'/><rect x='26' y='104' width='6' height='6' rx='1.8'/><rect x='52' y='104' width='6' height='6' rx='1.8'/><rect x='78' y='104' width='6' height='6' rx='1.8'/><rect x='104' y='104' width='6' height='6' rx='1.8'/><rect x='0' y='130' width='6' height='6' rx='1.8'/><rect x='26' y='130' width='6' height='6' rx='1.8'/><rect x='52' y='130' width='6' height='6' rx='1.8'/><rect x='78' y='130' width='6' height='6' rx='1.8'/><rect x='104' y='130' width='6' height='6' rx='1.8'/><rect x='0' y='156' width='6' height='6' rx='1.8'/><rect x='26' y='156' width='6' height='6' rx='1.8'/><rect x='52' y='156' width='6' height='6' rx='1.8'/><rect x='78' y='156' width='6' height='6' rx='1.8'/><rect x='104' y='156' width='6' height='6' rx='1.8'/></svg>");
   --spring: linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1);
+  /* ---------- depth: the lit, near-black navy of the home hero ----------
+     Every dark surface gets it from the rules under "depth" below. A page does not copy these. */
+  --night: #030C16;
+  /* light from behind in cyan, from the top right in blue and from the lower left in teal */
+  --depth-glows:
+    radial-gradient(58% 62% at 74% 44%, rgba(0,180,216,.2), transparent 70%),
+    radial-gradient(34% 40% at 92% 6%, rgba(74,165,204,.2), transparent 72%),
+    radial-gradient(52% 55% at 4% 104%, rgba(16,150,150,.2), transparent 70%);
+  --depth-night: linear-gradient(165deg, #071B2D 0%, var(--night) 58%, #020911 100%);
+  /* the quieter light of a section further down a page */
+  --depth-soft:
+    radial-gradient(46% 55% at 88% 30%, rgba(0,180,216,.15), transparent 70%),
+    radial-gradient(44% 52% at 2% 82%, rgba(16,150,150,.14), transparent 70%);
   --pad: clamp(20px,4.2vw,56px);
   --sec: clamp(72px,9vw,132px);
 }
@@ -146,7 +160,10 @@ svg {
 .s {
   position: relative;
   padding: var(--sec) 0;
+  /* clip, not hidden: hidden makes the section a scroll box, and nothing inside it can then stick.
+     The first line is for browsers without clip. */
   overflow: hidden;
+  overflow: clip;
   isolation: isolate;
 }
 .s-white {
@@ -156,16 +173,43 @@ svg {
   background: var(--mist);
 }
 .s-ink {
-  background: var(--ink);
+  background-color: var(--ink);
   color: #fff;
 }
 .s-deep {
-  background: var(--deep);
+  background-color: var(--deep);
   color: #fff;
 }
 .s-steel {
-  background: var(--steel);
+  background-color: var(--steel);
   color: #fff;
+}
+/* ---------- depth ----------
+   Applied to every dark surface by its class, with no specificity (:where), so a page that draws its own
+   background still wins. Each one returns to its flat colour (--surf) at the edges it shares, so the
+   dividers and neighbouring sections meet it without a seam. */
+:where(.s-ink) { --depth-core: #071F33; }
+:where(.s-deep, .foot) { --depth-core: var(--night); }
+:where(.s-steel) { --depth-core: #264D69; }
+:where(.s-ink, .s-deep, .s-steel, .foot) {
+  --fade: min(220px, 32%);
+  background-image:
+    linear-gradient(var(--surf), transparent var(--fade), transparent calc(100% - var(--fade)), var(--surf)),
+    var(--depth-soft),
+    linear-gradient(var(--depth-core), var(--depth-core));
+}
+/* a hero starts at the top of the window, so it carries the full light and fades only into what follows */
+:where(.hero):where(.s-ink, .s-deep) {
+  background-image:
+    linear-gradient(transparent calc(100% - min(200px, 28%)), var(--surf)),
+    var(--depth-glows),
+    var(--depth-night);
+}
+:where(.hero):where(.s-steel) {
+  background-image:
+    linear-gradient(transparent calc(100% - min(200px, 28%)), var(--surf)),
+    var(--depth-glows),
+    linear-gradient(165deg, #2F5875 0%, var(--depth-core) 58%, #1F425C 100%);
 }
 .s-ink p,
 .s-deep p {
@@ -219,23 +263,8 @@ svg {
   stroke-dasharray: 70 930;
   animation: run 6s steps(180) infinite;
 }
-.dv-bar {
-  transform-box: fill-box;
-  transform-origin: bottom;
-  animation: grow 3.6s steps(44) infinite alternate;
-}
-@keyframes grow {
-  to { scale: 1 .6; }
-}
 .dv-blink {
   animation: twinkle 3s steps(18) infinite;
-}
-.dv-slide {
-  animation: slide 11s steps(220) infinite alternate;
-}
-@keyframes slide {
-  from { translate: -460px 0; }
-  to { translate: 280px 0; }
 }
 /* background layers */
 .grid-bg::before {
@@ -703,7 +732,8 @@ svg {
 }
 /* footer */
 .foot {
-  background: var(--deep);
+  --surf: var(--deep);
+  background-color: var(--deep);
   color: #fff;
   padding-top: clamp(64px,8vw,112px);
   position: relative;
@@ -904,7 +934,8 @@ svg {
   visibility: hidden;
 }
 .foot-word text {
-  font: 600 210px var(--display);
+  /* the wordmark keeps its own face, matching the animated one in lib/canvas/wordmark.ts */
+  font: 600 210px 'Clash Display','Segoe UI',system-ui,sans-serif;
   fill: none;
   stroke: rgba(170,222,239,.6);
   stroke-width: 1.3;
@@ -1109,12 +1140,12 @@ svg {
   display: block;
   width: 188px;
   height: 48px;
-  background: url('./assets/logo.png') left center/contain no-repeat;
+  background: url('./assets/logo.webp') left center/contain no-repeat;
   flex: none;
 }
 .logo-w,
 .top-dark:not(.solid):not(.open) .brand .logo {
-  background-image: url('./assets/logo-white.png');
+  background-image: url('./assets/logo-white.webp');
 }
 .foot-lead .logo {
   width: 236px;
@@ -1284,18 +1315,321 @@ svg {
 @keyframes turn {
   to { rotate: 360deg; }
 }
-.vx .vchip {
+/* the foresight sky: signs, constellations and forecast orbits */
+.vx .fs-star {
+  fill: none;
+  stroke: var(--n);
+  stroke-linecap: round;
+  stroke-width: 1.6;
+  stroke-opacity: .75;
+}
+.vx .fs-star.s1 {
+  stroke-width: 2.4;
+}
+.vx .fs-star.s2 {
+  stroke-width: 3.4;
+  stroke-opacity: .55;
+}
+.vx .fs-star.hush {
+  stroke-opacity: .28;
+}
+.vx .fs-orbit {
+  fill: none;
+  stroke: var(--l);
+  stroke-width: 1;
+  stroke-opacity: .55;
+}
+.vx .fs-orbit.far {
+  stroke-dasharray: 2 8;
+  stroke-opacity: .8;
+}
+.vx .fs-orbit.marks {
+  stroke-opacity: .42;
+}
+.vx .fs-go {
+  fill: none;
+  stroke: var(--a);
+  stroke-linecap: round;
+  stroke-dashoffset: var(--at);
+  animation: fs-orbit linear infinite;
+}
+@keyframes fs-orbit {
+  to { stroke-dashoffset: calc(var(--at) - 1000px); }
+}
+/* three lengths laid over each other fade the trail towards its tail */
+.vx .fs-go.trail {
+  stroke-width: 1.8;
+  stroke-opacity: .34;
+}
+.vx .fs-go.ahead {
+  stroke: var(--n);
+  stroke-width: 1.8;
+  stroke-opacity: .85;
+}
+.vx .fs-go.halo {
+  stroke-width: 20;
+  stroke-opacity: .22;
+}
+.vx .fs-go.now {
+  stroke: var(--n);
+  stroke-width: 7.5;
+}
+.vx .fs-chart {
+  fill: none;
+  stroke: var(--l);
+  stroke-width: 1;
+  stroke-opacity: .2;
+}
+.vx .fs-orbit.course {
+  stroke-opacity: .34;
+}
+.vx .fs-orbit.band {
+  stroke: var(--n);
+  stroke-opacity: .55;
+}
+.vx .fs-bead {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+/* around the industry success stories: an emblem, climbing courses and a landscape of data */
+.vx-outcomes {
+  --o: .95;
+  /* fades into the divider below, so the landscape never stops on a hard line */
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 96px),transparent);
+  mask-image: linear-gradient(#000 calc(100% - 96px),transparent);
+}
+.vx .oc-stars {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-opacity: .55;
+}
+.vx .oc-course {
   fill: none;
   stroke: var(--l);
   stroke-width: 1.4;
 }
-.vx .vcore {
-  fill: var(--a);
-  fill-opacity: .28;
-  animation: twinkle 3.6s steps(22) infinite;
+.vx .oc-points {
+  fill: none;
+  stroke: #6FC4E4;
+  stroke-linecap: round;
 }
-.vx .pad {
+.vx .oc-peaks {
+  fill: none;
+  stroke: #BFF3FF;
+  stroke-linecap: round;
+}
+.vx .oc-ridge {
+  fill: none;
+  stroke: #6FC4E4;
+  stroke-width: 1;
+}
+/* the landscape breathes, each row a little after the one behind it */
+.vx .oc-row {
+  animation: oc-swell 4.5s ease-in-out infinite alternate;
+}
+@keyframes oc-swell {
+  from { translate: 0 -5px; }
+  to { translate: 0 6px; }
+}
+.vx .oc-glow {
+  fill: var(--a);
+  fill-opacity: .08;
+}
+.vx .oc-ring {
+  fill: none;
+  stroke: var(--l);
+  stroke-width: 1;
+  stroke-opacity: .32;
+}
+.vx .oc-ring.dashed {
+  stroke-dasharray: 2 8;
+  stroke-opacity: .7;
+}
+.vx .oc-marks {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 1;
+  stroke-opacity: .32;
+}
+.vx .oc-bead {
+  fill: none;
+  stroke: #BFF3FF;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.vx .oc-hex {
+  fill: #0C2A41;
+  stroke: #8BE3F2;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.vx .oc-hex.inner {
+  fill: none;
+  stroke-width: 1;
+  stroke-opacity: .35;
+}
+.vx .oc-icon {
+  fill: none;
+  stroke: #E6FAFF;
   stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* the industry nexus: neural networks wired to the things of one industry */
+.vx-nexus {
+  --o: .9;
+}
+.vx .nx-mesh {
+  fill: none;
+  stroke: var(--l);
+  stroke-width: 1;
+  stroke-opacity: .13;
+}
+.vx .nx-speck {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-opacity: .3;
+}
+.vx .nx-wire {
+  fill: none;
+  stroke: var(--l);
+  stroke-width: 1.3;
+  stroke-opacity: .6;
+}
+.vx .nx-wire.faint {
+  stroke-opacity: .16;
+}
+.vx .nx-glow {
+  fill: var(--a);
+  fill-opacity: .07;
+}
+.vx .nx-orbit {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 1;
+  stroke-opacity: .34;
+  stroke-dasharray: 2 6;
+}
+.vx .nx-bead {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.vx .nx-hex {
+  fill: #0C2A41;
+  stroke: var(--n);
+  stroke-width: 1.3;
+  stroke-opacity: .75;
+  stroke-linejoin: round;
+}
+.vx .nx-icon {
+  fill: none;
+  stroke: #DFF7FF;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.vx .nx-synapse {
+  fill: none;
+  stroke: var(--l);
+  stroke-width: .8;
+  stroke-opacity: .38;
+}
+.vx .nx-synapse.strong {
+  stroke-width: 1.2;
+  stroke-opacity: .65;
+}
+.vx .nx-neuron {
+  fill: #0C2A41;
+  stroke: var(--n);
+  stroke-width: 1.2;
+  stroke-opacity: .8;
+}
+.vx .nx-fire {
+  fill: #8BE3F2;
+  opacity: .5;
+  animation: nx-fire 2.7s ease-in-out infinite;
+}
+@keyframes nx-fire {
+  0%, 60%, 100% { opacity: .12; }
+  22% { opacity: 1; }
+}
+.vx .nx-axis {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 1;
+  stroke-opacity: .4;
+}
+.vx .nx-points {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 3.6;
+  stroke-linecap: round;
+  stroke-opacity: .75;
+}
+.vx .nx-fit,
+.vx .nx-branch {
+  fill: none;
+  stroke: #8BE3F2;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.vx .nx-bar {
+  fill: var(--n);
+  fill-opacity: .42;
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: nx-bar 3.4s ease-in-out infinite alternate;
+}
+@keyframes nx-bar {
+  to { scale: 1 .62; }
+}
+.vx .nx-leaf {
+  fill: #0C2A41;
+  stroke: var(--n);
+  stroke-width: 1.1;
+}
+.vx .nx-leaf.hi {
+  fill: #8BE3F2;
+}
+.vx .nx-cell {
+  fill: var(--n);
+  fill-opacity: .12;
+}
+.vx .nx-cell.on {
+  fill: #8BE3F2;
+  fill-opacity: .7;
+}
+.vx .fs-node {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.vx .fs-link {
+  fill: none;
+  stroke: var(--n);
+  stroke-width: 1;
+  stroke-opacity: .6;
+  stroke-dasharray: 1 1;
+  animation: fs-trace 18s ease-in-out infinite;
+}
+@keyframes fs-trace {
+  0% { stroke-dashoffset: 1; opacity: 0; }
+  6% { opacity: 1; }
+  30%, 80% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+.vx .fs-glint {
+  fill: var(--n);
 }
 .vx .face {
   fill: var(--surf,#061F31);
@@ -1471,11 +1805,11 @@ svg {
 .vx-rain {
   --o: .45;
 }
-.vx-circuit {
-  --o: .5;
-}
-.vx .hush {
-  stroke-opacity: .28;
+.vx-foresight {
+  --o: .66;
+  /* fades out under the header, so nothing passes behind its controls */
+  -webkit-mask-image: linear-gradient(transparent 56px,#000 140px);
+  mask-image: linear-gradient(transparent 56px,#000 140px);
 }
 .vx-city {
   top: auto;
@@ -1568,8 +1902,14 @@ svg {
   .vx-face {
     height: 620px;
   }
-  .vx-circuit {
-    --o: .32;
+  .vx-foresight {
+    --o: .42;
+  }
+  .vx-nexus {
+    --o: .55;
+  }
+  .vx-outcomes {
+    --o: .7;
   }
   .vx-city {
     --o: .4;
@@ -1587,6 +1927,18 @@ svg {
   .vx .ping,
   .dv-run {
     display: none;
+  }
+  /* the sky stays, complete and still */
+  .vx .oc-row,
+  .vx-outcomes .spin,
+  .vx .nx-fire,
+  .vx .nx-bar,
+  .vx-nexus .spin,
+  .vx .fs-go,
+  .vx .fs-link,
+  .vx-foresight .spin,
+  .vx .fs-glint {
+    animation: none;
   }
 }
 

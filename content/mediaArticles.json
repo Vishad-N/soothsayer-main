@@ -1,0 +1,5042 @@
+[
+ {
+  "slug": "soothsayer-validates-a-new-path-in-ai",
+  "title": "Soothsayer Validates a New Path in AI",
+  "publishedAt": "2025-07-24",
+  "cover": {
+   "src": "/public/home/assets/media-images/axiom-report.webp",
+   "width": 600,
+   "height": 388,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "AXIOM (Active eXpanding Inference with Object-centric Models) is designed as a general-purpose framework, with its capabilities tested across ten diverse 2D arcade-style environments from the Gameworld-10k challenge. In these settings, agents learn to control characters or objects across a range of tasks. These environments are specifically designed to evaluate an agent’s general control capabilities, testing its ability to learn efficiently from limited data, sustain reasoning and planning over time, and handle delayed or sparse rewards. Our validation assessed the theoretical foundations of AXIOM, its empirical performance metrics, and comparison with DreamerV3. This evaluation considered the underlying mixture models and the Active Inference framework within the target environments, along with a review of key hyperparameters and design components. AXIOM’s efficiency stems from its integration of Variational Inference, which approximates Bayesian posteriors using human-like priors, and Active Inference, a framework where agents minimize expected free energy—or surprise—to reduce epistemic uncertainty and support pragmatic behavior. Additionally, the use of core priors within a fast structure-learning mixture-model architecture, combined with gradient-free computations and Bayesian simplification mechanisms, further enhances learning efficiency.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k3",
+      "href": "/public/home/assets/Soothsayer-Verses-Technical-Validation-Report.pdf"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "Read the Full Report here",
+      "marks": [
+       "k3"
+      ]
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Soothsayer Validates VERSES' Advanced Enterprise AI Model",
+  "seoDescription": "Soothsayer Analytics confirms the potential of VERSES’ AXIOM model to enhance decision-making in enterprise AI solutions. Explore how it can transform your business.",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-assesses-verses-axiom-model-a-step-forward-in-efficiency-and-learning-in-ai",
+  "title": "Soothsayer Assesses VERSES’ AXIOM Model - A Step Forward in Efficiency and Learning in AI",
+  "publishedAt": "2025-07-01",
+  "cover": {
+   "src": "/public/home/assets/media-images/Soothsayer-verses-axiom.webp",
+   "width": 600,
+   "height": 388,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Soothsayer recently conducted a 2 nd round of independent validation of the capabilities of the AXIOM model released by VERSES AI. The validation team consisted of Akshay Deshpande (Project Research Lead, Soothsayer), Haritima Chauhan (Project Research CoLead, Soothsayer), and Varun Agrawal (Research Assistant, Verses). AXIOM is designed to learn in ten diverse 2D arcade-style environments from the Gameworld-10k challenge. In these settings, agents learn to control characters or objects across a range of tasks. These environments are specifically designed to evaluate an agent’s general control capabilities, testing its ability to learn efficiently from limited data, sustain reasoning and planning over time, and handle delayed or sparse rewards",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "AXIOM (Active eXpanding Inference with Object-centric Models) achieves significant gains over deep reinforcement learning (DRL) models, even those employing model-based methodologies such as DreamerV3. In the \"Gameworld-10K\" benchmark, AXIOM demonstrated higher scores, better sample efficiency, and faster processing using fewer parameters.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "AXIOM's efficiencies stem from its use of Variational Inference, which approximates Bayesian posteriors by leveraging priors akin to human learning, and Active Inference, where agents act to minimize free energy or surprise, thereby reducing uncertainty in decision-making. Moreover, utilizing core priors within a fast structure learning mixturemodel framework with Bayesian reduction to simplify complex models further supports efficient learning.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "“The AXIOM architecture is a powerful demonstration of biologically inspired AI. Its ability to adapt and generalize with fewer parameters and faster learning cycles makes it a compelling candidate for real-world decision support systems.”",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": " -Akshay Deshpande: Sr Director of AI and Research Lead for the project.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Our validation focused on evaluating the theoretical model and the performance of the proposed approach. This involved reviewing various mixture models and the Active Inference framework within the target environments, as well as examining hyperparameters and other key design components. From a performance standpoint, we evaluated three key aspects: reward structure (how the model performed in terms of step scores and cumulative rewards), sample efficiency (convergence based on the number of steps needed to reach benchmark performance), and computational efficiency (quantified by per-step total training time). All experiments were conducted using a single NVIDIA A100 GPU per environment, with results aggregated over 10 random seed trials.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kd",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "Our analysis focuses on individual environments given the unique learning in each setting. We report similar average payoffs, all within one standard deviation, and the differences in cumulative reward are statistically indistinguishable at the 1% level. Additionally, with the exception of an outlier report in one environment, the maximum gameplay scores remained within the 99% margin of error. In our runs, AXIOM converged to its final performance within 2,950 steps in seven environments and 5,800 steps in the remaining three, with the fastest convergence observed at just 947 steps. Furthermore, total training time across environments ranged from 304 ms per step to 592 ms per step, with the exception of one. Overall, this is a very promising approach. We look forward to exploring its mainstream applications and potential model advancements.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": "“It was both exciting and intellectually rigorous to examine AXIOM’s architecture. AXIOM’s performance held up well across all ten games, with measurable gains in efficiency and performance. It was valuable to see the model’s core principles reflected in the outcomes, not just the theory.”",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": " - Haritima Chauhan, PhD: Associate Professor, Economics and Decision Science and Research Co-Lead for the project.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "While AXIOM was tested on arcade-style game simulations, the same variational and active-inference principles it employs are also relevant in real-world decision-making contexts. For instance, its approach to managing uncertainty and adapting to new information in a human-like learning manner lends itself to applications such as procurement and supplier management in manufacturing sectors, or risk modeling in business information and financial services. Similarly, in applications such as predictive maintenance and dynamic inventory planning within industrial sectors, its use of core priors and mixture models can support domain-specific and micro-level learning, facilitating more responsive decision-making.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kl",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "“We see our collaboration with VERSES not just as technical validation, but as part of a broader partnership to bring biologically inspired AI closer to real-world applications. ",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kk",
+      "text": "-Gaurav Agrawal: CEO, Soothsayer Analytics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kn",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "km",
+      "text": "We extend our gratitude to Gabriel René, James Hendrickson, Steven Swanson and Hari Thiruvengada, and the entire VERSES management team, whose vision and commitment continue to push the boundaries of intelligent systems. A special thanks as well to the VERSES technical team for their responsiveness and cooperation during the validation— especially in supporting our lead researcher, Haritima Chauhan, in the evaluation process.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kp",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kr",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kq",
+      "text": "Soothsayer Analytics is a global leader in AI strategy, solutions, and training—helping forward-thinking organizations decode complexity, anticipate the future, and build lasting digital capabilities. With over a decade of experience across the U.S., Middle East, Europe, and India, we deliver bespoke AI solutions, scalable ML pipelines, and AI Centers of Excellence. Our interdisciplinary team of data scientists, engineers, and domain experts brings deep expertise in generative AI, computer vision, statistical modeling, and real-time forecasting. We have delivered 100+ AI-powered solutions across industries such as manufacturing, energy, automotive, healthcare, insurance, and retail—driving measurable ROI and efficiency for Fortune 1000 and Global 2000 clients",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kt",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ks",
+      "text": "About VERSES",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "ku",
+      "href": "https://www.verses.ai/genius"
+     },
+     {
+      "_type": "link",
+      "_key": "kv",
+      "href": "https://www.verses.ai/genius"
+     },
+     {
+      "_type": "link",
+      "_key": "kw",
+      "href": "https://x.com/helloverses"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "VERSES® is a cognitive computing company building next-generation agentic software systems modeled after the wisdom and genius of Nature. Designed around first principles found in science, physics and biology, our flagship product, Genius, is an agentic enterprise intelligence platform designed to generate reliable domain-specific predictions and decisions under uncertainty. Imagine a Smarter World that elevates human potential through technology inspired by Nature. Learn more at ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ky",
+      "text": "verses.ai",
+      "marks": [
+       "ku"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": ", ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k10",
+      "text": "LinkedIn ",
+      "marks": [
+       "kv"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "and ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k12",
+      "text": "X",
+      "marks": [
+       "kw"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k19",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k16",
+      "text": "www.SoothsayerAnalytics.com",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": " & ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k18",
+      "text": "www.Verses.ai",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1a",
+      "text": "Media Contact",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "\nChristopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "VERSES AXIOM Outperforms DeepMind in AI Efficiency",
+  "seoDescription": "Soothsayer validates VERSES' AXIOM model—400x smaller, 12x cheaper, and 60% more efficient than DeepMind’s AI. A breakthrough in biomimetic AI learning.",
+  "excerpt": ""
+ },
+ {
+  "slug": "verses-signs-soothsayer-analytics-as-first-genius-reseller-and-fortune-500-integrator",
+  "title": "VERSES® Signs Soothsayer Analytics As First Genius™ Reseller and Fortune 500 Integrator.",
+  "publishedAt": "2025-06-17",
+  "cover": {
+   "src": "/public/home/assets/media-images/verses-soothsayer-page.webp",
+   "width": 600,
+   "height": 388,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "We are thrilled to announce a landmark partnership with VERSES AI!",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Soothsayer Analytics is now the first Certified Reseller and Implementation Partner for Genius™, VERSES' groundbreaking agentic enterprise intelligence platform.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Enterprise AI spending is projected to rise from US$58 billion in 2025 to US$474 billion by 2030—a 52% compound annual growth rate (CAGR)—as companies pursue automation, cost savings, and predictive insights to maintain a competitive advantage. This channel partnership aims to meet that demand by pairing Genius, with its enterprise intelligence, and Soothsayers' expertise to drive rapid global adoption through sales, deployment, and training.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "This channel partnership enables Soothsayer to:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Resell Genius through a joint go-to-market program",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "Deliver Genius training and certification for enterprise teams and executives",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Provide end-to-end onboarding and implementation services to new and existing VERSES and Soothsayer clients.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "“We believe that Genius delivers many of the missing AI capabilities enterprises require, while Soothsayer ensures those capabilities are deployed swiftly and effectively,” said Gabriel Rene, Founder & CEO of VERSES.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "“Appointing Soothsayer as our first Certified Genius Reseller is a pivotal step in scaling our go-to-market strategy,” continued Gabriel René, Founder & CEO of VERSES. “We believe that their proven sales and integration expertise to Fortune 500 and other companies, will enable enterprises worldwide to unlock Genius’s capabilities more quickly, accelerating adoption and driving revenue growth.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Gaurav Agrawal, the Founder and CEO of Soothsayer, said “Our Fortune 500 clients want AI that speaks their language, respects their rules, and delivers results they can trust. Off-the-shelf platforms rarely meet those standards. We believe that Genius lets us generate reliable, domain-specific predictions in weeks instead of months, and our team provides the know-how to take those models live. Becoming the first Certified Genius Reseller allows us to bring VERSES’ next-generation capability to enterprises worldwide.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "As part of the agreement, Soothsayer Analytics has also agreed to become a Genius Enterprise customer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "Soothsayer Analytics is a global leader in AI strategy, solutions, and training—helping forward-thinking organizations decode complexity, anticipate the future, and build lasting digital capabilities. With over a decade of experience across the U.S., Middle East, Europe, and India, we deliver bespoke AI solutions, scalable ML pipelines, and AI Centers of Excellence. Our interdisciplinary team of data scientists, engineers, and domain experts brings deep expertise in generative AI, computer vision, statistical modeling, and real-time forecasting. We have delivered 100+ AI-powered solutions across industries such as manufacturing, energy, automotive, healthcare, insurance, and retail—driving measurable ROI and efficiency for Fortune 1000 and Global 2000 clients.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "About VERSES",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k13",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "kt",
+      "href": "https://www.verses.ai/genius"
+     },
+     {
+      "_type": "link",
+      "_key": "ku",
+      "href": "https://www.verses.ai/genius"
+     },
+     {
+      "_type": "link",
+      "_key": "kv",
+      "href": "https://x.com/helloverses"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kw",
+      "text": "VERSES® is a cognitive computing company building next-generation agentic software systems modeled after the wisdom and genius of Nature. Designed around first principles found in science, physics and biology, our flagship product, Genius, is an agentic enterprise intelligence platform designed to generate reliable domain-specific predictions and decisions under uncertainty. Imagine a Smarter World that elevates human potential through technology inspired by Nature. Learn more at ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "verses.ai",
+      "marks": [
+       "kt"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ky",
+      "text": ", ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "LinkedIn ",
+      "marks": [
+       "ku"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k10",
+      "text": "and ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "X",
+      "marks": [
+       "kv"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k12",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k14",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "www.SoothsayerAnalytics.com",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k16",
+      "text": " & ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "www.Verses.ai",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1b",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "Media Contact",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1a",
+      "text": "\nChristopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k1c",
+      "href": "https://www.mordorintelligence.com/industry-reports/enterprise-ai-market"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Reference:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1e",
+      "text": " ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "https://www.mordorintelligence.com/industry-reports/enterprise-ai-market",
+      "marks": [
+       "k1c"
+      ]
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Soothsayer Analytics Becomes Genius AI Reseller",
+  "seoDescription": "Soothsayer Analytics partners with VERSES AI as the first Genius platform reseller and integrator to drive enterprise adoption and AI transformation.",
+  "excerpt": ""
+ },
+ {
+  "slug": "altair-names-soothsayer-analytics-regional-system-integrator",
+  "title": "Altair Names Soothsayer Analytics Regional System Integrator",
+  "publishedAt": "2024-04-09",
+  "cover": {
+   "src": "/public/home/assets/media-images/Soothsayer-Media-Image.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "image",
+    "_key": "k1",
+    "src": "/public/home/assets/img/Altair-Soothsayer.webp",
+    "alt": "Altair partners with Soothsayer",
+    "width": 1080,
+    "height": 544
+   },
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": "Altair (Nasdaq: ALTR), a global leader in computational intelligence, announced that Soothsayer Analytics has joined its regional system integrator (SI) network. Soothsayer will offer Altair's comprehensive suite of data analytics and AI solutions, including Altair® RapidMiner® and Altair SLC™, to its customers. The partnership will provide organizations in the U.S. and Gulf Cooperation Council (GCC) region with advanced data analytics and AI technologies and drive innovation in the rapidly evolving technology landscape.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "“As Altair continues to grow its data analytics and AI presence, establishing partnerships with leading consulting and technology providers is crucial. Partnering with Soothsayer allows us to empower organizations in the U.S. and GCC with innovative AI solutions,” said Piush Patel, senior vice president of strategic relationships, Altair. “Together, Altair and Soothsayer will give customers unparalleled access to the latest advancements in data analytics and AI.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k7",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "“This collaboration opens new avenues for our customers to harness the power of advanced analytics and AI in unique ways. Altair's technological prowess – exemplified in the Altair RapidMiner platform – aligns perfectly with our mission of delivering innovative, data-driven solutions,” said Gaurav Agrawal, chief executive officer, Soothsayer Analytics. “We look forward to this journey where our combined expertise will both solve complex challenges and create new opportunities for our clients in the evolving landscape of AI and data analytics. This partnership is poised to deliver advanced solutions that accelerate enterprise decision-making and optimize business outcomes.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": "Founded in 2014 and headquartered in Livonia, Michigan, Soothsayer Analytics is a data science consulting firm specializing in the design, development, and deployment of end-to-end machine learning solutions. The company has offices in the U.S., Middle East, and India.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Altair works with a global network of channel and technology partners. To learn more or to become a partner, visit: https://www.altair.com/partners/.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kd",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "About Altair",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kf",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": "Altair is a global leader in computational intelligence that provides software and cloud solutions in simulation, high-performance computing (HPC), data analytics, and AI. Altair enables organizations across all industries to compete more effectively and drive smarter decisions in an increasingly connected world – all while creating a greener, more sustainable future. To learn more, please visit www.altair.com.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kh",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kj",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ki",
+      "text": "Soothsayer Analytics helps forward-thinking companies leverage Data Science to explain the unknown, predict the future, and optimize their business. We build custom algorithms and analytics tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Our Data Scientists come from diverse backgrounds such as Rocket Science, Physics, and Engineering, and our client base spans a wide array of industries. Whether you are newly endeavoring into analytics or looking to develop pioneering applications powered by Artificial Intelligence, Soothsayer can help. Our deep experience and understanding of best practices enable us to provide actionable insight and demonstrable ROI.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kk",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "www.SoothsayerAnalytics.com",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kp",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "Media Contact",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "\nChristopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Altair Partners with Soothsayer for Advanced AI Solutions",
+  "seoDescription": "Altair teams up with Soothsayer Analytics to deliver advanced data analytics and AI solutions in the U.S. and GCC regions, driving innovation and optimizing outcomes.",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-analytics-and-mazrui-energy-services-joint-venture-announcement",
+  "title": "Soothsayer Analytics And Mazrui Energy Services Joint Venture Announcement",
+  "publishedAt": "2023-06-26",
+  "cover": {
+   "src": "/public/home/assets/media-images/Mazrui.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": "Mazrui Energy Services (a Mazrui International Company) and Soothsayer Analytics have announced a Joint Venture partnership to provide bespoke A.I. Solutions and premier Data Science Advisory, Education, and Training services in the Middle East region.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "This partnership comes in line with Mazrui Energy’s commitment to expand its portfolio in Digitalization & Artificial Intelligence. The joint venture will help companies in the Middle East develop business analytics strategies & solutions to get the most out of their data – big or small, structured or unstructured.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Soothsayer Analytics is a privately held, U.S.-based Data Science Consulting firm that provides bespoke A.I./Machine Learning solutions as well as advisory, architecture, and training services across an array of industries globally.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Mazrui Energy is one of the divisions under Mazrui International, a privately held, Abu Dhabi-based, diversified holding company that operates across numerous industries and asset classes such as Oil & Gas, Real Estate, Trading, Financial Investments, Education, Construction & Logistics, and Retail. Through its five operating businesses and various joint venture partnerships, Mazrui Energy Services is a respected and trusted partner in the Middle East’s energy industry, focusing on local representation, engineering and oilfield services, manufacturing, and joint venture investments.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "Gaurav Agrawal, CEO of Soothsayer, said of the partnership,",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "“We are thrilled to announce a promising joint venture with Mazrui Energy. Our united front will catalyze a paradigm shift in the functioning of contemporary organizations. Through seamless integration, we are committed to revolutionizing the region's business landscape by offering unparalleled digital transformation services. Together, we will empower businesses to thrive in the realm of Artificial Intelligence, unlocking the mysteries, foreseeing the future, and optimizing outcomes. Our strategic alliance is specifically focused on promoting Digital Transformation across the Middle East and North Africa, leading businesses into an era of progressive technological integration and operation.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kl",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kk",
+      "text": "Martin Pearson, COO/Director of Mazrui Energy Services, expressed his thoughts on the new partnership, stating,",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kn",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "km",
+      "text": "\"Through this collaboration, we will harness the power of synergies and amplify our respective areas of expertise. Digitalization and Artificial Intelligence are key focus areas for us, and the expertise of the Soothsayer team brings significant value to our commitment to transformation.\"",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kp",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "Soothsayer‘s deep experience and knowledge of cross-industry best practices – combined with the proven track record and domain expertise of Mazrui Energy Services – will enable Middle East companies to analyze and act on data with better speed, efficiency, and insight.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kr",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kq",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kt",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ks",
+      "text": "Soothsayer Analytics helps forward-thinking companies leverage Data Science to explain the unknown, predict the future, and optimize their business. We build custom algorithms and analytics tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Our Data Scientists come from diverse backgrounds such as Rocket Science, Physics, and Engineering, and our client base spans a wide array of industries. Whether you are newly endeavoring into analytics or looking to develop pioneering applications powered by Artificial Intelligence, Soothsayer can help. Our deep experience and understanding of best practices enable us to provide actionable insight and demonstrable ROI.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kw",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ku",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": "www.SoothsayerAnalytics.com",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "About Mazrui Energy Services",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "For more than 50 years, Mazrui Energy Services is partner of choice in the Middle East’s conventional and renewable energy markets through its operating businesses and joint venture agreements. Based on long-term partnerships with customers, our operating business model is built on close collaboration, providing innovative solutions centered around local manufacturing, in-country value, quality service and operational efficiency across our diverse disciplines.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "Soothsayer Analytics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "Chris Dole, Co-Founder",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "Chris@SoothsayerAnalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "20361 Middlebelt Road, Livonia MI 48152 (USA)",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Mazrui Energy Services",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Martin Pearson, COO & Director",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "+971 2 513 9000",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": "martin.pearson@mazruiinternational.ae",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": "P.O. Box 34657, Mohamed Bin Zayed City - Abu Dhabi",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": "Olaf Grimm, General Manager",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1n",
+      "text": "+971 56 5089037",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1p",
+      "text": "olaf.grimm@sigma.ae",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1r",
+      "text": "P.O. Box 34657, Mohamed Bin Zayed City - Abu Dhabi",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Mazrui Energy & Soothsayer Launch A.I. Data Solutions JV",
+  "seoDescription": "Mazrui Energy and Soothsayer Analytics have partnered to deliver custom A.I. solutions and data science services in the Middle East, enhancing digitalization efforts.",
+  "excerpt": ""
+ },
+ {
+  "slug": "gulftainer-partners-with-microsoft-and-soothsayer-analytics-for-digital-transformation",
+  "title": "Gulftainer Partners With Microsoft And Soothsayer Analytics For Digital Transformation",
+  "publishedAt": "2023-03-01",
+  "cover": {
+   "src": "/public/home/assets/media-images/Gulftainer.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k2",
+      "href": "/bespoke-ai"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Gulftainer, one of the world’s leading international ports & logistics solution providers, is collaborating with Microsoft and Soothsayer Analytics, a top ranked U.S.-based company in the ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "Data Science & Artificial Intelligence industry.",
+      "marks": [
+       "k2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": " This collaboration is in line with the company’s efforts to support sustainable development through its digital initiatives.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "The Digital Transformation will enable Gulftainer to unlock critical insights that will help improve its services and product offerings more accurately and in a timely manner. The initial focus will be on building a foundational Data Science platform that enables enhanced logistics, financial, and customer-centric solutions – and there are plans to digitalize every aspect of Gulftainer’s business.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Through this partnership, Soothsayer Analytics will provide data-driven support across a wide-array of initiatives that utilize Microsoft’s Intelligent Data Platform on Azure. In turn, Gulftainer will be able to better leverage its extensive network and expertise in port logistics to deliver efficient, cost-effective solutions to their client base.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "In addition, this collaboration will help empower Gulftainer’s position within the global trade sector, as the company intends to leverage high-level data into improved processes and providing customers with new opportunities.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kf",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": "Vinay Sharma,",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kh",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": "Group CIO at Gulftainer",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kj",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ki",
+      "text": "“By leveraging Microsoft’s suite of services and the implementation experience of Soothsayer Analytics, this innovative solution will allow our businesses to collect, process, and analyse large amounts of data in real-time – providing valuable insights that can drive strategic decision-making and improve overall performance.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kl",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kk",
+      "text": "With the help of cutting-edge technology and features, advanced machine learning algorithms and accurate predictions, businesses can gain a competitive edge by visualizing trends and patterns in their data that would have otherwise gone unnoticed. This platform will lead to improved customer engagement, increased efficiency, and drive continuous improvement programs.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kn",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "km",
+      "text": "Haider Salloum,",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kp",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "Small Medium & Corporate Lead Microsoft UAE",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kr",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kq",
+      "text": "“In today’s digital economy, data is the new oil. Those who capture and refine it are able to benefit from predictive insights that will help them further optimize their operations. We are excited to be collaborating with Gulftainer and Soothsayer Analytics to enable Gulftainer to reap the benefits of this transformation and garner value from our local data center capabilities.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kt",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ks",
+      "text": "Gaurav Agrawal,",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kv",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ku",
+      "text": "CEO of Soothsayer Analytics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kx",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kw",
+      "text": "“We are excited to partner with Gulftainer, which has a very strong reputation in the industry, and to collaborate with the venerable Microsoft once again. Together, we will be able to provide a unique and valuable service that combines the power of A.I. with the practical expertise of one of the world’s top port operators.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k11",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k10",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k13",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k12",
+      "text": "Soothsayer Analytics helps forward-thinking companies leverage Data Science to explain the unknown, predict the future, and optimize their business. We build custom algorithms and A.I. tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Our Data Scientists come from diverse backgrounds such as Rocket Science, Physics, and Engineering, and our client base spans many industries.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k15",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k14",
+      "text": "Whether companies are newly endeavoring into analytics or looking to develop pioneering applications powered by Artificial Intelligence, Soothsayer can help. Our deep experience and understanding of best practices enable us to provide actionable insight and demonstrable ROI.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k19",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k16",
+      "href": "/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k18",
+      "text": "www.SoothsayerAnalytics.com",
+      "marks": [
+       "k16",
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "About Gulftainer",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Gulftainer is an internationally recognized and established port management and operating company based out of the Emirate of Sharjah.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "Since its inception in 1976, the company has taken great strides in expanding its footprint into major global economies, delivering on its role as a worldwide trade enabler backed by unwavering client trust and support.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1k",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k1h",
+      "href": "https://www.gulftainer.com/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1i",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": "www.gulftainer.com",
+      "marks": [
+       "k1h",
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": "Contacts",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1n",
+      "text": "Gulftainer Company Limited",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1p",
+      "text": "P.O. Box 225, Sharjah,\nUnited Arab Emirates",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1u",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k1s",
+      "href": "tel:+971 6 512 8888"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1t",
+      "text": "+971 6 512 8888",
+      "marks": [
+       "k1s"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1y",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k1w",
+      "href": "tel: +971 6 512 8000"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1x",
+      "text": "+971 6 512 8000",
+      "marks": [
+       "k1w"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k22",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k20",
+      "href": "mailto: info@gulftainer.com"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k21",
+      "text": "info@gulftainer.com",
+      "marks": [
+       "k20"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k24",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k23",
+      "text": "Microsoft Gulf FZ LLC",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k26",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k25",
+      "text": "Dubai Internet City,\nDubai, United Arab Emirates",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2a",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k28",
+      "href": "tel:+9714 391 7000"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k29",
+      "text": "+9714 391 7000",
+      "marks": [
+       "k28"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2e",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k2c",
+      "href": "tel: +9714 391 7001"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2d",
+      "text": "+9714 391 7001",
+      "marks": [
+       "k2c"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2f",
+      "text": "Soothsayer Analytics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2h",
+      "text": "20361 Middlebelt Road,\nLivonia, MI 48152 (USA) Chris Dole, Co-Founder",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2m",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k2k",
+      "href": "tel: +1 (614) 902-0294"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2l",
+      "text": "+1 (614) 902-0294",
+      "marks": [
+       "k2k"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2q",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "k2o",
+      "href": "mailto:chris@SoothsayerAnalytics.com"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2p",
+      "text": "chris@SoothsayerAnalytics.com",
+      "marks": [
+       "k2o"
+      ]
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Partnership With Gulftainer | Soothsayer Analytics",
+  "seoDescription": "Gulftainer collaborated Soothsayer Analytics for digital transformation to unlock critical insights that will help improve its services and product offerings.",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-analytics-acquires-a-stake-in-go-prodigii-to-take-esg-performance-analysis-to-the-next-level",
+  "title": "Soothsayer-Analytics-acquires-a-stake-in-GoProdigii-to-take-ESG-performance-analysis-to-the-next-level",
+  "publishedAt": "2022-09-14",
+  "cover": {
+   "src": "/public/home/assets/media-images/Soothsayer-ESG.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": "Soothsayer Analytics has taken a 25% stake in GoProdigii LLC - a leading ESG Software as a Service (SaaS) company that, together with Soothsayer, provides the ESG Solution Accelerators needed by corporations, investors, and universities to optimize their impact by promoting human dignity, prosperity, and peace on a healthier planet.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "Soothsayer Analytics is a privately held Data Science firm that provides bespoke A.I./Machine Learning solutions and Advanced Analytics advisory, architecture, and training services across various industries. goProdigii is a fast-emerging and leading ESG Software as a Service (SaaS) company that provides the ESG Solution Accelerators needed by universities, manufacturers, and investors to forge their approach to ESG, leading to new sources of value for both investors and other stakeholders.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k7",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "According to Andrew Tasker, co-founder of goProdigii, “Formalizing the working relationship goProdigii has had with Soothsayer from day one is a big deal. goProdigii’s approach to the ESG market is to apply many of the same methods and analytics used by wall street to unlock the secrets of ESG that can then be used by corporates to optimize their sustainable impacts for the benefit of their investors and stakeholders. As a strategic partner, Soothsayer guarantees goProdigii’s clients with access to the cutting edge of AI and data science, up to and including the ability to design and implement solutions to some of the most complex and pressing environmental, social and governance problems facing the world today.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "About ESG",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "ESG is an acronym for Environmental, Social, and Governance. ESG is best characterized as a framework that helps stakeholders understand how an organization manages risks and opportunities related to environmental, social, and governance criteria. Organizations compile ESG information to report internal and external disclosures about their sustainability and create new sustainable sources of alpha.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "ESG has been experiencing a surge in market momentum. Increased regulatory scrutiny and disclosure requirements, diversity issues, rising consumer expectations, concerns over climate change, and national commitments to reaching net zero are all primary factors driving this surge.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "Producing these disclosures is challenging. ESG data needs to be collected and analyzed from many data sources. With ESG, corporations and investors need to transform vast amounts of raw, often unstructured internal and external data to create decision-useful ESG information and produce groundbreaking new ESG applications to solve problems in climate change.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "When organizations face ESG-related implementation problems, the cause is usually that they lack the technology needed to carry out the massive alignment of finance, management, operational analysis, reporting, and disclosure functions leaders need to integrate ESG throughout their business strategy.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kl",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kk",
+      "text": "Gaurav Agrawal, CEO of Soothsayer said,",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kn",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "km",
+      "text": "“We have partnered with GoProdigii to solve these implementation problems. Utilizing Natural Language Processing & Predictive Analytics, we extract relevant ESG information that exists about companies from both internal & external sources.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kp",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "We analyze qualitative & quantitative data to build AI-driven models around materiality, financial & ESG risk, sentiment & trend analysis. This provides company stakeholders deep insight into their actual results and the public’s perception of their Environmental, Social, and Governance performance.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kt",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ks",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kv",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ku",
+      "text": "Soothsayer Analytics helps forward-thinking companies leverage Data Science to explain the unknown, predict the future, and optimize their business. We build custom algorithms and A.I. tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Our Data Scientists come from diverse backgrounds such as Rocket Science, Physics, and Engineering, and our client base spans many industries.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kx",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kw",
+      "text": "Whether companies are newly endeavoring into analytics or looking to develop pioneering applications powered by Artificial Intelligence, Soothsayer can help. Our deep experience and understanding of best practices enable us to provide actionable insight and demonstrable ROI.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ky",
+      "text": "To learn more, please visit ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "www.SoothsayerAnalytics.com",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k13",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k12",
+      "text": "About goProdigii LLC",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k15",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k14",
+      "text": "goProdigii is a leading ESG technology and professional services company. We offer professional services to help you create cutting-edge, comprehensive ESG implementation solutions. We support the rapid orchestration of capital, innovation, and action to deliver solutions for the most pressing problems facing people and the planet – issues that have a nexus with environmental, social, and governance (ESG) points on a local, regional, and even global scale.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k17",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k16",
+      "text": "Whether you seek opportunities and need an understanding of technology and the players in the space, or you want to dive deeply into patents and developments in sustainable technologies within your field or industry, goProdigii’s software provides precisely what you need. You do not need to be a domain expert in ESG or sustainability to use our software – we designed our analytic software to help you find similar and related information without requiring you to understand all things ESG.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k19",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k18",
+      "text": "goProdigii utilizes a 3-level approach to ESG. We have designed an approach to ESG that is neither driven by unwarranted optimism or political rhetoric, that we believe is a more pragmatic, rational alternative approach to ESG steeped in the latest in data science and analytics, that corporations seeking to lever ESG as a competitive advantage should be actively embracing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1b",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1a",
+      "text": "Advantages:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1c",
+      "text": "Closely align with corporate ESG strategy with the demands and aspirations of investors and other stakeholders.",
+      "marks": []
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1e",
+      "text": "Gain immediate market credibility by creating a single source of truth and transparency for all things ESG related to your company.",
+      "marks": []
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1h",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1g",
+      "text": "Enhance liquidity by taking advantage of the growing preponderance of sustainable “green” financing by rapidly identifying and capitalizing on opportunities available to you to create ESG-driven short, medium, and long term outsized financial performance.",
+      "marks": []
+     }
+    ],
+    "listItem": "number",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k1k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": "Our mission is to help leaders disrupt, innovate, and transform while leveraging the power of data to build an irresistible future for people, organizations, and the planet.",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": "Our conversations begin with ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k1m",
+      "text": "“How can we interweave ESG into your corporate DNA?”",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k1n",
+      "text": " ESG begins with external sentiment & interactions, and moves throughout an organization’s people, process, and performance to ongoing stewards.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1p",
+      "text": "Contacts",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1r",
+      "text": "Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1t",
+      "text": "Chris Dole, Co-Founder",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1w",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1v",
+      "text": "+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1y",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1x",
+      "text": "Chris@SoothsayerAnalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k20",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1z",
+      "text": "20361 Middlebelt Road, Livonia, MI 48152 (USA)",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k22",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k21",
+      "text": "goProdigii LLC",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k24",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k23",
+      "text": "Mark Goodmanson, Co-Founder",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k26",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k25",
+      "text": "+1 (312) 953-7223",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k28",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k27",
+      "text": "MGoodmanson@goProdigii.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k2a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k29",
+      "text": "4 Oakshore Dr, Cleveland, OH 44108 (USA)",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Partnership With GoProdigii | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics Acquires Stake In GoProdigii in order to provide the ESG Solution Accelerators needed by corporations, investors, and universities",
+  "excerpt": ""
+ },
+ {
+  "slug": "round-table-discussion-with-lt-governor-gilchrist",
+  "title": "Round Table Discussion With Lt. Governor Gilchrist",
+  "publishedAt": "2021-10-20",
+  "cover": {
+   "src": "/public/home/assets/media-images/Round_Table_Discussion.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Friday, August 9, 2019 — CEO of Soothsayer Analytics, Gaurav Agrawal, participated in a government affairs roundtable discussion lead by Lieutenant Governor Gilchrist. The Lt. Governor initiated a conversation about technology infrastructure in Michigan, specifically the challenges and opportunities for Michigan as it applies to the technical infrastructure necessary to fully participate in the Advance Manufacturing and Industry 4.0 future.\nThere was also a lengthy discussion about the lack of local talent in Michigan, or even in the United States, and the need to provide resources to students, i.e. the future workforce, and to emphasize the resources that are already available. The Lt. Governor supports two educational initiatives – a pathway for tuition-free education for students 25+ years old and a provision for two years of college for Michigan students with at least a B average.\nAll in all – a very illuminating Friday afternoon.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "\nSoothsayer Analytics builds smart algorithms to explain the unknown, predict the future, and optimize outcomes. Consisting of a highly specialized Data Science team, Soothsayer has helped dozens of Fortune 1000 & Global 2000 companies succeed in Artificial Intelligence, Big Data, and the Internet of Things. With deep expertise, cross-industry experience, and a vast understanding of best practices in Data Science, Soothsayer also provides various strategic, architectural, and training services that enable forward-thinking partners to develop internal Centers of Excellence.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k7",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "Learn more about Soothsayer Analytics: https://soothsayeranalytics.com/",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": "Media Contact\nChristopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Round Table Discussion With Lt. Governor Gilchrist | Soothsayer Analytics",
+  "seoDescription": "CEO of Soothsayer Analytics, Gaurav Agrawal, participated in a round table discussion about technology infrastructure in Michigan lead by Lt. Governor Gilchrist",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-analytics-expands-to-canada",
+  "title": "Soothsayer Analytics Expands To Canada",
+  "publishedAt": "2021-05-13",
+  "cover": {
+   "src": "/public/home/assets/media-images/Canada.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Windsor-Essex County, Ontario, Canada – Thursday, May 13, 2021",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": " – Soothsayer Analytics, a U.S.-based ICT company, is excited to announce its expansion into the Canadian market. Over the last year, Soothsayer has grown to 100+ employees globally and Canada marks their sixth expansion. The company expects to be established in Windsor-Essex within two to three months, hiring both technical and sales representatives with projections for 20+ data scientists working in Canada.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "Soothsayer will offer data science consulting and training services to the Canadian market. Canada’s large concentration of world-class manufacturing, healthcare, retail, utility and financial services organizations align well with Soothsayer’s cross-industry experience. Their mission will be to help companies in Canada hasten the adoption of analytical solutions and provide the ability to analyze, visualize and act on data with better speed, efficiency and insight.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k7",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "“Recognizing that Canada is undergoing a major digital transformation, Soothsayer cannot imagine a better place for expansion. Our highly unique abilities in advanced analytics and artificial intelligence will provide an unparalleled offering to companies looking for a competitive edge in the Canadian market, and we look forward to collaborating with local companies to build world-class solutions to complex and meaningful problems.” – Gaurav Agrawal, CEO of Soothsayer Analytics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": "“Invest WindsorEssex is extremely pleased to welcome Soothsayer Analytics to our region. This is another great example of a US-based ICT company choosing Windsor-Essex to establish its Canadian operations as a result of our strategic location and strong binational talent and workforce pipeline.” – Stephen MacKenzie, President and CEO, Invest WindsorEssex.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Soothsayer would like to thank Invest WindsorEssex, the region’s lead economic development agency, for helping bring this to fruition. The company chose Windsor-Essex specifically because of the proximity to their Detroit office, access to a highly-skilled workforce and talent pipeline through the University of Windsor and St. Clair College as well as the attractive cost of living.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kn",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "Soothsayer Analytics received support from several organizations throughout the expansion process and would also like to personally thank ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "Michelle Gubatan",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": ", Senior Business Advisor, Ministry of Economic Development, Job Creation and Trade; ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "David R. Newhouse",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": ", International Trade Development Manager, Michigan Economic Development Corporation; ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Nancy Ward",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ki",
+      "text": ", Director, Michigan Canada Center; ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "Joe Goncalves",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kk",
+      "text": ", Director, Investment Attraction and Corporate Marketing, Invest WindsorEssex; and ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "Adam Castle",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "km",
+      "text": ", Director of Venture Services, WEtech Alliance.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ko",
+      "text": "ABOUT SOOTHSAYER ANALYTICS",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "\nSoothsayer Analytics helps dozens of Fortune 1000, Global 2000 and forward-thinking mid-market companies leverage data science to explain the unknown, predict the future, and optimize their business. They build custom algorithms and analytical tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Their data scientists come from diverse backgrounds such as rocket science, physics and engineering, and their client base spans a wide array of industries. Whether a company is newly endeavouring into analytics or looking to develop pioneering applications powered by artificial intelligence, Soothsayer can provide the assistance needed. soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kt",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "ABOUT INVEST WINDSOR-ESSEX",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ks",
+      "text": "\nInvest WindsorEssex is the lead economic development agency for the Windsor-Essex region. The focus of the organization is to develop and execute strategies to retain, expand, attract and help new businesses start-up in the Windsor-Essex region. Invest WindsorEssex is led by a board of distinguished community leaders. A team of professional staff will assist you with all your location and investment decisions by working one-on-one with businesses, to facilitate the process of starting, growing or locating in Windsor-Essex. investwindsoressex.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kv",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ku",
+      "text": "##",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kx",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kw",
+      "text": "Media Contacts:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kz",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ky",
+      "text": "Christopher Dole",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k11",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k10",
+      "text": "Co-Founder",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k13",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k12",
+      "text": "Soothsayer Analytics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k15",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k14",
+      "text": "Phone: +1-614-902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k17",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k16",
+      "text": "Email: chris@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k18",
+      "text": "Gina Meret-Dybenko",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "\nManager, Investment Attraction and Corporate Marketing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Invest WindsorEssex",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Mobile: 519-791-6223",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "Email: gmeret@investwindsoressex.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Soothsayer Analytics Expands to Windsor-Essex, Canada",
+  "seoDescription": "Soothsayer Analytics is expanding to Windsor-Essex, Canada, hiring 20+ data scientists. The company will offer advanced data science consulting and training services.",
+  "excerpt": ""
+ },
+ {
+  "slug": "three-unique-masters-programs-launched-that-synthesize-core-engineering-and-data-science",
+  "title": "Three Unique Masters Programs Launched That Synthesize Core Engineering And Data Science",
+  "publishedAt": "2020-03-10",
+  "cover": {
+   "src": "/public/home/assets/media-images/Three_Unique_Masters.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Soothsayer Analytics’s partner the International School of Engineering are proud to announce the introduction of 3 new Master’s programs to Case Western Reserve University. Combining domain-specific, core engineering disciplines with advanced Data Science education, these novel programs are the first of their kind anywhere in the world.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The Programs:\n– M.S. in Mechanical Engineering with a specialization in AI & Robotics\n– M.S. in Biomedical Engineering with a specialization in Digital Health Analytics\n– M.S. in Civil Engineering with a specialization in Artificial Intelligence & Machine Learning",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Gaurav Agrawal – CEO of Soothsayer & Head of Education USA at INSOFE – stated, “The demand for Data Scientists in the U.S. far outstrips the supply. These hybrid programs combine the best of the United States & India, while filling an important need in the professional world. This partnership also provides a unique opportunity for the youth of India to receive an unparalleled education and gain the knowledge required to excel in the global marketplace.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "The first 50% of the program is focused on Data Science education at INSOFE, and the remaining 50% is focused on core engineering disciplines at Case Western Reserve University. Upon completion of any of the three programs, students will receive a fully accredited Master’s Degree from CWRU.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "About Case Western Reserve University",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "\nWith more than 125 years of experience, the Case School of Engineering at Case Western Reserve University is rooted in collaborative research and experiential learning. Students inquire, discover, and create alongside distinguished faculty, and build a global professional network while attending classes in one of the most culturally robust communities in Cleveland.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "About the International School of Engineering",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "\nINSOFE is a world-class research, consulting, and graduate education institution with a focus on Data Science, Artificial Intelligence, and Machine Learning. INSOFE specializes in creating innovative academic programs in applications of Data Science in various domains.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kh",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": "\nSoothsayer Analytics builds smart algorithms, all the connecting pieces to make them work, and Artificial Intelligence Centers of Excellence for dozens of Fortune 1000 companies. Experts in all facets of Data Science, Soothsayer leverages cross-industry experience and a deep understanding of best practices to architect, develop, and deliver custom, data-driven solutions for forward-thinking companies.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ki",
+      "text": "Media Contact",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "\nChris Dole, Co-Founder\nSoothsayer Analytics\n+1 614-902-0294\nChris@SoothsayerAnalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "Published in various online, print media and TV news across India:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "The Hindu Business Line",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "The Hans India",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "Telangana Today",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ku",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "MTI News",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kw",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": "PICUKI (INSTAGRAM)",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "UNI India",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "Telangana Today",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "News Band page 9",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "India News & Times",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "Picuki.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "Mtinews.in",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "Mumbainewsexpress.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Mumbainewsbox.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Nationalheraldnews.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "Buisness News trends",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": "Sujatawde.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1j",
+      "text": "Insagram.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1l",
+      "text": "Arthniti Magazine",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1n",
+      "text": "MTI Mumbai News",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1p",
+      "text": "Silicon City News",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1r",
+      "text": "City Today",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1t",
+      "text": "This Week India",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1w",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1v",
+      "text": "Bangalore News network",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1y",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1x",
+      "text": "News88",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k20",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1z",
+      "text": "UdayaNews Karnataka",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k22",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k21",
+      "text": "IT hub",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k24",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k23",
+      "text": "VM channel News",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Introduction of 3 New Master’s programs | Soothsayer Analytics",
+  "seoDescription": "Soothsayer and the International School of Engineering announced the introduction of 3 new Masters programs for Case Western Reserve University.",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-to-expo-at-mxd-event",
+  "title": "Soothsayer To Expo At Mxd Event",
+  "publishedAt": "2019-05-16",
+  "cover": {
+   "src": "/public/home/assets/media-images/Soothsayer_expo_at_MXD_event.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Livonia, Michigan, May 16, 2019",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": " – On Tuesday, May 21, 2019, MxD (Manufacturing times Digital) is holding an Industry 4.0 event in Chicago, “Closing the Loop Between Visionary and Practical.” MxD says, “This technology showcase will address the need to close the loop between innovative thinking and practical application – with an emphasis on the advantages of being an early adopter.” Please visit Soothsayer’s booth at the technology showcase. Go to: https://www.uilabs.org/event/industry-4-0-closing-the-loop-between-visionary-and-practical/ to register and for more information.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "About MxD",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "\nFormerly known as The Digital Manufacturing and Design Innovation Institute (DMDII), MxD is where innovative manufacturers go to forge their futures. In partnership with the Department of Defense, MxD equips U.S. factories with the digital tools and expertise they need to begin building every part better than the last. As a result, their more than 300 partners increase their productivity and won more business. MxD has invested approximately $90 million in more than 60 applied research and development projects in areas including design, product development, systems engineering, future factories, agile, resilient supply chains, and cybersecurity. The Institute operates from a nearly 100,000-square-foot innovation center near downtown Chicago. Its factory floor features some of the most advanced manufacturing equipment in the world, which partners can use for experimentation and training on everything from augmented reality to advanced simulation techniques.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": "\nSoothsayer Analytics builds smart algorithms to explain the unknown, predict the future, and optimize outcomes. Consisting of a highly specialized Data Science team, Soothsayer has helped dozens of Fortune 1000 & Global 2000 companies succeed in Artificial Intelligence, Big Data, and the Internet of Things. With deep expertise, cross-industry experience, and a vast understanding of best practices in Data Science, Soothsayer also provides various strategic, architectural, and training services that enable forward-thinking partners to develop internal Centers of Excellence.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Learn more about MxD: https://mxdusa.org/",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kd",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "Learn more about Soothsayer Analytics: https://soothsayeranalytics.com/",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": "Media Contact",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "\nChristopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Expo at MxD Event | Soothsayer Analytics",
+  "seoDescription": "MxD (Manufacturing Times Digital) is holding an Industry 4.0 event in Chicago. Soothsayer Analytics will be participating in the expo and attending the MxD event.",
+  "excerpt": ""
+ },
+ {
+  "slug": "deep-learning-and-artificial-intelligence-what-leaders-and-practitioners-need-to-succeed",
+  "title": "Deep Learning And Artificial Intelligence What Leaders And Practitioners Need To Succeed",
+  "publishedAt": "2019-05-01",
+  "cover": {
+   "src": "/public/home/assets/media-images/Deep_learning_and_Artificial_Intelligence.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "A few years ago, an evolution occurred in our ability to use non-numeric data almost as efficiently as the human brain. Artificial Intelligence-driven Computer Vision & Audio systems already rival human observation, and just months ago, that same kind of revolution occurred in Natural Language Processing with the launch of Google’s text system, “BERT”. It is already showing human-level or benchmark-breaking performance in nearly a dozen NLP tasks – e.g. Chat Bots, Language Translation, Text Classification, and Intent Detection – things we previously thought only a human could do. Major advancements have also occurred in the areas of Pattern Recognition, Predictive Analytics, and beyond.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Algorithms are increasingly sophisticated, and the types of data being included in models are becoming more inclusive and exhaustive. Innovations, such as Deep Learning, are rapidly disrupting our world and leading to regular breakthroughs across every industry. As such, it is vital for the modern organization to have a systematic approach to both building and implementing Data Science solutions. To address the knowledge gap – Case Western Reserve University, The International School of Engineering, and Soothsayer Analytics developed two exciting programs designed to help forward-thinking leaders and practitioners succeed in Data Science.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Our 1-Day Deep Learning & Artificial Intelligence Leadership Seminar provides the framework to move beyond traditional approaches and into the realm of true data-driven decision making. Participants will learn the foundations, garner insight into the cutting-edge, and gain the ability to both recognize opportunities and lead Data Science projects from start to finish.\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "• June 4 | Detroit, MI",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": "• June 6 | Columbus, OH",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "• June 7 | Cleveland, OH",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "Our 5-Day Accelerated Course in Deep Learning & Artificial Intelligence provides a highly applicable, hands-on learning experience involving Deep Learning and advanced forms of Artificial Intelligence. Participants will learn to apply Deep Neural Networks towards a variety of problems, think in terms of the entire Data Science pipeline, and how to ensure successful adoption.\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "• June 10-14 | Cleveland, OH",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "Check out the links above to register, and feel free to reach out with any inquiries.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Christopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "DL & AI Leadership Seminar | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics’s 1-Day DL & AI Leadership Seminar provides the framework to move beyond traditional approaches and into data-driven decision making.",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-to-expo-at-technology-in-industry-reveal-event",
+  "title": "Soothsayer To Expo At Technology In Industry Reveal Event",
+  "publishedAt": "2019-04-26",
+  "cover": {
+   "src": "/public/home/assets/media-images/Soothsayer_to_expo.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Livonia, Michigan, April 26, 2019",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "k2",
+      "text": " — Automation Alley will present their 2019 Technology in Industry Report at the Detroit Institute of Arts. The report is a “data-rich guide to Industry 4.0 adoption comprised of use cases, emerging trends, challenges, opportunities and action items designed to help business, educators and policy makers keep pace with the velocity and magnitude of change related to Industry 4.0” — Automation Alley website. Soothsayer is one of the sponsors for the event. Please visit our booth in the Smart Technology Expo in the DIA Great Hall! To register click here.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k4",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k7",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k6",
+      "text": "Soothsayer Analytics builds smart algorithms to explain the unknown, predict the future, and optimize outcomes. Consisting of a highly specialized Data Science team, Soothsayer has helped dozens of Fortune 1000 & Global 2000 companies succeed in Artificial Intelligence, Big Data, and the Internet of Things. With deep expertise, cross-industry experience, and a vast understanding of best practices in Data Science, Soothsayer also provides various strategic, architectural, and training services that enable forward-thinking partners to develop internal Centers of Excellence.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k8",
+      "text": "Learn more about Soothsayer Analytics",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "Learn more about Automation Alley",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kd",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "##",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kf",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": "Media Contact",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kh",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": "Christopher Dole, Soothsayer Analytics\nChris@SoothsayerAnalytics.com\n+1 (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Expo At Technology In Industry Reveal Event | Soothsayer Analytics",
+  "seoDescription": "Automation Alley will present an industry report at the Detroit Institute of Arts. Soothsayer Analytics is also one of the sponsors of the event.",
+  "excerpt": ""
+ },
+ {
+  "slug": "prime3sg-partners-with-soothsayer-analytics-to-complement-its-industry-leading-engineering-services-portfolio",
+  "title": "Prime3sg Partners With Soothsayer Analytics To Complement Its Industry Leading Engineering Services Portfolio",
+  "publishedAt": "2017-08-09",
+  "cover": {
+   "src": "/public/home/assets/media-images/prime3sg_partners.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Columbus, Ohio, Wednesday August 9, 2017 – PRIME3SG, the technology division of PRIME AE Group has signed a partnership agreement with Soothsayer Analytics to provide clients the ability to harness Artificial Intelligence & Data Science.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "“Recognizing that the future of all industries – whether Utilities, Healthcare, Insurance, or Automotive – is in the data being collected and analyzed, we are excited to partner with Soothsayer Analytics“, said Nanda Nair, Principal of PRIME3SG. “Soothsayer is on the cutting-edge of Artificial Intelligence & Data Science; coupling their expertise with our domain knowledge and technology will be a game-changing offering for our client-partners.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "PRIME AE Group is a leader in the Architectural, Engineering, and Technology fields. PRIME has been doing business across the U.S. since 1992. PRIME’s technology division, named PRIME3SG, started in 1999 with a vision to help companies “go-digital”. PRIME3SG is also a prominent name in Enterprise Document Management, Geographic Information Systems, and Data Migration.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "“We are excited to collaborate with PRIME3SG and in the complimentary skills that each team provides”, said Chris Dole, Co-Founder of Soothsayer Analytics. “The combination of PRIME3SG’s nationally acclaimed technology consulting practice and Soothsayer Analytics’ highly unique Data Science abilities will provide an unparalleled offering to companies looking to drive organizational change. Together, we will be able to solve meaningful problems and garner insight from previously untapped sources of data.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "Soothsayer Analytics helps companies leverage Data Science to explain the unknown, predict the future, and optimize their business. We build custom algorithms and analytics tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Our Data Scientists come from diverse backgrounds such as Rocket Science, Nuclear Physics, and Systems Engineering – and our client base spans a wide array of industries. Whether you are newly endeavoring into analytics or looking to develop pioneering IP, Soothsayer can help.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "To learn more, please visit: www.SoothsayerAnalytics.com.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "About Prime 3SG",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "Prime 3SG strongly believes that its success is directly attributable to providing high quality, customer-focused work that exceeds expectations. We provide, meet, and champion every IT aspect and challenge of our public and private enterprise clients. Prime 3SG stands out as the firm of choice by providing quality, results-driven value-added services across various complex technology markets.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "To learn more, please visit: www.prime3sg.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "###",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "Media Contacts:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "Soothsayer Analytics | Chris Dole – Partner | 614-902-0294 | Chris@SoothsayerAnalytics.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "Prime 3SG | Nanda Nair – Principal | 614-652-0019 | Nanda@Prime3SG.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Prime3SG Partnership | Soothsayer Analytics",
+  "seoDescription": "PRIME3SG has signed a partnership agreement with Soothsayer Analytics to provide clients the ability to harness Artificial Intelligence & Data Science.",
+  "excerpt": ""
+ },
+ {
+  "slug": "soothsayer-analytics-making-a-difference-for-businesses-and-the-community",
+  "title": "Soothsayer Analytics Making A Difference For Businesses And The Community",
+  "publishedAt": "2017-08-08",
+  "cover": {
+   "src": "/public/home/assets/media-images/Kids_read_Now.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Over the last three years, Soothsayer has been fortunate to work with, and solve Data Science problems for, many of the world’s most respected brands. We are now paying it forward and giving back to the community that has helped make us what we are today.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "To further our philanthropic efforts, Soothsayer has made a donation to Kids Read Now, a non-profit organization that has set out to eliminate the K-3 summer reading slide – a phenomenon that causes young learners to lose two to three months of crucial reading skills each summer. We are also collaborating to quantify and positively impact changes in student reading scores.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "We are proud to associate with Kids Read Now and in our joint efforts to build a stronger community that empowers those most in need.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "http://www.kidsreadnow.org/proven-results/",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "About Soothsayer Analytics:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "Soothsayer is a Midwest-based Data Science firm that builds Artificial Intelligence-driven business solutions and intellectual property for many of the largest companies in the world. Reach out to explore how Soothsayer can help you explain the unknown, predict the future, and optimize your business.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "About Kids Read Now:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "Founded in 2010 by Leib Lurie and his wife Barbara, Kids Read Now engages students, parents, and educators in a summer reading program that helps kids maintain or improve their reading skills over the summer break. Combining breakthrough communication technology and the research-backed principles of choices, challenges, and rewards, Kids Read Now has delivered over 160,000 new books to help nearly 27,000 K-3 students build a love of reading.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "To learn more, check out: http://www.kidsreadnow.org/",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "###",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "Media contact:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "Christopher Dole",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "+1-614-902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "Chris@SoothsayerAnalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Soothsayer Analytics Associate With Kids Read Now",
+  "seoDescription": "Soothsayer Analytics is proud to associate with Kids Read Now and in our joint efforts to build a stronger community that empowers those most in need.",
+  "excerpt": ""
+ },
+ {
+  "slug": "german-delegation-from-the-state-of-thuringia-visits-soothsayer-analytics",
+  "title": "German delegation from the state of thuringia visits soothsayer analytics",
+  "publishedAt": "2017-05-25",
+  "cover": {
+   "src": "/public/home/assets/media-images/German_Delegation.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Livonia, MI: Soothsayer hosted delegates from the State of Thuringia, Germany on May 23, 2017, at our Head Office in Livonia, MI. Soothsayer Analytics demonstrated its in-house research capabilities along with expertise in building custom, Machine Learning-driven Business Solutions.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "We discussed collaborating with manufacturing companies from Thuringia region to jointly develop solution leveraging the expertise of Soothsayer Analytics for the global market.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "We discussed possible opportunities to expand our offering to companies in Thuringia & set up a development centre in the State of Thuringia.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "We discussed possible partnerships with companies in the Thuringia region to jointly offer services & solutions to the clients in the USA.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "kb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "We discussed utilizing rich talent pool available in Thuringia, having a background in Maths, Physics, Statistics go through our Industry oriented Training program in Advanced Analytics, to create Data Scientists, ML Engineers, Big Data Analytics resources in Germany to work for companies in Germany. Develop talent pool in Analytics to hire, buy and sell locally",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "ka",
+      "text": "!",
+      "marks": [
+       "em"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "kd",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kc",
+      "text": "We wish to express our sincere and heartfelt gratitude to the delegation from the State of Thuringia. We are looking forward to the strategic partnership with the State of Thuringia, Germany and companies operating in & around Thuringia region. We are extremely proud to be a part of this initiative by the State of Thuringia.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kf",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ke",
+      "text": "Thank you, Dr Wulff & Mr Agic, we appreciate you for taking the time and effort to meet with us.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kh",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kg",
+      "text": "For questions contact Gaurav Agrawal at Gaurav@SoothsayerAnalytics.com / (248) 835-7005 or Chris Dole at Chris@SoothsayerAnalytics.com / (614) 902-0294",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "German Delegation Visits Soothsayer Analytics",
+  "seoDescription": "Soothsayer hosted delegates from the State of Thuringia, Germany and demonstrated its in-house research capabilities along with expertise in ML driven solutions.",
+  "excerpt": ""
+ },
+ {
+  "slug": "insofe-and-soothsayer-analytics-announce-an-advanced-6-month-big-data-analytics-certificate-program-for-us-citizens",
+  "title": "Solidthinking Partners With Soothsayer Analytics To Expand Its Envision Platform",
+  "publishedAt": "2016-12-08",
+  "cover": {
+   "src": "/public/home/assets/media-images/Insofe_and_soothsayer.webp",
+   "width": 310,
+   "height": 200,
+   "alt": ""
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "Source: http://www.prnewswire.com/news-releases/solidthinking-partners-with-soothsayer-analytics-to-expand-its-envision-platform-300374791.html",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Strategic partnership formed to combine solidThinking’s business intelligence (BI) platform, Envision, with Soothsayer’s advanced analytics and artificial intelligence abilities.",
+      "marks": [
+       "em"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Troy, Mich., Thursday, December 8, 2016 – solidThinking has signed a new partner agreement with Soothsayer Analytics to expand the reach of Envision’s cloud-based business intelligence solution. Soothsayer Analytics‘ experience and knowledge of cross-industry best practices, combined with Envision’s intuitive and collaborative environment, will enable users to visualize and analyze data with greater efficiency and derive better insight.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "“We are very happy to add Soothsayer Analytics to our partner community,” said Jim Hassberger, president of solidThinking. “Soothsayer is a highly versatile, progressive and innovative company with a bright future. This collaboration will empower our global user community with broader data analytics capabilities.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Envision is a zero-foot print technology, built around a rich user interface with advanced data visualization functionalities, delivered through a disruptive licensing model for an optimized investment. It is trusted, fast, easy to use and fully collaborative. Integrated with Soothsayer Analytics, Envision will help businesses succeed through data exploration and predictive analytics to identify opportunities and optimize outcomes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "“Recognizing that the future of Data Science requires a synthesis of high performance computing, sophisticated algorithms and rich visualizations, Soothsayer cannot imagine a better partner than solidThinking. Combining the flexible architecture and unparalleled self-service user experience of solidThinking’s Envision product with our highly unique abilities in advanced analytics and artificial intelligence will enable us both to provide an unparalleled offering to companies looking for a competitive edge. We look forward to collaborating with solidThinking, and together, building world-class solutions to complex and meaningful problems.” said Gaurav Agrawal, CEO, Soothsayer Analytics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ke",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kd",
+      "text": "For more information, product news and details of upcoming events visit http://envisionbi.com or connect with us through LinkedIn and Twitter.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kg",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kf",
+      "text": "About solidThinking",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ki",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kh",
+      "text": "solidThinking employs a relentless focus on delivering innovative technology with a streamlined user experience. Its tools empower users and organizations to make informed decisions and design, engineer, manufacture, and deliver amazing products to market faster than ever before. solidThinking’s tools are sold and supported through a global network of industry and domain experts. solidThinking is a wholly owned subsidiary of Altair where its products are also available through the Altair HyperWorks® suite. To learn more, please visit solidThinking.com.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kk",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kj",
+      "text": "About Altair",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "km",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kl",
+      "text": "Founded in 1985, Altair is focused on the development and application of simulation technology to synthesize and optimize designs, processes and decisions for improved business performance. Privately held with more than 2,600 employees, Altair is headquartered in Troy, Michigan, USA with more than 45 offices throughout 20 countries, and serves more than 5,000 corporate clients across broad industry segments. To learn more, please visit www.altair.com.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ko",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kn",
+      "text": "About Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kq",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kp",
+      "text": "Soothsayer Analytics helps companies leverage Data Science to explain the unknown, optimize their business, and predict the future. We build custom algorithms and analytics tools, engage in cutting-edge R&D, and design Analytics Centers of Excellence. Our Data Scientists come from diverse backgrounds such as Rocket Science, Physics, and Engineering, and our client base spans a wide array of industries. Whether you are newly endeavoring into analytics or looking to develop pioneering IP, Soothsayer can help. Our deep experience and understanding of best practices enables us to provide actionable insight and demonstrable ROI. To learn more, please visit www.SoothsayerAnalytics.com.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ks",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kr",
+      "text": "###",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ku",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kt",
+      "text": "Media Contacts:",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "kw",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kv",
+      "text": "Altair Corporate/Americas",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ky",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kx",
+      "text": "Biba A. Bedi",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kz",
+      "text": "+1-757-224-0548 x 406",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k11",
+      "text": "biba@altair.com",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k13",
+      "text": "Altair Europe, the Middle East and Africa",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k15",
+      "text": "Evelyn Gebhardt",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k17",
+      "text": "+49-6421-9684351",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k19",
+      "text": "gebhardt@bluegecko-marketing.de",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1b",
+      "text": "Soothsayer Analytics",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1d",
+      "text": "Christopher Dole",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1f",
+      "text": "+1-614-902-0294",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k1i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1h",
+      "text": "chris@soothsayeranalytics.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "seoTitle": "Data Analytics Certificate Program For US Citizens | Soothsayer Analytics",
+  "seoDescription": "INSOFE And Soothsayer Analytics announced an advanced 6 Month Big Data Analytics Certificate Program for US citizens to cultivate Machine Learning skills",
+  "excerpt": ""
+ }
+]

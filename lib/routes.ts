@@ -1,4 +1,4 @@
-import { CAPABILITIES, live } from "./data";
+import { CAPABILITIES } from "./data";
 
 export type PageKey =
   | "index" | "bespoke-ai" | "augent" | "services" | "industries"
@@ -31,10 +31,9 @@ export const INDUSTRY_LINKS: readonly { href: string; name: string; summary: str
   { href: "/industries/healthcare", name: "Healthcare", summary: "From the bedside to the back office" },
 ];
 
-/** Industry pages open on a dark hero, like the hub above them. */
+/** Pages that are not in the list above open on a dark hero, so the header over them is light on dark. */
 export const headerTheme = (pathname: string) =>
-  PAGES.find((p) => p.href === pathname)?.header ??
-  (pathname.startsWith("/preview/") || INDUSTRY_LINKS.some((l) => l.href === pathname) ? "dark" : "light");
+  PAGES.find((p) => p.href === pathname)?.header ?? "dark";
 
 export interface FooterLink { label: string; href: string }
 
@@ -42,31 +41,30 @@ export const FOOTER_COLUMNS: readonly { title: string; links: FooterLink[] }[] =
   { title: "What we build", links: [
     { label: "Bespoke AI", href: "/bespoke-ai" },
     { label: "AuGENT platform", href: "/augent" },
-    { label: "ESG analytics", href: live("/solutions") },
-    { label: "Gen AI transformation", href: live("/gen-ai-for-business-transformation") },
-    { label: "Multilingual virtual assistant", href: live("/multilingual-virtual-assistant") },
+    { label: "ESG analytics", href: "/solutions" },
+    { label: "Gen AI transformation", href: "/gen-ai-for-business-transformation" },
+    { label: "Multilingual virtual assistant", href: "/multilingual-virtual-assistant" },
   ] },
   { title: "Services", links: [
-    { label: "AI consulting", href: live("/data-science-consulting") },
-    { label: "Strategy and blueprint", href: live("/strategy-blueprint") },
-    { label: "Research and development", href: live("/research-and-development") },
-    { label: "Corporate training", href: live("/corporate-training") },
+    { label: "AI consulting", href: "/data-science-consulting" },
+    { label: "Strategy and blueprint", href: "/strategy-blueprint" },
+    { label: "Research and development", href: "/research-and-development" },
+    { label: "Corporate training", href: "/corporate-training" },
     { label: "All services", href: "/services" },
   ] },
   { title: "Industries", links: INDUSTRY_LINKS.map(({ name, href }) => ({ label: name, href })) },
   { title: "Resources", links: [
     { label: "Case studies", href: "/case-studies" },
-    { label: "Blog", href: live("/blog") },
-    { label: "Podcasts", href: live("/podcasts") },
-    { label: "Videos", href: live("/videos") },
-    { label: "Media", href: live("/media") },
-    { label: "Events", href: live("/events") },
+    { label: "Blog", href: "/blog" },
+    { label: "Podcasts", href: "/podcasts" },
+    { label: "Videos", href: "/videos" },
+    { label: "Media", href: "/media" },
   ] },
   { title: "Company", links: [
     { label: "About us", href: "/about" },
     { label: "Careers", href: "/careers" },
-    { label: "Philanthropy", href: live("/philanthropy/") },
-    { label: "Employee referral", href: live("/employee-referral-program") },
+    { label: "Philanthropy", href: "/philanthropy" },
+    { label: "Employee referral", href: "/employee-referral-program" },
     { label: "Contact", href: "/contact" },
   ] },
 ];

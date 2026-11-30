@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { EMAIL, OFFICES, PHONE, TEL, live } from "@/lib/data";
+import { EMAIL, OFFICES, PHONE, TEL } from "@/lib/data";
 import { FOOTER_COLUMNS } from "@/lib/routes";
 import { SmartLink } from "../ui/SmartLink";
 import { Logo } from "./Logo";
@@ -18,11 +18,11 @@ const PROMISES: [text: string, shape: string][] = [
 ];
 
 const SOCIAL: [string, string][] = [
-  ["LinkedIn", "https://linkedin.com/company/soothsayer-analytics"],
+  ["LinkedIn", "https://www.linkedin.com/company/soothsayer-analytics"],
   ["X", "https://twitter.com/RealDataScience"],
-  ["YouTube", "https://youtube.com/channel/UCnQ4cUNHXj93yftd2PTm74g"],
-  ["Instagram", "https://instagram.com/soothsayeranalytics"],
-  ["Facebook", "https://facebook.com/SoothsayerAnalytics"],
+  ["YouTube", "https://www.youtube.com/channel/UCnQ4cUNHXj93yftd2PTm74g"],
+  ["Instagram", "https://www.instagram.com/soothsayeranalytics"],
+  ["Facebook", "https://www.facebook.com/SoothsayerAnalytics"],
 ];
 
 export function Footer() {
@@ -68,8 +68,8 @@ export function Footer() {
       <div className="wrap foot-base">
         <span>© 2026 Soothsayer Analytics</span>
         <nav aria-label="Legal">
-          <SmartLink href={live("/privacy-policy")}>Privacy policy</SmartLink>
-          <SmartLink href={live("/terms-conditions")}>Terms and conditions</SmartLink>
+          <SmartLink href="/privacy-policy">Privacy policy</SmartLink>
+          <SmartLink href="/terms-conditions">Terms and conditions</SmartLink>
           <SearchButton />
         </nav>
         <nav aria-label="Social">

@@ -1,0 +1,159 @@
+old_path,group,action,target_path
+/,Main,exists,/
+/services,Main,exists,/services
+/industries,Main,exists,/industries
+/case-studies,Main,exists,/case-studies
+/careers,Main,exists,/careers
+/about-us,Rebuilt at new URL,redirect,/about
+/contact-us,Rebuilt at new URL,redirect,/contact
+/bespoke-a-i-solutions,Rebuilt at new URL,redirect,/bespoke-ai
+/augent-guided-evolution-of-neural-transformation,Rebuilt at new URL,redirect,/augent
+/manufacturing-and-automotive,Rebuilt at new URL,redirect,/industries/manufacturing
+/specialized-consulting-retail,Rebuilt at new URL,redirect,/industries/supply-chain-retail
+/insurance,Rebuilt at new URL,redirect,/industries/insurance
+/specialized-consulting-energy,Rebuilt at new URL,redirect,/industries/energy
+/specialized-consulting-healthcare,Rebuilt at new URL,redirect,/industries/healthcare
+/specialized-consulting-utilities,Existing live redirect,redirect,/industries/energy
+/generative-ai,Capability,build,/bespoke-ai#generative-ai
+/pattern-recognition,Capability,build,/bespoke-ai#pattern
+/predictive-analytics,Capability,build,/bespoke-ai#predictive
+/optimization,Capability,build,/bespoke-ai#optimization
+/unstructured-data,Capability,build,/bespoke-ai#unstructured
+/text-analytics-nlp,Capability,build,/bespoke-ai#nlp
+/computer-vision,Capability,build,/bespoke-ai#vision
+/iot-big-data,Capability,build,/bespoke-ai#iot
+/data-science-consulting,Services,build,/data-science-consulting
+/strategy-blueprint,Services,build,/strategy-blueprint
+/research-and-development,Services,build,/research-and-development
+/corporate-training,Services,build,/corporate-training
+/artificial-intelligence-deep-learning-accelerated-certificate-course,Training,build,/artificial-intelligence-deep-learning-accelerated-certificate-course
+/education-certification-advanced-certification-program,Training,build,/education-certification-advanced-certification-program
+/blockchain-for-cxos-workshop,Training,build,/blockchain-for-cxos-workshop
+/leadership-seminar-internet-of-things-iot,Training,build,/leadership-seminar-internet-of-things-iot
+/solutions,Solutions,build,/solutions
+/gen-ai-for-business-transformation,Solutions,build,/gen-ai-for-business-transformation
+/multilingual-virtual-assistant,Solutions,build,/multilingual-virtual-assistant
+/media,Resources,build,/media
+/videos,Resources,build,/videos
+/blog,Resources,build,/blog
+/podcasts,Resources,build,/podcasts
+/philanthropy,Resources,build-placeholder,/philanthropy
+/terms-conditions,Legal and HR,build,/terms-conditions
+/privacy-policy,Legal and HR,build,/privacy-policy
+/employee-referral-program,Legal and HR,build,/employee-referral-program
+/case-studies/revolutionizing-port-and-freight-operations-a-soothsayer-al-initiative,Case study,build,/case-studies/revolutionizing-port-and-freight-operations-a-soothsayer-al-initiative
+/case-studies/integrated-financial-reporting-system-for-a-leading-port-operator,Case study,build,/case-studies/integrated-financial-reporting-system-for-a-leading-port-operator
+/case-studies/fine-tuned-llm-based-information-extractor-for-fin-tech-company,Case study,build,/case-studies/fine-tuned-llm-based-information-extractor-for-fin-tech-company
+/case-studies/multilingual-legal-assistance-chatbot-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors,Case study,build,/case-studies/multilingual-legal-assistance-chatbot-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors
+/case-studies/enterprise-chat-gpt-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors,Case study,build,/case-studies/enterprise-chat-gpt-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors
+/case-studies/ai-driven-electricity-and-gas-price-forecasting-for-predictive-procurement,Case study,build,/case-studies/ai-driven-electricity-and-gas-price-forecasting-for-predictive-procurement
+/case-studies/ai-driven-customer-segmentation-for-an-mro-supplier,Case study,build,/case-studies/ai-driven-customer-segmentation-for-an-mro-supplier
+/case-studies/ai-driven-dynamic-grid-stability-check-for-a-large-power-utility,Case study,build,/case-studies/ai-driven-dynamic-grid-stability-check-for-a-large-power-utility
+/case-studies/opportunities-demand-forecasting-for-auto-glass-repair-and-replacement-company,Case study,build,/case-studies/opportunities-demand-forecasting-for-auto-glass-repair-and-replacement-company
+/case-studies/predicting-autoglass-parts-and-building-automated-training-pipeline,Case study,build,/case-studies/predicting-autoglass-parts-and-building-automated-training-pipeline
+/case-studies/predicting-optimum-parameters-for-straightening-machines-for-manufacturing-oil-drilling-pipes,Case study,build,/case-studies/predicting-optimum-parameters-for-straightening-machines-for-manufacturing-oil-drilling-pipes
+/case-studies/increasing-efficiency-of-furnaces-and-quench-towers-for-a-fortune-500-chemical-manufacturer,Case study,build,/case-studies/increasing-efficiency-of-furnaces-and-quench-towers-for-a-fortune-500-chemical-manufacturer
+/case-studies/cognitive-automation-of-resume-assessment-candidate-review-for-a-recruitment-process-outsourcing-service-provider,Case study,build,/case-studies/cognitive-automation-of-resume-assessment-candidate-review-for-a-recruitment-process-outsourcing-service-provider
+/case-studies/optimizing-and-automating-ml-model-training-pipeline-for-a-leading-auto-glass-service-provider,Case study,build,/case-studies/optimizing-and-automating-ml-model-training-pipeline-for-a-leading-auto-glass-service-provider
+/case-studies/building-foundational-cloud-capabilities-and-explaining-customer-behaviors-for-a-large-furniture-manufacturer,Case study,build,/case-studies/building-foundational-cloud-capabilities-and-explaining-customer-behaviors-for-a-large-furniture-manufacturer
+/case-studies/predictive-modeling-for-a-climate-control-systems-manufacturer,Case study,build,/case-studies/predictive-modeling-for-a-climate-control-systems-manufacturer
+/case-studies/ai-based-inventory-optimization-for-an-animal-health-distribution-company,Case study,build,/case-studies/ai-based-inventory-optimization-for-an-animal-health-distribution-company
+/case-studies/artificial-intelligence-ai-driven-multivariate-revenue-forecasting-for-a-very-large-fiber-composites-manufacturer,Case study,build,/case-studies/artificial-intelligence-ai-driven-multivariate-revenue-forecasting-for-a-very-large-fiber-composites-manufacturer
+/case-studies/ai-driven-demand-and-price-prediction-for-raw-materials-for-a-global-chemical-manufacturer,Case study,build,/case-studies/ai-driven-demand-and-price-prediction-for-raw-materials-for-a-global-chemical-manufacturer
+/case-studies/ai-based-underwriting-model-forecasting-claim-expenses-for-a-leading-healthcare-insurance-provider,Case study,build,/case-studies/ai-based-underwriting-model-forecasting-claim-expenses-for-a-leading-healthcare-insurance-provider
+/case-studies/taking-action-to-reduce-incurred-claims-handling-costs-for-a-major-insurance-co,Case study,build,/case-studies/taking-action-to-reduce-incurred-claims-handling-costs-for-a-major-insurance-co
+/case-studies/machine-learning-driven-agent-and-underwriter-segmentation-for-a-large-commercial-and-personal-insurance-policy-provider,Case study,build,/case-studies/machine-learning-driven-agent-and-underwriter-segmentation-for-a-large-commercial-and-personal-insurance-policy-provider
+/case-studies/fake-proof-of-purchase-detection-for-a-large-auto-service-provider,Case study,build,/case-studies/fake-proof-of-purchase-detection-for-a-large-auto-service-provider
+/case-studies/detecting-duplicate-claims-via-machine-learning,Case study,build,/case-studies/detecting-duplicate-claims-via-machine-learning
+/case-studies/ai-chatbot-for-customer-representatives-for-a-medical-insurance-provider,Case study,build,/case-studies/ai-chatbot-for-customer-representatives-for-a-medical-insurance-provider
+/case-studies/deep-learning-vision-based-quality-inspection-for-a-leading-appliance-manufacturer,Case study,build,/case-studies/deep-learning-vision-based-quality-inspection-for-a-leading-appliance-manufacturer
+/case-studies/ai-based-comprehensive-brake-rotor-degradation-assessment-crack-detection-using-computer-vision-for-automotive-testing,Case study,build,/case-studies/ai-based-comprehensive-brake-rotor-degradation-assessment-crack-detection-using-computer-vision-for-automotive-testing
+/case-studies/building-a-recommendation-engine-for-largest-timeshare-vacation-exchange-network-in-the-world,Case study,build,/case-studies/building-a-recommendation-engine-for-largest-timeshare-vacation-exchange-network-in-the-world
+/case-studies/building-a-big-data-environment-for-a-large-international-manufacturer,Case study,build,/case-studies/building-a-big-data-environment-for-a-large-international-manufacturer
+/case-studies/predicting-key-process-parameters-for-a-large-integrated-steel-manufacturer,Case study,build,/case-studies/predicting-key-process-parameters-for-a-large-integrated-steel-manufacturer
+/case-studies/market-intelligence-mining-emails-and-finding-actual-customer-sentiment-for-a-large-manufacturing-firm,Case study,build,/case-studies/market-intelligence-mining-emails-and-finding-actual-customer-sentiment-for-a-large-manufacturing-firm
+/case-studies/understanding-emergency-call-specifics-using-technician-notes-for-a-leading-utility-company,Case study,build,/case-studies/understanding-emergency-call-specifics-using-technician-notes-for-a-leading-utility-company
+/case-studies/demand-forecasting-for-a-large-distributor-of-school-meals,Case study,build,/case-studies/demand-forecasting-for-a-large-distributor-of-school-meals
+/case-studies/unstructured-report-analysis-for-a-leading-chemical-manufacturer,Case study,build,/case-studies/unstructured-report-analysis-for-a-leading-chemical-manufacturer
+/case-studies/using-advanced-machine-learning-to-reduce-the-costs-and-time-of-simulations,Case study,build,/case-studies/using-advanced-machine-learning-to-reduce-the-costs-and-time-of-simulations
+/case-studies/ship-from-store-optimization-for-a-leading-retailer,Case study,build,/case-studies/ship-from-store-optimization-for-a-leading-retailer
+/case-studies/data-analytics-to-reduce-loss-and-optimize-yieldcase-for-a-large-ductile-iron-pipe-manufacturer,Case study,build,/case-studies/data-analytics-to-reduce-loss-and-optimize-yieldcase-for-a-large-ductile-iron-pipe-manufacturer
+/case-studies/advanced-ai-based-vehicle-scheduling-and-route-optimization,Case study,build,/case-studies/advanced-ai-based-vehicle-scheduling-and-route-optimization
+/case-studies/understanding-internal-plant-processes-effect-on-gas-emissions-using-data-analytics-for-a-large-paper-manufacturer,Case study,build,/case-studies/understanding-internal-plant-processes-effect-on-gas-emissions-using-data-analytics-for-a-large-paper-manufacturer
+/case-studies/machine-learning-driven-patient-clustering-churn-for-a-large-national-provider-for-autism-support-aba-therapy,Case study,build,/case-studies/machine-learning-driven-patient-clustering-churn-for-a-large-national-provider-for-autism-support-aba-therapy
+/case-studies/acetylene-slippage-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics,Case study,build,/case-studies/acetylene-slippage-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics
+/case-studies/optimizing-cgc-compressor-performance-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics,Case study,build,/case-studies/optimizing-cgc-compressor-performance-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics
+/case-studies/cwt-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics,Case study,build,/case-studies/cwt-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics
+/case-studies/debutanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics,Case study,build,/case-studies/debutanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics
+/case-studies/deethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics,Case study,build,/case-studies/deethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics
+/case-studies/demethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics,Case study,build,/case-studies/demethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics
+/case-studies/mro-spare-parts-deduplication-for-a-multinational-chemical-manufacturer,Case study,build,/case-studies/mro-spare-parts-deduplication-for-a-multinational-chemical-manufacturer
+/case-studies/detecting-fraudulent-claims-for-a-large-auto-service-provider,Case study,build,/case-studies/detecting-fraudulent-claims-for-a-large-auto-service-provider
+/case-studies/quantify-summer-reading-slide-and-improve-reading-using-machine-learning-for-an-education-focused-non-profit-organization,Case study,build,/case-studies/quantify-summer-reading-slide-and-improve-reading-using-machine-learning-for-an-education-focused-non-profit-organization
+/case-studies/ai-driven-item-demand-forecasting-for-a-large-outdoor-clothing-company,Case study,build,/case-studies/ai-driven-item-demand-forecasting-for-a-large-outdoor-clothing-company
+/case-studies/ai-powered-document-processing-for-finance-operations,Case study,build,/case-studies/ai-powered-document-processing-for-finance-operations
+/case-studies/leveraging-generative-ai-to-transform-hospitality-financial-analysis,Case study,build,/case-studies/leveraging-generative-ai-to-transform-hospitality-financial-analysis
+/case-studies/maximizing-profitability-through-al-driven-coupon-optimization-a-case-study-in-enhancing-retail-success,Case study,build,/case-studies/maximizing-profitability-through-al-driven-coupon-optimization-a-case-study-in-enhancing-retail-success
+/case-studies/investigating-the-nature-and-measuring-the-degree-of-presence-of-confounding-characteristics-of-text-data,Case study,build,/case-studies/investigating-the-nature-and-measuring-the-degree-of-presence-of-confounding-characteristics-of-text-data
+/case-studies/ai-guided-idea-intake-for-a-global-manufacturing-group,Case study,build,/case-studies/ai-guided-idea-intake-for-a-global-manufacturing-group
+/case-studies/ai-powered-invoice-processing-for-a-large-manufacturing-group,Case study,build,/case-studies/ai-powered-invoice-processing-for-a-large-manufacturing-group
+/case-studies/ai-powered-sales-order-processing-for-a-large-manufacturing-group,Case study,build,/case-studies/ai-powered-sales-order-processing-for-a-large-manufacturing-group
+/media/altair-names-soothsayer-analytics-regional-system-integrator,Media article,build,/media/altair-names-soothsayer-analytics-regional-system-integrator
+/media/gulftainer-partners-with-microsoft-and-soothsayer-analytics-for-digital-transformation,Media article,build,/media/gulftainer-partners-with-microsoft-and-soothsayer-analytics-for-digital-transformation
+/media/soothsayer-analytics-and-mazrui-energy-services-joint-venture-announcement,Media article,build,/media/soothsayer-analytics-and-mazrui-energy-services-joint-venture-announcement
+/media/soothsayer-analytics-acquires-a-stake-in-go-prodigii-to-take-esg-performance-analysis-to-the-next-level,Media article,build,/media/soothsayer-analytics-acquires-a-stake-in-go-prodigii-to-take-esg-performance-analysis-to-the-next-level
+/media/round-table-discussion-with-lt-governor-gilchrist,Media article,build,/media/round-table-discussion-with-lt-governor-gilchrist
+/media/soothsayer-analytics-expands-to-canada,Media article,build,/media/soothsayer-analytics-expands-to-canada
+/media/three-unique-masters-programs-launched-that-synthesize-core-engineering-and-data-science,Media article,build,/media/three-unique-masters-programs-launched-that-synthesize-core-engineering-and-data-science
+/media/soothsayer-to-expo-at-mxd-event,Media article,build,/media/soothsayer-to-expo-at-mxd-event
+/media/deep-learning-and-artificial-intelligence-what-leaders-and-practitioners-need-to-succeed,Media article,build,/media/deep-learning-and-artificial-intelligence-what-leaders-and-practitioners-need-to-succeed
+/media/soothsayer-to-expo-at-technology-in-industry-reveal-event,Media article,build,/media/soothsayer-to-expo-at-technology-in-industry-reveal-event
+/media/prime3sg-partners-with-soothsayer-analytics-to-complement-its-industry-leading-engineering-services-portfolio,Media article,build,/media/prime3sg-partners-with-soothsayer-analytics-to-complement-its-industry-leading-engineering-services-portfolio
+/media/soothsayer-analytics-making-a-difference-for-businesses-and-the-community,Media article,build,/media/soothsayer-analytics-making-a-difference-for-businesses-and-the-community
+/media/insofe-and-soothsayer-analytics-announce-an-advanced-6-month-big-data-analytics-certificate-program-for-us-citizens,Media article,build,/media/insofe-and-soothsayer-analytics-announce-an-advanced-6-month-big-data-analytics-certificate-program-for-us-citizens
+/media/german-delegation-from-the-state-of-thuringia-visits-soothsayer-analytics,Media article,build,/media/german-delegation-from-the-state-of-thuringia-visits-soothsayer-analytics
+/media/soothsayer-assesses-verses-axiom-model-a-step-forward-in-efficiency-and-learning-in-ai,Media article,build,/media/soothsayer-assesses-verses-axiom-model-a-step-forward-in-efficiency-and-learning-in-ai
+/media/soothsayer-validates-a-new-path-in-ai,Media article,build,/media/soothsayer-validates-a-new-path-in-ai
+/media/verses-signs-soothsayer-analytics-as-first-genius-reseller-and-fortune-500-integrator,Media article,build,/media/verses-signs-soothsayer-analytics-as-first-genius-reseller-and-fortune-500-integrator
+/blog/building-an-analytics-center-of-excellence-a-practical-guide,Blog post,build,/blog/building-an-analytics-center-of-excellence-a-practical-guide
+/blog/spectral-clustering-how-math-is-redefining-decision-making,Blog post,build,/blog/spectral-clustering-how-math-is-redefining-decision-making
+/blog/12-questions-before-embarking-on-a-data-science-journey,Blog post,build,/blog/12-questions-before-embarking-on-a-data-science-journey
+/blog/a-i-driven-supply-chain-and-inventory-optimization,Blog post,build,/blog/a-i-driven-supply-chain-and-inventory-optimization
+/blog/a-i-optimization-demystified,Blog post,build,/blog/a-i-optimization-demystified
+/blog/deep-learning-demystified,Blog post,build,/blog/deep-learning-demystified
+/blog/closing-the-ai-gap-in-manufacturing,Blog post,build,/blog/closing-the-ai-gap-in-manufacturing
+/careers/prompt-engineer-michigan,Job (listed now),build,/careers/prompt-engineer-michigan
+/careers/ai-intern-hyderabad,Job (listed now),build,/careers/ai-intern-hyderabad
+/careers/senior-cloud-engineer,Job (listed now),build,/careers/senior-cloud-engineer
+/careers/data-engineer-hyderabad,Job (listed now),build,/careers/data-engineer-hyderabad
+/careers/data-scientist-machine-learning-engineer-hyderabad,Job (listed now),build,/careers/data-scientist-machine-learning-engineer-hyderabad
+/careers/junior-ai-engineer,Job (listed now),build,/careers/junior-ai-engineer
+/careers/data-engineer,Job (listed now),build,/careers/data-engineer
+/careers/senior-gen-ai-engineer,Job (listed now),build,/careers/senior-gen-ai-engineer
+/careers/senior-full-stack-ai-engineer,Job (listed now),build,/careers/senior-full-stack-ai-engineer
+/careers/senior-ai-scientist-ml-data-engineering-focus,Job (listed now),build,/careers/senior-ai-scientist-ml-data-engineering-focus
+/careers/delivery-lead-aiml-practice,Job (listed now),build,/careers/delivery-lead-aiml-practice
+/careers/senior-azure-full-stack-engineer-generative-ai-applications,Job (listed now),build,/careers/senior-azure-full-stack-engineer-generative-ai-applications
+/careers/senior-azure-full-stack-engineer-front-end,Job (listed now),build,/careers/senior-azure-full-stack-engineer-front-end
+/careers/senior-azure-devops-engineer-iac,Job (listed now),build,/careers/senior-azure-devops-engineer-iac
+/careers/mid-level-full-stack-developer-generative-ai-applications,Job (listed now),build,/careers/mid-level-full-stack-developer-generative-ai-applications
+/careers/generative-aillm-engineer,Job (listed now),build,/careers/generative-aillm-engineer
+/careers/sales-representative-AI-solutions,Job (listed now),build,/careers/sales-representative-AI-solutions
+/careers/sr-power-bi-developer,Job (listed now),build,/careers/sr-power-bi-developer
+/careers/cloud-big-data-architect-full-time,Job (listed now),build,/careers/cloud-big-data-architect-full-time
+/careers/technical-proposal-writer,Job (listed now),build,/careers/technical-proposal-writer
+/careers/data-scientist,Job (listed now),build,/careers/data-scientist
+/careers/cloud-big-data-architect,"Job (old, in sitemap)",redirect,/careers
+/careers/it-developers,"Job (old, in sitemap)",redirect,/careers
+/careers/data-scientist-intern,"Job (old, in sitemap)",redirect,/careers
+/careers/business-development-professional-michigan,"Job (old, in sitemap)",redirect,/careers
+/careers/business-development-executive,"Job (old, in sitemap)",redirect,/careers
+/careers/business-development-professional,"Job (old, in sitemap)",redirect,/careers
+/careers/technical-writer,"Job (old, in sitemap)",redirect,/careers
+/careers/junior-data-scientist,"Job (old, in sitemap)",redirect,/careers
+/careers/computer-systems-analyst,"Job (old, in sitemap)",redirect,/careers
+/careers/software-developer,"Job (old, in sitemap)",redirect,/careers
+/careers/business-intelligence-analyst,"Job (old, in sitemap)",redirect,/careers
+/careers/junior-data-scientist-hyderabad,"Job (old, in sitemap)",redirect,/careers
+/careers/it-openings-multiple-roles,"Job (old, in sitemap)",redirect,/careers
+/public/home/assets/Soothsayer-Verses-Technical-Validation-Report.pdf,PDF,copy,/public/home/assets/Soothsayer-Verses-Technical-Validation-Report.pdf

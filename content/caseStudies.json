@@ -1,0 +1,3085 @@
+[
+ {
+  "slug": "ai-guided-idea-intake-for-a-global-manufacturing-group",
+  "title": "AI-Guided Idea Intake for a Global Manufacturing Group",
+  "listTitle": "AI-Guided Idea Intake for a Global Manufacturing Group",
+  "industry": "cross",
+  "order": 1,
+  "summary": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions.",
+  "body": [],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/AI-Guided-Idea-Intake-for-a-Global-Manufacturing-Group.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Ai-guided-idea-intake.pdf",
+  "seoTitle": "Data Science Consultants | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions."
+ },
+ {
+  "slug": "ai-powered-invoice-processing-for-a-large-manufacturing-group",
+  "title": "AI-Powered Invoice Processing for a Global Manufacturing Group",
+  "listTitle": "AI-Powered Invoice Processing for a Global Manufacturing Group",
+  "industry": "cross",
+  "capability": "unstructured",
+  "order": 2,
+  "summary": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions.",
+  "body": [],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/AI-Powered-Invoice-Processing-for-a-Global-Manufacturing-Group.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-powered-invoice-processing.pdf",
+  "seoTitle": "Data Science Consultants | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions."
+ },
+ {
+  "slug": "ai-powered-sales-order-processing-for-a-large-manufacturing-group",
+  "title": "AI-Powered Sales Order Processing for a Large Manufacturing Group",
+  "listTitle": "AI-Powered Sales Order Processing for a Large Manufacturing Group",
+  "industry": "cross",
+  "order": 3,
+  "summary": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions.",
+  "body": [],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/AI-Powered-Sales-Order-Processing-for-a-Large-Manufacturing-Group.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/ai-powered-purchase-order.pdf",
+  "seoTitle": "Data Science Consultants | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions."
+ },
+ {
+  "slug": "ai-powered-document-processing-for-finance-operations",
+  "title": "AI-Powered Document Processing for Finance Operations",
+  "listTitle": "AI-Powered Document Processing for Finance Operations",
+  "industry": "cross",
+  "order": 4,
+  "summary": "A global leader in trailer axle and chassis manufacturing faced a persistent challenge. Their accounts payable team was manually processing over 1,500 supplier invoices every week. These documents contained critical…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "A global leader in trailer axle and chassis manufacturing faced a persistent challenge. Their accounts payable team was manually processing over 1,500 supplier invoices every week. These documents contained critical information such as part names, quantities, pricing, supplier data, branch-level routing instructions, and shipping details. Despite the operational importance of these documents, the team relied on manual review and data entry, resulting in:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Delayed invoice cycles and slow payments",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Frequent data entry errors and inconsistencies",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "ka",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k9",
+      "text": "Operational bottlenecks and mounting overhead",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "kc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "kb",
+      "text": "The company partnered with Soothsayer Analytics to modernize its invoice processing function with a scalable, AI-powered framework built for accuracy, speed, and enterprise integration.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/AI-Powered-Document-Processing-for-Finance-Operations.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Powered-Document-Processing-for-Finance-Operations.pdf",
+  "seoTitle": "AI-Powered Invoice Processing for Finance Operations | Soothsayer Analytics",
+  "seoDescription": "Discover how Soothsayer Analytics helped a global firm automate invoice processing with AI, improving accuracy, speed, and reducing manual finance workloads."
+ },
+ {
+  "slug": "ai-driven-item-demand-forecasting-for-a-large-outdoor-clothing-company",
+  "title": "AI-Driven Item Demand Forecasting for a Large Outdoor Clothing Company",
+  "listTitle": "AI-Driven Item Demand Forecasting for a Large Outdoor Clothing Company",
+  "industry": "mfg",
+  "capability": "predictive",
+  "order": 5,
+  "summary": "The client, a globally renowned outdoor clothing and gear company, operates with a strong emphasis on sustainability and product quality. With a diverse product catalog that spans thousands of items, each categorized by…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a globally renowned outdoor clothing and gear company, operates with a strong emphasis on sustainability and product quality. With a diverse product catalog that spans thousands of items, each categorized by style and color, the company follows a dual-season structure: Spring and Fall, each lasting six months. Accurate demand forecasting is critical for their business, driving the merchandising, inventory, and overall operational planning processes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Their existing forecasting process was limited in its ability to adapt to rapid shifts in consumer demand and emerging market trends, creating inefficiencies in product availability and inventory management. Compounding the complexity, some items carry over from one season to the next, while others are introduced anew or discontinued after a single season.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Building an advanced AI-driven forecasting solution capable of handling these nuances would significantly enhance the client’s ability to predict demand accurately at a granular level.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/merchandise-case-study.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/item-demand-forecasting.pdf",
+  "seoTitle": "AI Demand Forecasting for Outdoor Brand | Soothsayer Analytics",
+  "seoDescription": "Discover how Soothsayer Analytics used AI-driven demand forecasting to help a leading outdoor clothing brand improve inventory and sales performance."
+ },
+ {
+  "slug": "maximizing-profitability-through-al-driven-coupon-optimization-a-case-study-in-enhancing-retail-success",
+  "title": "Maximizing Profitability Through Al-Driven Coupon Optimization - A Case Study in Enhancing Retail Success",
+  "listTitle": "Maximizing Profitability Through Al-Driven Coupon Optimization - A Case Study in Enhancing Retail Success",
+  "industry": "retail",
+  "order": 6,
+  "summary": "Our client is committed to simplifying access to high-quality pet products, with over 675 locations across 41 states. Ranked No. 20 in Entrepreneur Magazine's Franchise 500, this leading pet retailer is now focused on…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Our client is committed to simplifying access to high-quality pet products, with over 675 locations across 41 states. Ranked No. 20 in Entrepreneur Magazine's Franchise 500, this leading pet retailer is now focused on optimizing its coupon strategy for maximum profitability. However, the lack of differentiation between promotional and discount coupons presents a significant challenge. Without clear insights into how these different coupon types of influence customer behavior and overall profitability, our client struggles to craft an effective strategy. Understanding the distinct impacts of these coupon types is crucial for developing a more targeted and profitable approach.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Coupons.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Maximizing-Profitability-Through-Al-Driven.pdf",
+  "seoTitle": "AI Coupon Optimization | Case Study | Soothsayer Analytics",
+  "seoDescription": "Discover how Soothsayer Analytics boosted retail profits using AI-driven coupon optimization strategies in this real-world case study."
+ },
+ {
+  "slug": "leveraging-generative-ai-to-transform-hospitality-financial-analysis",
+  "title": "Leveraging Generative AI to Transform Hospitality Financial Analysis",
+  "listTitle": "Leveraging Generative AI to Transform Hospitality Financial Analysis",
+  "industry": "retail",
+  "order": 7,
+  "summary": "Our client, a financial analyst firm specializing in the hospitality sector, grappled with the taxing task of evaluating hotel performance and market competitiveness. Our client was faced with a bulk of financial…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Our client, a financial analyst firm specializing in the hospitality sector, grappled with the taxing task of evaluating hotel performance and market competitiveness. Our client was faced with a bulk of financial documents and industry reports from various hotels, each presented in diverse and inconsistent formats. This diversity made the process labor-intensive, prone to errors, and time-consuming. Traditional methods required analysts to manually sift through and consolidate data, which delayed crucial decisionmaking and increased the risk of inaccuracies.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/hotel.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/leveraging-generative-ai.pdf",
+  "seoTitle": "How Soothsayer Analytics Uses Gen AI in Hospitality Finance",
+  "seoDescription": "Discover how Soothsayer Analytics leverages Generative AI to streamline hospitality financial analysis, improve accuracy, and speed up decision-making."
+ },
+ {
+  "slug": "revolutionizing-port-and-freight-operations-a-soothsayer-al-initiative",
+  "title": "Revolutionizing Port and Freight Operations: A Soothsayer Al Initiative",
+  "listTitle": "Revolutionizing Port and Freight Operations: A Soothsayer Al Initiative",
+  "industry": "retail",
+  "order": 8,
+  "summary": "In the bustling hub of the United Arab Emirates, our client stands as a paramount figure in port operations. Responsible for handling an expansive range of cargo and connecting a diverse clientele—from prominent shipping…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "In the bustling hub of the United Arab Emirates, our client stands as a paramount figure in port operations. Responsible for handling an expansive range of cargo and connecting a diverse clientele—from prominent shipping companies to agile logistics entities—they were constantly on the lookout for emerging customer opportunities. However, the manual identification process posed a challenge, with their dedicated experts investing significant hours to ensure precision.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Enter Soothsayer's AI-driven solution: A game-changer that has fundamentally reshaped the approach to client discovery and engagement.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/port-2.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Revolutionizing-Port-and-Freight-Operations.pdf",
+  "seoTitle": "Soothsayer AI: Streamlining Port & Freight Operations",
+  "seoDescription": "Unlock port and freight efficiency with Soothsayer AI. Discover how this innovative solution is transforming logistics operations."
+ },
+ {
+  "slug": "integrated-financial-reporting-system-for-a-leading-port-operator",
+  "title": "Integrated Financial Reporting System for a Leading Port Operator",
+  "listTitle": "Integrated Financial Reporting System for a Leading Port Operator",
+  "industry": "retail",
+  "order": 9,
+  "summary": "Our esteemed client, a preeminent port operator headquartered in the United Arab Emirates, confronted us with a pressing challenge. Serving a vast maritime sector, they manage an extensive cargo throughput, catering to a…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Our esteemed client, a preeminent port operator headquartered in the United Arab Emirates, confronted us with a pressing challenge. Serving a vast maritime sector, they manage an extensive cargo throughput, catering to a diverse range of partners from prominent shipping lines to global logistics providers. With operations sprawled over 15 international locations, each governed by distinct time zones and regulatory environments, our client faced complications rooted in their decentralized financial accounting systems.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Operating on multiple platforms, this fragmentation translated into an exhaustive monthly financial reporting process, necessitating a dedicated team's effort spanning 8-12 days to consolidate and finalize.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Port.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Integrated-Financial-Reporting-System-for-a-Leading-Port-Operator.pdf",
+  "seoTitle": "Integrated Financial Reporting System Boosts Efficiency for Leading Port Operator",
+  "seoDescription": "Discover how Soothsayer Analytics helped a leading port operator revolutionize their financial reporting with an integrated system, enhancing efficiency and accuracy."
+ },
+ {
+  "slug": "fine-tuned-llm-based-information-extractor-for-fin-tech-company",
+  "title": "Fine Tuned LLM based Information Extractor for FinTech Company",
+  "listTitle": "Fine Tuned LLM based Information Extractor for FinTech Company",
+  "industry": "ins",
+  "capability": "generative-ai",
+  "order": 10,
+  "summary": "The Client, a FinTech company, provides innovative financial solutions for residential and commercial real estate companies. However, their current process for extracting required information from insurance documents is…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The Client, a FinTech company, provides innovative financial solutions for residential and commercial real estate companies. However, their current process for extracting required information from insurance documents is inefficient. The client's team spends a significant amount of time and money manually reviewing and processing different insurance documents, primarily Certificates of Insurance (COIs). To address this challenge, the Client seeks to automate the extraction and verification of information from these documents using cutting-edge AI techniques.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/fine-tuned-llm-based.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Fine-tuned-llm-based-information-extractor-for-fintech-company.pdf",
+  "seoTitle": "Fine-Tuned Large Language Model (LLM) Boosts Information Extraction for FinTech Company",
+  "seoDescription": "Soothsayer Analytics Boosts FinTech Company's Efficiency with Fine-Tuned LLM-Based Information Extractor. Discover how we helped them extract valuable insights and streamline processes."
+ },
+ {
+  "slug": "multilingual-legal-assistance-chatbot-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors",
+  "title": "Multilingual Legal Assistance Chatbot for largest system supplier for food, beverage and pharmaceutical sectors",
+  "listTitle": "Multilingual Legal Assistance Chatbot for largest system supplier for food, beverage and pharmaceutical sectors",
+  "industry": "mfg",
+  "capability": "generative-ai",
+  "order": 11,
+  "summary": "The client is one of the world’s largest systems suppliers for the food, beverage, and pharmaceutical sectors, offering a portfolio of machinery, plants, advanced process technology, components, and comprehensive…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is one of the world’s largest systems suppliers for the food, beverage, and pharmaceutical sectors, offering a portfolio of machinery, plants, advanced process technology, components, and comprehensive services. It operates through five business divisions supported by over 18,000 dedicated employees in 62 countries. As a global leader in its field, the organization’s vast presence has created challenges in effectively accessing and utilizing its extensive data resources.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "As a global leader employing a multilingual workforce across 62 countries, the client encounters unique challenges in streamlining legal consultations. The company struggle with the complex responsibility of managing legal inquiries in various languages, ensuring all employees have access to crucial information, including their go-to- lawyers, company information management data, approval and representation policy, and accurate, up to date legal information. The legal teams observe that many basic inquiries could be resolved using information readily available on the Legal Intranet site. This situation calls for a solution that effortlessly provides swift, precise legal advice in a friendly tone and preferred languages, connects employees with legal experts relevant to their queries, and incorporates dynamic legal resources to ensure information is comprehensive and up-to-date.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Multilingual-Legal-Assistance-Chatbot-for-Worlds-Largest-System-supplier-new.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Multilingual-Legal-Assistance-Chatbot-for-Worlds-Largest-System-supplier3.pdf",
+  "seoTitle": "Powering Global Customer Support: A Multilingual Legal Chatbot Case Study",
+  "seoDescription": "Discover how Soothsayer Analytics empowered the largest system supplier in F&B and pharmaceuticals with a multilingual legal assistance chatbot, improving efficiency."
+ },
+ {
+  "slug": "enterprise-chat-gpt-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors",
+  "title": "Enterprise ChatGPT for largest system supplier for food, beverage and pharmaceutical sectors",
+  "listTitle": "Enterprise ChatGPT for largest system supplier for food, beverage and pharmaceutical sectors",
+  "industry": "mfg",
+  "capability": "generative-ai",
+  "order": 12,
+  "summary": "The client is one of the world’s largest systems suppliers for the food, beverage, and pharmaceutical sectors, offering a portfolio of machinery, plants, advanced process technology, components, and comprehensive…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is one of the world’s largest systems suppliers for the food, beverage, and pharmaceutical sectors, offering a portfolio of machinery, plants, advanced process technology, components, and comprehensive services. It operates through five business divisions supported by over 18,000 dedicated employees in 62 countries. As a global leader in its field, the organization’s vast presence has created challenges in effectively accessing and utilizing its extensive data resources. Data retrieval a significant issue, with data not always available to the right people at the right time.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Enterprise-ChatGPT-for-Worlds-Largest-System-Supplier.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Enterprise-ChatGPT-for-Worlds-Largest-System-Supplier.pdf",
+  "seoTitle": "Enterprise ChatGPT Boosts Efficiency for Leading Food, Beverage, and Pharma Supplier | Soothsayer Analytics",
+  "seoDescription": "Discover how Soothsayer Analytics implemented an Enterprise ChatGPT solution for the largest system supplier in the food, beverage, and pharmaceutical sectors, resulting in increased efficiency"
+ },
+ {
+  "slug": "ai-driven-electricity-and-gas-price-forecasting-for-predictive-procurement",
+  "title": "AI-Driven Electricity and Gas Price Forecasting for Predictive Procurement",
+  "listTitle": "AI-Driven Electricity and Gas Price Forecasting for Predictive Procurement",
+  "industry": "energy",
+  "capability": "predictive",
+  "order": 13,
+  "summary": "Our client occupies a unique position in the energy sector, offering predictive procurement services for electricity and gas. Their primary mission is to provide actionable, accurate forecasts of electricity and gas…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Our client occupies a unique position in the energy sector, offering predictive procurement services for electricity and gas. Their primary mission is to provide actionable, accurate forecasts of electricity and gas prices, enabling their clientele to secure these essential commodities at optimized costs. Their scope covers 12 major power generation HUBs across the Eastern USA and the Mid-West.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/electricity-and-gas.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Driven-Electricity-and-Gas-Price-Forecasting-for-Predictive-Procurement.pdf",
+  "seoTitle": "AI-Driven Electricity And Gas Price Forecasting | Soothsayer Analytics",
+  "seoDescription": "Here is a case study that showcases how Soothsayer Analytics assisted in providing actionable and accurate forecasts of electricity and gas prices."
+ },
+ {
+  "slug": "ai-driven-customer-segmentation-for-an-mro-supplier",
+  "title": "AI-Driven Customer Segmentation for an MRO Supplier",
+  "listTitle": "AI-Driven Customer Segmentation for an MRO Supplier",
+  "industry": "retail",
+  "capability": "pattern",
+  "order": 14,
+  "summary": "Our client sought to harness a decade's worth of customer and order data for actionable sales insights. The key goal was to create dynamic customer segments based on their evolving value to the organization. These…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Our client sought to harness a decade's worth of customer and order data for actionable sales insights. The key goal was to create dynamic customer segments based on their evolving value to the organization. These insights would then be employed to inform and guide the sales force, either for ramping up promotional activities for less valuable customers or solidifying relationships with those demonstrating increased value.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/customer-segmentation.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Driven-Customer-Segmentation-for-an-MRO-Supplier.pdf",
+  "seoTitle": "AI-Driven Customer Segmentation For An MRO Supplier | Soothsayer Analytics",
+  "seoDescription": "Here is a case study that demonstrates how Soothsayer Analytics effectively helped an MRO supplier by utilizing AI for customer segmentation."
+ },
+ {
+  "slug": "ai-driven-dynamic-grid-stability-check-for-a-large-power-utility",
+  "title": "AI-Driven Dynamic Grid Stability Check for a Large Power Utility",
+  "listTitle": "AI-Driven Dynamic Grid Stability Check for a Large Power Utility",
+  "industry": "energy",
+  "capability": "iot",
+  "order": 15,
+  "summary": "The client is one of the largest power utility companies in North America, responsible for delivering consistent, reliable electricity to millions of households and businesses. The sheer size and complexity of their…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is one of the largest power utility companies in North America, responsible for delivering consistent, reliable electricity to millions of households and businesses. The sheer size and complexity of their power grids make it an immensely challenging task to maintain a high level of stability and reliability.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/grid-stability.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Driven-Dynamic-Grid-Stability-Check-for-a-Large-Power-Utility.pdf",
+  "seoTitle": "AI-Driven Dynamic Grid Stability Check For A Large Power Utility | Soothsayer Analytics",
+  "seoDescription": "Here is a case study that showcases how Soothsayer Analytics assisted in implementing an AI-driven dynamic grid stability check for a large power utility."
+ },
+ {
+  "slug": "opportunities-demand-forecasting-for-auto-glass-repair-and-replacement-company",
+  "title": "Opportunities Demand Forecasting for Auto Glass Repair and Replacement Company",
+  "listTitle": "Opportunities Demand Forecasting for Auto Glass Repair and Replacement Company",
+  "industry": "mfg",
+  "order": 16,
+  "summary": "A global leader in vehicle glass repair, replacement, and recalibration is facing challenges due to unpredictable demand and off peak seasons. The company has engaged with Soothsayer to build a robust AI/Data solution…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "A global leader in vehicle glass repair, replacement, and recalibration is facing challenges due to unpredictable demand and off peak seasons. The company has engaged with Soothsayer to build a robust AI/Data solution that can forecast opportunities for different job types at both the national and district levels. The solution will leverage historical opportunity data, weather, mobility, advertisement, and third-party administrator (insurance) data to provide accurate and timely forecasts.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/autoglass1.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Opportunities-Demand-Forecasting-for-Auto-Glass-Repair-and-Replacement.pdf",
+  "seoTitle": "AI-Powered Demand Forecasting for Auto Glass Repair & Replacement",
+  "seoDescription": "Discover how AI-driven forecasting helps a global auto glass repair leader predict demand, optimize resources, and manage seasonal fluctuations efficiently."
+ },
+ {
+  "slug": "predicting-autoglass-parts-and-building-automated-training-pipeline",
+  "title": "Predicting autoglass parts and building automated training pipeline",
+  "listTitle": "Predicting autoglass parts and building automated training pipeline",
+  "industry": "retail",
+  "order": 17,
+  "summary": "The client provides repair or replacement services for auto glass parts either at in-house service centers or directly at the customer site. In order to provide better customer service and increase the efficiency of…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client provides repair or replacement services for auto glass parts either at in-house service centers or directly at the customer site. In order to provide better customer service and increase the efficiency of their operations, it is paramount for clients to predict the auto glass part that would be needed for a specific vehicle. These days with vehicles having various Advanced Driving Assistance systems, predicting required parts is a challenging problem even for the car with the same make, year, and model. The client collaborated with Soothsayer to build an AI-Based solution to predict parts for a vehicle",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/autoglass.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Predicting-autoglass-parts-and-building-automated-training-pipeline.pdf",
+  "seoTitle": "Predicting Autoglass Parts and Building Automated Training Pipeline",
+  "seoDescription": "Here is a case study showcasing how Soothsayer Analytics assisted in predicting autoglass parts and developing an automated training pipeline."
+ },
+ {
+  "slug": "predicting-optimum-parameters-for-straightening-machines-for-manufacturing-oil-drilling-pipes",
+  "title": "Predicting Optimum Parameters for Straightening Machines for Manufacturing Oil Drilling Pipes",
+  "listTitle": "Predicting Optimum Parameters for Straightening Machines for Manufacturing Oil Drilling Pipes",
+  "industry": "mfg",
+  "order": 18,
+  "summary": "Our client is a leading global producer of premium seamless pipes for the oil and gas industry. Seamless pipe production involves multiple stages of continuous and discrete processing. The melting stage generates billets…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Our client is a leading global producer of premium seamless pipes for the oil and gas industry. Seamless pipe production involves multiple stages of continuous and discrete processing. The melting stage generates billets which are solid round tubes. The rolling process takes these tubes and goes through a sequential process of piercing, milling, heat treatment, and stretch reduction to generate ‘mother’ tubes. These tubes are then cut into pieces and sent to the finishing facility. The lead end (or the front of the tube) suffers from a defect called ‘fish mouth’, which impacts ovality. This leads to threading defects towards the end of the process known as Black Threads. Black Threads leads to wastage and additional costs in re-processing pipes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "As part of transforming its manufacturing process by formulating Industry 4.0 initiatives, our client wanted to minimize thread cutback (black threads) through pipe and straightener control and have straightening measurement values within acceptable range. Soothsayer collaborated to build an Artificial Intelligence-driven straightener model that predicts optimal values for parameters that define the straightening process, given an incoming straightness value to maximize the probability of getting acceptable output straightness.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Predicting-Optimum-Parameters-for-Straightening-Machines.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Predicting-Optimum-Parameters-for-Straightening-Machines.pdf",
+  "seoTitle": "AI-Driven Solution Reduces Pipe Defects and Waste in Industry 4.0",
+  "seoDescription": "See how Soothsayer Analytics' AI-driven model reduced pipe defects and waste for a global producer, enhancing their Industry 4.0 manufacturing process."
+ },
+ {
+  "slug": "increasing-efficiency-of-furnaces-and-quench-towers-for-a-fortune-500-chemical-manufacturer",
+  "title": "Increasing efficiency of Furnaces and Quench Towers for a Fortune 500 Chemical Manufacturer",
+  "listTitle": "Increasing efficiency of Furnaces and Quench Towers for a Fortune 500 Chemical Manufacturer",
+  "industry": "mfg",
+  "order": 19,
+  "summary": "The client is a multinational chemical manufacturing company and a global market leader of petrochemicals such as ethylene, ethylene glycol, and other olefins. Ethylene forms the building block of the petrochemical…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is a multinational chemical manufacturing company and a global market leader of petrochemicals such as ethylene, ethylene glycol, and other olefins. Ethylene forms the building block of the petrochemical industry and serves as the feedstock for various products in other industries. Global ethylene production was forecasted to be 165 million metric tonnes in 2020 and is forecasted to grow to 207 million metric tonnes in 2022-2025 (source: Global News Wire). To meet dynamic global demand, industry players are increasing the production capacity of their ethylene plants and are making huge investments.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Increasing-efficiency-of-Furnaces-and-Quench-Towers-for-a-Fortune-500-Chemical-Manufacturer.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Increasing-efficiency-of-Furnaces-and-Quench-Towers-for-a-Fortune-500-Chemical-Manufacturer.pdf",
+  "seoTitle": "Boosting Furnace & Quench Tower Efficiency for Chemical Leader",
+  "seoDescription": "Discover how a Fortune 500 chemical manufacturer improved furnace and quench tower efficiency to meet growing global ethylene demand and boost production capacity."
+ },
+ {
+  "slug": "cognitive-automation-of-resume-assessment-candidate-review-for-a-recruitment-process-outsourcing-service-provider",
+  "title": "Cognitive Automation of Resume Assessment & Candidate Review for a Recruitment Process Outsourcing Service Provider",
+  "listTitle": "Cognitive Automation of Resume Assessment & Candidate Review for a Recruitment Process Outsourcing Service Provider",
+  "industry": "cross",
+  "capability": "unstructured",
+  "order": 20,
+  "summary": "The client provides recruitment process outsourcing services to help its companies streamline their talent acquisition and deliver top talent. It works closely to fill in hundreds of positions every year for a specific…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client provides recruitment process outsourcing services to help its companies streamline their talent acquisition and deliver top talent. It works closely to fill in hundreds of positions every year for a specific US government role with statutory requirements. The initial screening involves reviewing candidate resumes and cover letters to determine if they meet qualifying criteria in terms of experience and location, as well as if the candidate possesses the skills, clearances, and background that would make them especially suited for the position. This was a highly manual process requiring assessment of approximately 100K resumes every year and hence ripe for cognitive automation.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "The client would like to automate the manual resume and cover letter review process. The solution for this problem includes automatically determining whether candidates meet qualifying criteria for the requirement using Artificial Intelligence and Natural Language Processing and then moving them further in the process. The final solution is productionized and integrated with client’s applicant tracking system.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Cognitive-Automation-of-Resume-assessment.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Cognitive-Automation-of-Resume-assessment.pdf",
+  "seoTitle": "Cognitive Automation Transforms Resume Screening for RPO",
+  "seoDescription": "Discover how cognitive automation revolutionized resume and cover letter screening for a recruitment process outsourcing provider, enhancing efficiency with AI and NLP"
+ },
+ {
+  "slug": "optimizing-and-automating-ml-model-training-pipeline-for-a-leading-auto-glass-service-provider",
+  "title": "Optimizing and Automating ML Model Training Pipeline for a Leading Auto Glass Service Provider",
+  "listTitle": "Optimizing and Automating ML Model Training Pipeline for a Leading Auto Glass Service Provider",
+  "industry": "mfg",
+  "order": 21,
+  "summary": "The proliferation of modern technologies like ADAS (Advanced Driver Assistance System) and ability to customize vehicles makes selection of glass parts for repair and replacement a non-trivial problem. Soothsayer…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The proliferation of modern technologies like ADAS (Advanced Driver Assistance System) and ability to customize vehicles makes selection of glass parts for repair and replacement a non-trivial problem. Soothsayer Analytics, in collaboration with the auto glass service provider had set up a platform called VCDX (Vehicle Characteristic Data Extrapolation) which predicted the most likely part to use for a given Vehicle Identification Number (VIN) during repair/replacement services. It had a prediction API that was deployed with a fully serverless architecture. This API was a collection of roughly 4000 models--with one model per make & model combination.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Optimizing-and-Automating-ML-model-training-pipeline.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Optimizing-and-Automating-ML-model-training-pipeline.pdf",
+  "seoTitle": "Optimizing ML Training Pipeline for Auto Glass Service Provider",
+  "seoDescription": "Discover how Soothsayer Analytics optimized and automated an ML model training pipeline for an auto glass service provider, enhancing predictions for vehicle glass parts."
+ },
+ {
+  "slug": "building-foundational-cloud-capabilities-and-explaining-customer-behaviors-for-a-large-furniture-manufacturer",
+  "title": "Building Foundational Cloud Capabilities and Explaining Customer Behaviors for a Large Furniture Manufacturer",
+  "listTitle": "Building Foundational Cloud Capabilities and Explaining Customer Behaviors for a Large Furniture Manufacturer",
+  "industry": "retail",
+  "order": 22,
+  "summary": "The client is a furniture retail company and has more than 180 stores across East Coast, Midwest, and Southeastern United States. The client is undergoing a digital transformation and envisions empowering marketing and…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is a furniture retail company and has more than 180 stores across East Coast, Midwest, and Southeastern United States. The client is undergoing a digital transformation and envisions empowering marketing and customer analytics teams with an in-house advanced analytics solution supporting one-stop dashboards and predictive analytics to enable data-driven decision-making.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "The objective of this project is to build a foundational central repository of customer data in cloud and develop interactive dashboards to provide key descriptive insights for the two customer behaviors, Customer Lapse and Customer Next Buy.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "“The furniture industry of United States is largest furniture market in the world. Annually, this industry contributes $225 billion to the US economy. The market is expected to grow annually by 4.5%.” – Statista.com",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Building-Foundational-Cloud-Capabilities-and-Explaining-Customer-Behaviors-for-a-Large-Furniture-Manufacturer.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Building-Foundational-Cloud-Capabilities-and-Explaining-Customer-Behaviors-for-a-Large-Furniture-Manufacturer.pdf",
+  "seoTitle": "Data Science Consultants | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions."
+ },
+ {
+  "slug": "investigating-the-nature-and-measuring-the-degree-of-presence-of-confounding-characteristics-of-text-data",
+  "title": "Investigating the Nature and Measuring the Degree of Presence of Confounding Characteristics of Text Data",
+  "listTitle": "Investigating the Nature and Measuring the Degree of Presence of Confounding Characteristics of Text Data",
+  "industry": "cross",
+  "capability": "nlp",
+  "order": 23,
+  "summary": "Soothsayer worked with the largest aggregator of business data to jointly conduct original research around identifying, characterizing, and quantifying the confounding characteristics that make it challenging for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Soothsayer worked with the largest aggregator of business data to jointly conduct original research around identifying, characterizing, and quantifying the confounding characteristics that make it challenging for machines to comprehend text in a meaningful way.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Investigating-the-nature-and-measuring-the-degree-of-presence-of-confounding-characteristics-of-text-data.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Investigating-the-nature-and-measuring-the-degree-of-presence-of-confounding-characteristics-of-text-data.pdf",
+  "seoTitle": "Data Science Consultants | Soothsayer Analytics",
+  "seoDescription": "Soothsayer Analytics is a Data Science consulting firm specialized in the design, development, and deployment of end-to-end Machine Learning solutions."
+ },
+ {
+  "slug": "mro-spare-parts-deduplication-for-a-multinational-chemical-manufacturer",
+  "title": "MRO Spare Parts Deduplication for a Multinational Chemical Manufacturer",
+  "listTitle": "MRO Spare Parts Deduplication for a Multinational Chemical Manufacturer",
+  "industry": "mfg",
+  "order": 24,
+  "summary": "The client is a multinational chemical manufacturing company that has more than one million MRO spare parts in its warehouse. It was using an enterprise-wide inventory management solution (MDRM) to manage the catalogue…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is a multinational chemical manufacturing company that has more than one million MRO spare parts in its warehouse. It was using an enterprise-wide inventory management solution (MDRM) to manage the catalogue, but an ineffective in-built search functionality led to the creation of duplicate items in the catalogue as the material engineers would create new purchase requisitions upon unsuccessful search. The existing solution separately provided a rule-based mechanism to identify these duplicates/similar parts to keep the catalogue accurate but the false positive rate was quite high. The material engineers on average approved less than 1% of the recommendations upon review. Over time, the lack of visibility into duplicate items and ineffective detection resulted in the accumulation of unused inventory items, high inventory levels and suboptimal utilization of Capex. It also resulted in inefficient sourcing of parts and price deviations for similar parts. Lastly, the client had to bear the risk of plant shutdown in times of urgency due to a lack of ability to find correct substitutable or similar spare parts.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "To alleviate these issues, the client collaborated with Soothsayer to build a comprehensive AI-driven duplicate detection framework well-integrated with their existing business workflows.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/MRO_Deduplication.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Mro-Spare-Parts-Deduplication-via-AI-Natural-Language-Processing.pdf",
+  "seoTitle": "Deduplication for a Multinational Chemical Manufacturer | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped to build a comprehensive AI-driven duplicate detection framework well-integrated with their existing business workflows."
+ },
+ {
+  "slug": "detecting-fraudulent-claims-for-a-large-auto-service-provider",
+  "title": "Detecting Fraudulent Claims for a Large Auto Service Provider",
+  "listTitle": "Detecting Fraudulent Claims for a Large Auto Service Provider",
+  "industry": "ins",
+  "order": 25,
+  "summary": "The largest auto service provider in the U.S. receives millions of invoices and claims per year for glass repair, replacement, and calibration services performed on customer vehicles. These invoices and claims are…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The largest auto service provider in the U.S. receives millions of invoices and claims per year for glass repair, replacement, and calibration services performed on customer vehicles. These invoices and claims are submitted by client-affiliated shops as well as 3rd party shops. They have detected potential fraudulent claims during manual review and observed that most fraud is committed by third-party shops by charging for services or products that are not required, pricing more than what is appropriate, or by submitting bogus claims when a vehicle has not been serviced. Reviewing each claim manually to check for fraudulent activity is not feasible. The client had approximately 3.2 million records per year of claim level data which captures granular level information of each claim such as shop and its information, exact job done, parts used, vehicle details, and customer information in a well-defined and structured format. The client wanted to build an A.I.-based solution to identify shops with unusual behavior that make these shops mindful of carrying out fraudulent activities.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/266_X_384.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Detecting-Fraudulent-Claims-for-a-Large-Auto-Service-Provider.pdf",
+  "seoTitle": "Detecting Fraudulent Claims for a Large Auto Service Provider | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped to create an A.I.-powered solution that can identify shops that are most likely to be carrying out fraudulent activities."
+ },
+ {
+  "slug": "predictive-modeling-for-a-climate-control-systems-manufacturer",
+  "title": "Predictive Modeling for a Climate Control Systems Manufacturer",
+  "listTitle": "Predictive Modeling for a Climate Control Systems Manufacturer",
+  "industry": "mfg",
+  "order": 26,
+  "summary": "The client manufactures climate control systems for automobile manufacturers. Their current goal is to develop personalized thermal comfort solutions with the use of smart algorithms. They collected driver comfort data…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client manufactures climate control systems for automobile manufacturers. Their current goal is to develop personalized thermal comfort solutions with the use of smart algorithms. They collected driver comfort data for 2018 and 2019, and they are looking to create a thermal comfort prediction algorithm using the data they collected. The algorithm will predict the comfort of the subject (the driver) over time. The client engaged Soothsayer to develop the algorithm. They provided Soothsayer with three kinds of potentially significant data to input into the algorithm: environmental data, vehicular data, and personal data.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Predictive_modeling_for_a_climate_control_systems_manufacturer.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Predictive-Modeling-for-a-Climate-Control-Systems-Manufacturer.pdf",
+  "seoTitle": "Predictive Modeling for a Climate Control Systems Manufacturer | Soothsayer Analytics",
+  "seoDescription": "Here's the case study about how Soothsayer Analytics the client to develop personalized thermal comfort solutions with the use of smart algorithms."
+ },
+ {
+  "slug": "ai-based-inventory-optimization-for-an-animal-health-distribution-company",
+  "title": "AI Based Inventory Optimization for an Animal Health Distribution Company",
+  "listTitle": "AI Based Inventory Optimization for an Animal Health Distribution Company",
+  "industry": "retail",
+  "capability": "optimization",
+  "order": 27,
+  "summary": "Soothsayer’s client, an animal health distribution company, has multiple networks for distributing their products around the United States and around the world. Their methodology for distribution is conducted manually…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Soothsayer’s client, an animal health distribution company, has multiple networks for distributing their products around the United States and around the world. Their methodology for distribution is conducted manually and requires domain expertise to make decisions about assigning items to a network. The client maintains their service level rate by timely next day deliveries at the expense of paying higher transportation costs, which often causes transportation to be the highest cost associated with an item sold.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "Distribution centers have minimum quantity order requirements with suppliers that creates added constraints for the client’s system. Additionally, some items in the client’s warehouses are overstocked because of lower demands and higher minimum order quantities, leading to various supply-chain related problems like backordering, bullwhip effect, and excess inventory. The client wants to build an AI-based optimization solution to allocate inventory to various distribution centers in order to optimize the total cost incurred by Transportation and Overstocking Inventory.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/AI_based_inventory_optimization_for_an_animal_health_distribution_company.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Based-Inventory-Optimization-for-an-Animal-Health-Distribution-Company.pdf",
+  "seoTitle": "AI Based Inventory Optimization | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped build an AI-based optimization solution to allocate inventory to various distribution centers."
+ },
+ {
+  "slug": "quantify-summer-reading-slide-and-improve-reading-using-machine-learning-for-an-education-focused-non-profit-organization",
+  "title": "Quantify Summer Reading Slide and Improve Reading Using Machine Learning for an Education Focused Non-profit Organization",
+  "listTitle": "Quantify Summer Reading Slide and Improve Reading Using Machine Learning for an Education Focused Non-profit Organization",
+  "industry": "cross",
+  "order": 28,
+  "summary": "Most elementary students lose reading ability over the summer while they are out of school. This phenomenon is referred to as the summer slide. The objective of the non-profit organization that we worked with in this…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Most elementary students lose reading ability over the summer while they are out of school. This phenomenon is referred to as the summer slide. The objective of the non-profit organization that we worked with in this engagement is to eliminate the summer reading slide and close the achievement gap. They partner with school districts to provide a reading program to keep children reading all summer and increase family engagement. The students enrolled in the program read books over the summer and when they report the books completed a new book is mailed to the students. The purpose of the engagement was to quantify the factors that impact the summer slide including factors that relate to engagement in the reading program.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Quantify_summer_reading_slide_and_improve_reading_using_machine_learning_for_an_education_focused_non-profit_organization.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Quantify-Summer-Reading-Slide-and-Improve-Reading-Using-Machine-Learning-for-an-Education-Focused-Non-profit-Organization.pdf",
+  "seoTitle": "Machine Learning for Non-profit Organization | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped Non-profit Organization to quantify the factors that impact the summer slide using machine learning"
+ },
+ {
+  "slug": "artificial-intelligence-ai-driven-multivariate-revenue-forecasting-for-a-very-large-fiber-composites-manufacturer",
+  "title": "Artificial Intelligence (AI) Driven Multivariate Revenue Forecasting for a Very Large Fiber Composites Manufacturer",
+  "listTitle": "Artificial Intelligence (AI) Driven Multivariate Revenue Forecasting for a Very Large Fiber Composites Manufacturer",
+  "industry": "mfg",
+  "capability": "predictive",
+  "order": 29,
+  "summary": "The client is a Fortune 500 company and is a global market leader in product innovation and process technologies. They manufacture and market a broad range of composites, insulation, and roofing materials. These…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is a Fortune 500 company and is a global market leader in product innovation and process technologies. They manufacture and market a broad range of composites, insulation, and roofing materials. These materials play a crucial role in a multitude of applications in building and construction, infrastructure, power and energy, industrial, transportation, etc.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "“The composites industry is an economic force that fuels the American economy. Annually, this industry contributes $22.2 billion to the US economy. By 2022, the end-product market for composites is expected to reach $113.2 billion.” – American Composites Manufacturing Association.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Artificial_Intelligence_(AI)_driven_mulitivariate_revenue_forecasting.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Artificial-Intelligence-(AI)-Driven-Multivariate-Revenue-Forecasting-for-a-Very-Large-Fiber-Composites-Manufacturer.pdf",
+  "seoTitle": "AI Driven Multivariate Revenue Forecasting | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped a large glass manufacturer in multivariate revenue forecasting using Artificial Intelligence."
+ },
+ {
+  "slug": "ai-driven-demand-and-price-prediction-for-raw-materials-for-a-global-chemical-manufacturer",
+  "title": "AI Driven Demand and Price Prediction for Raw Materials for a Global Chemical Manufacturer",
+  "listTitle": "AI Driven Demand and Price Prediction for Raw Materials for a Global Chemical Manufacturer",
+  "industry": "mfg",
+  "order": 30,
+  "summary": "Intelligent procurement is crucial to every manufacturer — so was the case with Soothsayer’s multinational chemical manufacturing client. The client’s procurement department received requests for raw materials from…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Intelligent procurement is crucial to every manufacturer — so was the case with Soothsayer’s multinational chemical manufacturing client. The client’s procurement department received requests for raw materials from manufacturing plants and then purchased these materials from suppliers around the world. This was an inefficient and very manual process, and the procurement department faced various challenges such as limited visibility into buyer’s actions. For instance, the buyer was unaware of each plant’s raw material requirements until the plants approached them. This often left the buyers with less time than desired to make informed and optimal decisions, which led to regular situations that required urgent orders and resulted in excess stock being a regular occurrence. Furthermore, the prices of these raw materials in the market showed significant volatility. This could not be properly leveraged in existing process as buyers could not detect correctly short term and long-term trends. These impediments led to higher procurement costs. To overcome these impediments, the client wanted to develop an A.I. driven procurement optimization solution. The goal was to provide buyers with visibility six months into the future through a cost-savings ordering schedule. The schedule suggests to the buyer when to buy a raw material, how much, and from whom—to reduce procurement costs.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Artificial_Intelligence_(AI)_driven_demand_and_price_prediction_for_raw_materials_for_a_very_large_chemical_manufacturer2.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Driven-Demand-and-Price-Prediction-for-Raw-Materials-for-a-Global-Chemical-Manufacturer.pdf",
+  "seoTitle": "Price Prediction for Raw Materials for a Chemical Manufacturer | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped a global Chemical Manufacturer in developing an A.I. driven procurement optimization solution"
+ },
+ {
+  "slug": "ai-based-underwriting-model-forecasting-claim-expenses-for-a-leading-healthcare-insurance-provider",
+  "title": "AI Based Underwriting Model - Forecasting Claim Expenses for a Leading Healthcare Insurance Provider",
+  "listTitle": "AI Based Underwriting Model - Forecasting Claim Expenses for a Leading Healthcare Insurance Provider",
+  "industry": "ins",
+  "order": 31,
+  "summary": "Loss ratio is one of the crucial metrics to measure the financial performance of a health insurance company. Understanding risk exposure help company estimate its loss ratio and take appropriate actions to maintain that…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Loss ratio is one of the crucial metrics to measure the financial performance of a health insurance company. Understanding risk exposure help company estimate its loss ratio and take appropriate actions to maintain that. One way to estimate risk exposure is to forecast cost expenses for a member and group, and accordingly tweak premiums during policy renewal within accepted bounds of government laws and industry regulations. The forecasted expenses also help business understand its current customer base, quantify overall risk, and determine business strategy such as which customer segment they should focus on in future. A large medical insurance provider, which manages millions of insurance claims per year, collaborated with Soothsayer to revamp its underwriting process using AI for better managing loss ratio.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/A_I__Based_underwriting_model_-_forecasting_claim_expenses_for_a_leading_healthcare_insurance_provider_(1).webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Ai-Based-Underwriting-Model-Forecasting-Claim-Expenses-for-a-Leading-Healthcare-Insurance-Provider.pdf",
+  "seoTitle": "Forecasting Claim Expenses for a Healthcare Insurance Provider | Soothsayer Analytics",
+  "seoDescription": "Here's a case study about how Soothsayer Analytics helped a Healthcare Insurance Provider to revamp its underwriting process using AI for better managing loss ratio."
+ },
+ {
+  "slug": "taking-action-to-reduce-incurred-claims-handling-costs-for-a-major-insurance-co",
+  "title": "Taking Action to Reduce Incurred Claims & Handling Costs for a Major Insurance Co.",
+  "listTitle": "Taking Action to Reduce Incurred Claims & Handling Costs for a Major Insurance Co.",
+  "industry": "ins",
+  "order": 32,
+  "summary": "This insurance company is one of the leading independent insurance brokers in the United States. A major auto client of the company is an on-demand transportation company. The claims that originate from this client are…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "This insurance company is one of the leading independent insurance brokers in the United States. A major auto client of the company is an on-demand transportation company. The claims that originate from this client are primarily of two types, Bodily Injury and Property Damage. Also, there are claims that, sometimes, end up in litigation. The objective here is to predict the amount to be paid for each claim given a set of claim attributes and also predict the likelihood of a claim ending in litigation, so that an appropriate action can be taken ahead of time.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Auto_Claim_Payout.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Taking-Action-to-Reduce-Incurred-Claims-Handling-Costs-for-a-Major-Insurance-Co.pdf",
+  "seoTitle": "Reducing Insurance Costs: Predicting Claims & Litigation",
+  "seoDescription": "Discover how a leading insurance broker uses predictive analytics to manage auto claims, reduce costs, and anticipate litigation for a major on-demand transportation client."
+ },
+ {
+  "slug": "machine-learning-driven-agent-and-underwriter-segmentation-for-a-large-commercial-and-personal-insurance-policy-provider",
+  "title": "Machine Learning Driven Agent and Underwriter Segmentation for a Large Commercial and Personal Insurance Policy Provider",
+  "listTitle": "Machine Learning Driven Agent and Underwriter Segmentation for a Large Commercial and Personal Insurance Policy Provider",
+  "industry": "ins",
+  "order": 33,
+  "summary": "Association for Operations Research and Development (ACORD) standardized forms are used by the insurance industry to increase efficiency, accuracy, and speed of information processing. Every day there are numerous…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Association for Operations Research and Development (ACORD) standardized forms are used by the insurance industry to increase efficiency, accuracy, and speed of information processing. Every day there are numerous submissions made to this insurance provider for a quotation on a commercial insurance policy. Each policy type has its own ACORD form. Insured or their agent fills and submits ACORD form to the company in a comprehensive PDF file. Each ACCORD form contains specific information about policy holder, their business and type of coverage needed. These PDF files are converted to XML files with the relevant information. The client wanted to mine this information to extract patterns depicting agent and underwriter behavior. The modeling exercise will help in driving their top line revenue growth and identifying intervention mechanisms to reduce the declination rates of the policies received by the company.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Personal_Insurance.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Machine-learning-driven-agent-and-underwriter-segmentation-for-a-large-commercial-and-personal-insurance-policy-provider.pdf",
+  "seoTitle": "Machine Learning Driven Agent and Underwriter Segmentation | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped to mine information from xml ACORD files to extract patterns depicting agent and underwriter behavior."
+ },
+ {
+  "slug": "fake-proof-of-purchase-detection-for-a-large-auto-service-provider",
+  "title": "Fake Proof of Purchase Detection for a Large Auto Service Provider",
+  "listTitle": "Fake Proof of Purchase Detection for a Large Auto Service Provider",
+  "industry": "ins",
+  "capability": "vision",
+  "order": 34,
+  "summary": "This US-based auto glass provider processed auto glass related insurance claims as a third party administer for insurance companies. It manually reviewed all the supporting documents for a claim e.g., invoice and vehicle…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "This US-based auto glass provider processed auto glass related insurance claims as a third party administer for insurance companies. It manually reviewed all the supporting documents for a claim e.g., invoice and vehicle diagnostic reports. It was to determine if a claim was fraudulent by checking its validity and identify any tampering of the documents. The claim count per day is in the thousands and hence they wanted to automate the verification process using AI to identify suspicious claims.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Fake_PoP_Detection.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Fake-Pop-Detection-for-a-Large-Auto-Service-Provider.pdf",
+  "seoTitle": "Fake Pop Detection for a Large Auto Service Provider",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in fake pop detection for a large Auto Service provider using artificial intelligence (AI)"
+ },
+ {
+  "slug": "detecting-duplicate-claims-via-machine-learning",
+  "title": "Detecting Duplicate Claims via Machine Learning",
+  "listTitle": "Detecting Duplicate Claims via Machine Learning",
+  "industry": "ins",
+  "capability": "pattern",
+  "order": 35,
+  "summary": "Duplicate claims accounts for significant percent of all billing errors across medical insurance industry. In addition to direct revenue loss for paying the duplicate claim expenses, there is administrative waste and…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Duplicate claims accounts for significant percent of all billing errors across medical insurance industry. In addition to direct revenue loss for paying the duplicate claim expenses, there is administrative waste and cost of reprocessing a claim for insurance provider. And if that claim must be reviewed by claim examiner, that cost rises even further. Soothsayer’s client had a rule-based scoring system that was very conservative leading to lot of false positives and consequently lot of unintended efforts and costs in their review. The review process was partially automated using an expensive licensed tool, but still required a lot of manual effort as examiner had to go through tons of documents and procedures to adjudicate. Client had a team of more than 200 employees to just review these suspected duplicate claim pairs.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Fraudlent_Claims.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Detecting-Duplicate-Claims-via-Machine-Learning.pdf",
+  "seoTitle": "Reducing Duplicate Claims with Machine Learning",
+  "seoDescription": "Explore how machine learning transformed duplicate claim detection, reducing false positives and cutting costs for a medical insurance provider"
+ },
+ {
+  "slug": "ai-chatbot-for-customer-representatives-for-a-medical-insurance-provider",
+  "title": "AI Chatbot for Customer Representatives for a Medical Insurance Provider",
+  "listTitle": "AI Chatbot for Customer Representatives for a Medical Insurance Provider",
+  "industry": "ins",
+  "order": 36,
+  "summary": "Soothsayer’s client, a medical insurance provider, is digitally transforming its customer support and has determined key inefficiencies to address in business process such as longer training time for new customer…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Soothsayer’s client, a medical insurance provider, is digitally transforming its customer support and has determined key inefficiencies to address in business process such as longer training time for new customer representatives, high attrition rates among representatives, high dependencies on experienced representatives, longer call duration with end customer etc. One of the underlying root causes is that the representative must interact with the swamp of legacy applications and systems, modern solutions and third-party software that proliferated over time and store information in silos. A representative need to pull up at least three systems just to verify end customer and validate the policy before addressing the actual query. While client was evaluating multiple approaches and solutions to address above problem, they collaborated with Soothsayer to build an internal A.I. chatbot for its customer representatives that act as wrapper over existing systems for faster information retrieval.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "The client was seeking an in-house Artificial Intelligence (A.I.) chatbot for service representatives which not only reduce the training time for service reps, but also reduce the call time due to faster information retrieval. Using this A.I. based chatbot, they also wanted to reduce the adverse impact of high turnover among service reps as well as enhance customer / provider needs and their experiences. In this engagement, the client wanted to assess their existing service representation interaction systems and develop an A.I. Chatbot which can replace these intermediate systems.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/AI_Chatbot1.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-chatbot-for-customer-representatives-for-a-medical-insurance-provider.pdf",
+  "seoTitle": "AI Chatbot for Customer Representatives for a Medical Insurance Provider",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped through AI chatbot for service representatives which reduces the training time for service reps"
+ },
+ {
+  "slug": "deep-learning-vision-based-quality-inspection-for-a-leading-appliance-manufacturer",
+  "title": "Deep Learning Vision Based Quality Inspection for a Leading Appliance Manufacturer",
+  "listTitle": "Deep Learning Vision Based Quality Inspection for a Leading Appliance Manufacturer",
+  "industry": "mfg",
+  "capability": "vision",
+  "order": 37,
+  "summary": "One of the largest manufacturers of home appliances wanted to transform the vision-based inspection of the electrical components to improve quality and reliability. The existing inspection system was highly inaccurate…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "The Background",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "One of the largest manufacturers of home appliances wanted to transform the vision-based inspection of the electrical components to improve quality and reliability. The existing inspection system was highly inaccurate and led to both false alarms, leading to labor wastage and lower employee morale. The client had experimented with Deep Learning and was ready to build a state-of-the-art AI solution that would accurately identify bad components, and deploy the solution in a way to scale inside a plant and across plants.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0002_Layer_141.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Deep-Learning-Vision-Based-Quality-Inspection-for-a-Leading-Appliance-Manufacturer.pdf",
+  "seoTitle": "Deep Learning Vision Based Quality Inspection | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped with Deep Learning and was ready to build AI solution that would accurately identify bad components"
+ },
+ {
+  "slug": "ai-based-comprehensive-brake-rotor-degradation-assessment-crack-detection-using-computer-vision-for-automotive-testing",
+  "title": "AI Based Comprehensive Brake Rotor Degradation Assessment (Crack detection) using Computer Vision for Automotive Testing",
+  "listTitle": "AI Based Comprehensive Brake Rotor Degradation Assessment (Crack detection) using Computer Vision for Automotive Testing",
+  "industry": "mfg",
+  "capability": "vision",
+  "order": 38,
+  "summary": "Soothsayer worked with one of the largest designers and manufacturers of precision test equipment and automotive testing services to automate their inspection using vision\u0002based testing evaluation process via Artificial…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Soothsayer worked with one of the largest designers and manufacturers of precision test equipment and automotive testing services to automate their inspection using vision\u0002based testing evaluation process via Artificial Intelligence.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0000_Layer_16.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/AI-Based-Comprehensive-Brake-Rotor-Degradation-Assessment-using-Computer-Vision-for-Automotive-Testing.pdf",
+  "seoTitle": "Case study for a Large Provider of Comprehensive Automotive Testing Services",
+  "seoDescription": "Working with a manufacturer of precision test equipment to automate their inspections using computer vision based testing evaluation process via A.I."
+ },
+ {
+  "slug": "building-a-recommendation-engine-for-largest-timeshare-vacation-exchange-network-in-the-world",
+  "title": "Building a Recommendation Engine for Largest Timeshare Vacation Exchange Network in the World",
+  "listTitle": "Building a Recommendation Engine for Largest Timeshare Vacation Exchange Network in the World",
+  "industry": "retail",
+  "order": 39,
+  "summary": "One of the largest timeshare vacation exchange networks in the world has revamped and reintroduced its recommendation engine to help customers find the best units. The newly deployed solution followed a blended approach…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "One of the largest timeshare vacation exchange networks in the world has revamped and reintroduced its recommendation engine to help customers find the best units. The newly deployed solution followed a blended approach to recommend resorts based both on a content-based, collaborative filtering and a popularity-based algorithm. However, the recommendation engine failed to meet the desired performance. The recommendations were not as diverse as expected and were biased toward popular resorts. In addition, the extremely sparse user-resort matrix made it hard for the algorithm collaborative filtering to discover similarities across users with confidence. The company engaged with Soothsayer to assess and improve current implementation of its recommendation engine",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0004_Layer_12.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Building-a-Recommendation-Engine-for-Largest-Timeshare-Vacation-Exchange-Network-in-the-World.pdf",
+  "seoTitle": "Recommendation Engine for Resorts | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in building a recommendation engine for largest Timeshare Vacation Exchange Network in the world."
+ },
+ {
+  "slug": "building-a-big-data-environment-for-a-large-international-manufacturer",
+  "title": "Building a Big Data Environment for a Large, International Manufacturer",
+  "listTitle": "Building a Big Data Environment for a Large, International Manufacturer",
+  "industry": "mfg",
+  "capability": "iot",
+  "order": 40,
+  "summary": "A large manufacturer was developing models for their customers in a siloed way. Each team created their own models, infrastructure, data plumbing, etc. to achieve their local goal of building a product that solved a…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "A large manufacturer was developing models for their customers in a siloed way. Each team created their own models, infrastructure, data plumbing, etc. to achieve their local goal of building a product that solved a challenge their customers were facing. It became clear that many teams across the company were independently developing similar tools and skill sets without any sharing of information. Additionally, each team built an independent architecture and had to handle the pains of scaling their solution independently",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0002_Layer_14.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Building-a-Big-Data-Environment-for-a-Large-International-Manufacturer.pdf",
+  "seoTitle": "Building a Big Data / IOT Environment | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in building a Big Data environment for a large, International Manufacturer"
+ },
+ {
+  "slug": "predicting-key-process-parameters-for-a-large-integrated-steel-manufacturer",
+  "title": "Predicting Key Process Parameters For a Large, Integrated Steel Manufacturer",
+  "listTitle": "Predicting Key Process Parameters For a Large, Integrated Steel Manufacturer",
+  "industry": "mfg",
+  "order": 41,
+  "summary": "The client is a Fortune 500 company that manufactures steel. In steel manufacturing, pig iron and other raw materials are combined through a series of processes with the desired result of transforming the pig iron into a…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is a Fortune 500 company that manufactures steel. In steel manufacturing, pig iron and other raw materials are combined through a series of processes with the desired result of transforming the pig iron into a specific steel grade. At many of the intermediate stages of this process, the operator’s goal is to satisfy a variety of sometimes competing constraints, including the temperature of the infrastructure, the throughput of material, and the quality of the product leaving the process. The state of the process can impact the quantity of product produced and the efficiency of the process; it can result in reduced mixing that can lead to instability in the process, and it can even put the infrastructure at risk.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "A key parameter for understanding the health of the process is the chemical abundance of the material coming out of the process. When the process finishes, a sample is taken, and the chemical abundance can be measured at a laboratory. This process of taking a sample, transporting it to the laboratory, and measuring the chemical abundance takes an extended period of time. As a result of this delay, the operators are forced to use outdated information about the chemical abundances when making their decisions about how to optimize the process.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "The goal of this project was for Soothsayer Analytics to use the historical data on chemical abundances and the measured process parameter to predict what the chemical abundance would be at present if a sample was taken and the chemical abundance could be measured instantaneously. This prediction would give the operator more timely and accurate information to make tactical decisions on how to optimize the process",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0005_Layer_111.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Predicting-Key-Process-Parameters-For-a-Large-Integrated-Steel-Manufacturer.pdf",
+  "seoTitle": "Predicting Key Process Parameters | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how to predict what chemical abundances would be at present if a sample was taken and the process parameter controlled using historical data."
+ },
+ {
+  "slug": "market-intelligence-mining-emails-and-finding-actual-customer-sentiment-for-a-large-manufacturing-firm",
+  "title": "Market Intelligence – Mining Emails and Finding Actual Customer Sentiment for a Large Manufacturing Firm",
+  "listTitle": "Market Intelligence – Mining Emails and Finding Actual Customer Sentiment for a Large Manufacturing Firm",
+  "industry": "mfg",
+  "capability": "nlp",
+  "order": 42,
+  "summary": "This manufacturing company has been a global equipment and process technology provider for the food industry and a wide range of other industries. They have an internal newsletter that is circulated, in the form of an…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "This manufacturing company has been a global equipment and process technology provider for the food industry and a wide range of other industries. They have an internal newsletter that is circulated, in the form of an email, to all employees on the goings-on in all the industry wide topics that have a direct or indirect impact on the short- and long-term financial health of the company. The client wanted to know if all the enormous corpus of text across these emails can be leveraged to extract meaningful and actionable information. The goal of this exercise is to showcase how the client can harness some of the power of big data and improve their information flow throughout the organization and gain new abilities for market intelligence.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "This knowledge can be directly incorporated into R&D, sales efforts, and other advanced analytics initiatives. The ultimate goal is to help the client understand macro/micro level developments in the marketplace (at the consumer level) spanning all their verticals so that they can enhance decision making at all levels. This use case takes them well outside the confines of traditional data analytics and into the realm of Big Data",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/case-study-thumbnail.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Market-Intelligence-Mining-Emails-and-Finding-Actual-Customer-Sentiment-for-a-Large-Manufacturing-Firm.pdf",
+  "seoTitle": "Market Intelligence – Mining Emails and Finding Actual Customer Sentiment | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in mining emails and finding actual customer sentiment for a large manufacturing firm"
+ },
+ {
+  "slug": "understanding-emergency-call-specifics-using-technician-notes-for-a-leading-utility-company",
+  "title": "Understanding Emergency Call Specifics Using Technician Notes for a Leading Utility Company",
+  "listTitle": "Understanding Emergency Call Specifics Using Technician Notes for a Leading Utility Company",
+  "industry": "energy",
+  "capability": "nlp",
+  "order": 43,
+  "summary": "The utility provides a hotline where consumers can call in emergencies. In the call center, they take some notes about the call and then put in a work request for a technician to investigate the cause of the call. The…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The utility provides a hotline where consumers can call in emergencies. In the call center, they take some notes about the call and then put in a work request for a technician to investigate the cause of the call. The primary data source about what happened during the investigation is a technician note, which is entered on a tablet and records what was found on the site. The client had approximately a half million of these technician entered notes. They were confident that interesting patterns existed in the notes, but they didn’t have the tools necessary to extract that information in a useable format. They were interested in both identifying topics that they knew occurred in the data and in methods for identifying new topics in a data-driven manner.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0006_Layer_10.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Understanding-Emergency-Call-Specifics-Using-Technician-Notes-for-a-Leading-Utility-Company.pdf",
+  "seoTitle": "Text Mining of Unstructured Customer & Technician Comments for Improved Emergency Response Capabilities",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in understanding emergency call specifics using technician notes for a leading utility company"
+ },
+ {
+  "slug": "demand-forecasting-for-a-large-distributor-of-school-meals",
+  "title": "Demand Forecasting for a Large Distributor of School Meals",
+  "listTitle": "Demand Forecasting for a Large Distributor of School Meals",
+  "industry": "retail",
+  "order": 44,
+  "summary": "The client provides over a million meals per day across the US, operating out of 14 distribution centers. They offer a variety of items to different clients and have a wide range of menus. The client was interested in a…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client provides over a million meals per day across the US, operating out of 14 distribution centers. They offer a variety of items to different clients and have a wide range of menus. The client was interested in a robust, demand planning solution that improved their existing formula-based forecast accuracies for each individual item for each menu at each school.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0007_Layer_9.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Demand-Forecasting-for-a-Large-Distributor-of-School-Meals.pdf",
+  "seoTitle": "Demand Forecasting for a Large Distributor of School Meals",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in a robust, demand planning solution that improved their forecast accuracies for each individual item at each school."
+ },
+ {
+  "slug": "unstructured-report-analysis-for-a-leading-chemical-manufacturer",
+  "title": "Unstructured Report Analysis for a Leading Chemical Manufacturer",
+  "listTitle": "Unstructured Report Analysis for a Leading Chemical Manufacturer",
+  "industry": "mfg",
+  "capability": "unstructured",
+  "order": 45,
+  "summary": "The client is a very large, multinational corporation that has been successful in scientific development and materials manufacturing for over a hundred years. They were seeking to expand one of their more technical tools…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client is a very large, multinational corporation that has been successful in scientific development and materials manufacturing for over a hundred years. They were seeking to expand one of their more technical tools to be accessible to a larger, less technical audience. One of the steps to meet this objective was to extract a plethora of unstructured data from a library of PDF documents and put it into a structured format that their technical tool can utilize. The client’s library of documents describes the processes that they use to evaluate the quality of their products before they are shipped to clients. This includes a recipe of chemistries, steps, methods, tools, and ultimately the precision of the measurement if these procedures are followed. The client wanted to develop an automated tool that extracts specific information, from the library of PDF documents, and have it automatically placed into a predetermined structured format. There are other pieces of information contained in the documents, and in additional text-based sources, that the client was interested in extracting. As a result of this, the client was interested in a solution for the current task that can also be easily extensible and used as part of a framework for completing similar tasks in future. They engaged with Soothsayer to develop this solution.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0008_Layer_8.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Unstructured-Report-Analysis-for-a-Leading-Chemical-Manufacturer.pdf",
+  "seoTitle": "Unstructured Report Analysis | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped to leverage this unstructured data to create a body of knowledge for commonly identified problems and solutions."
+ },
+ {
+  "slug": "using-advanced-machine-learning-to-reduce-the-costs-and-time-of-simulations",
+  "title": "Using Advanced Machine Learning to Reduce the Costs and Time of Simulations",
+  "listTitle": "Using Advanced Machine Learning to Reduce the Costs and Time of Simulations",
+  "industry": "mfg",
+  "order": 46,
+  "summary": "A leading international automobile manufacturer conducts a large amount of Finite Element Analysis (FEA) models for simulations. FEA takes the material and external properties along with the geometry of the object under…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "A leading international automobile manufacturer conducts a large amount of Finite Element Analysis (FEA) models for simulations. FEA takes the material and external properties along with the geometry of the object under consideration to simulate the target variables of interest like the strain. Soothsayer is building a solution that will enable the client to obtain experimentation results using significantly fewer simulations. Conducting simulations is expensive and time consuming, and this solution will make tremendous impact in terms of cost savings and reduced time to achieve results",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0009_Layer_7.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Using-Advanced-Machine-Learning-to-Reduce-the-Costs-and-Time-of-Simulations.pdf",
+  "seoTitle": "Optimizing Simulations For A Large Automobile Manufacturer | Soothsayer Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped Optimizing simulations for a large automobile manufacturer using advanced machine learning"
+ },
+ {
+  "slug": "ship-from-store-optimization-for-a-leading-retailer",
+  "title": "Ship from Store Optimization for a Leading Retailer",
+  "listTitle": "Ship from Store Optimization for a Leading Retailer",
+  "industry": "retail",
+  "capability": "optimization",
+  "order": 47,
+  "summary": "One of the largest clothing retailers in the U.S. wanted to transform the omnichannel order management process by using stores as a potential source of order fulfillment. The client wanted to build a robust optimization…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "One of the largest clothing retailers in the U.S. wanted to transform the omnichannel order management process by using stores as a potential source of order fulfillment. The client wanted to build a robust optimization solution that identifies the best store to fulfill an online order.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0010_Layer_6.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "seoTitle": "Data Analytics for Loss Reduction and Yield Optimization",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped with data analytics to reduce loss and optimize yield case for a large ductile iron pipe manufacturer"
+ },
+ {
+  "slug": "data-analytics-to-reduce-loss-and-optimize-yieldcase-for-a-large-ductile-iron-pipe-manufacturer",
+  "title": "Data Analytics to Reduce Loss and Optimize Yieldcase for a Large Ductile Iron Pipe Manufacturer",
+  "listTitle": "Data Analytics to Reduce Loss and Optimize Yieldcase for a Large Ductile Iron Pipe Manufacturer",
+  "industry": "mfg",
+  "order": 48,
+  "summary": "Ductile iron is cast into iron pipes using centrifugal casting machines. These pipes are produced in two types and in various sizes with diameters ranging from 80-800 cm. The process runs 24 hours a day and on multiple…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "Ductile iron is cast into iron pipes using centrifugal casting machines. These pipes are produced in two types and in various sizes with diameters ranging from 80-800 cm. The process runs 24 hours a day and on multiple production lines.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "PROBLEM STATEMENT",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "The client wanted to identify areas where the amount of loss could be reduced using data analytics. This was quantified as a 15% reduction in loss. Three specific areas were identified in regards to this process: availability, performance, and quality.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0011_Layer_5.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Data-Analytics-to-Reduce-Loss-and-Optimize-yieldcase-for-a-Large-Ductile-Iron-Pipe-Manufacturer.pdf",
+  "seoTitle": "Data Analytics for Loss Reduction and Yield Optimization",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped with data analytics to reduce loss and optimize yield case for a large ductile iron pipe manufacturer"
+ },
+ {
+  "slug": "advanced-ai-based-vehicle-scheduling-and-route-optimization",
+  "title": "Advanced AI Based Vehicle Scheduling and Route Optimization",
+  "listTitle": "Advanced AI Based Vehicle Scheduling and Route Optimization",
+  "industry": "retail",
+  "capability": "optimization",
+  "order": 49,
+  "summary": "The client has a significant presence in nearly 48 states across the U.S. and has a collection of single station and multiple stationsbased on the respective size of each region of service. The client wanted a major…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "PROBLEM STATEMENT",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client has a significant presence in nearly 48 states across the U.S. and has a collection of single station and multiple stationsbased on the respective size of each region of service. The client wanted a major upgrade to their existing scheduling solution to accommodate multiple constraints and to provide the schedule in a reasonable amount of time.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "Soothsayer is helping one of largest commercial and residential cleaning companies run its operations more efficiently using advanced analytics. Soothsayer is replacing their existing vehicle scheduling software with a custom designed solution that can handle multiple constraints unique to the client, provide demonstrably better results, could do so in a reasonable amount of time, and could be updated on-the-fly as issues developed that impacted the routing.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0012_Layer_4.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Advanced-AI-Based-Vehicle-Scheduling-and-Route-Optimization.pdf",
+  "seoTitle": "Advanced A.I. Based Vehicle Scheduling and Route Optimization",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped one of largest commercial and residential cleaning companies run its operations more efficiently using advanced analytics."
+ },
+ {
+  "slug": "understanding-internal-plant-processes-effect-on-gas-emissions-using-data-analytics-for-a-large-paper-manufacturer",
+  "title": "Understanding Internal Plant Processes Effect on Gas Emissions Using Data Analytics For a Large, Paper Manufacturer",
+  "listTitle": "Understanding Internal Plant Processes Effect on Gas Emissions Using Data Analytics For a Large, Paper Manufacturer",
+  "industry": "mfg",
+  "order": 50,
+  "summary": "The client, a Fortune 1000 manufacturing company, owns several paper mills. During the paper\u0002making process, pollutants are emitted into the atmosphere. These pollutant emissions are heavily regulated by the EPA…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a Fortune 1000 manufacturing company, owns several paper mills. During the paper\u0002making process, pollutants are emitted into the atmosphere. These pollutant emissions are heavily regulated by the EPA (Environmental Protection Agency), so the client must monitor their emissions to prove that they meet the EPA’s requirements. The client needs to meet government\u0002set pollutant emission limits, as measured at locations outside of the manufacturing site. The regulation puts limits on the frequency and duration that the emissions can cross specific thresholds at these external measurement locations.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "There are a variety of methods the paper mill can use to mitigate the production of the pollutant, including changing operating parameters, temporarily shutting down parts of the process, and introducing a very expensive process additive to their scrubber that pulls the pollutant out of the exhaust. Each of these methods has an associated cost. The scrubbing additive would be prohibitive to operate at high levels 100% of the time.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k7",
+      "text": "The client is interested in gaining a quantitative understanding of how the operating variables and combined source operation conditions impact the pollutant emissions. This will enable the development of control strategies for reducing those emissions. They are also interested in being able to predict when the pollutant gas monitor levels will surpass upper limits based upon operational and weather data so they can implement the control strategies.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0013_Layer_2.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Understanding-Internal-Plant-Processes-Effect-on-Gas-Emissions-Using-Data-Analytics-For-a-Large-Paper-Manufacturer.pdf",
+  "seoTitle": "Understanding Internal Plant Processes’ Effect On Gas Emissions Using Data Analytics",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped in gaining a quantitative understanding of how the operating variables impact the pollutant emissions."
+ },
+ {
+  "slug": "machine-learning-driven-patient-clustering-churn-for-a-large-national-provider-for-autism-support-aba-therapy",
+  "title": "Machine Learning-Driven Patient Clustering & Churn for a Large, National Provider For Autism Support & ABA Therapy",
+  "listTitle": "Machine Learning-Driven Patient Clustering & Churn for a Large, National Provider For Autism Support & ABA Therapy",
+  "industry": "health",
+  "capability": "pattern",
+  "order": 51,
+  "summary": "According to the Autism Support Network, \"ABA (Applied Behavior Analysis) is widely recognized as the single most effective treatment for Autism Spectrum Disorder, and the only treatment shown to lead to substantial…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "According to the Autism Support Network, \"ABA (Applied Behavior Analysis) is widely recognized as the single most effective treatment for Autism Spectrum Disorder, and the only treatment shown to lead to substantial, lasting improvements in the lives of children with autism.\"",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "The healthcare provider for Autism support & ABA therapy has accumulated a wealth of data on its patient, clinicians, treatments, and outcomes. The client desired to leverage this data using machine learning in order to extract patterns leading to patient improvement and to identify intervention mechanisms to positively influence patient outcomes by systematically improving their treatment plans",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Case_Studies_0014_Layer_1.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Machine-Learning-Driven-Patient-Clustering-Churn-for-a-Large-National-Provider-For-Autism-Support-ABA-Therapy.pdf",
+  "seoTitle": "Patient, Clinician Clustering and Churn Rate Estimations",
+  "seoDescription": "Here’s the case study about how Soothsayer Analytics helped to leverage the data using machine learning in order to extract patterns leading to patient improvement"
+ },
+ {
+  "slug": "acetylene-slippage-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics",
+  "title": "Acetylene Slippage Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "listTitle": "Acetylene Slippage Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "industry": "mfg",
+  "capability": "iot",
+  "order": 52,
+  "summary": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/acetylene-slippage.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Acetylene-Slippage-Optimization-for-an-Olefin-Plant-through-Real-Time-Monitoring-and-Predictive-Analytics.pdf",
+  "seoTitle": "Acetylene Slippage Optimization Through Predictive Analytics | Soothsayer Analytics",
+  "seoDescription": "Here is a case study showcasing how Soothsayer Analytics assisted in Acetylene Slippage Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics"
+ },
+ {
+  "slug": "optimizing-cgc-compressor-performance-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics",
+  "title": "Optimizing CGC Compressor Performance for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "listTitle": "Optimizing CGC Compressor Performance for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "industry": "mfg",
+  "order": 53,
+  "summary": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/CGC-Compression.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Optimizing-CGC-Compressor-Performance-for-an-Olefin-Plant-through-Real-Time-Monitoring-and-Predictive-Analytics.pdf",
+  "seoTitle": "Optimizing CGC Compressor Performance Through Predictive Analytics | Soothsayer Analytics",
+  "seoDescription": "Here is a case study showcasing how Soothsayer Analytics assisted in optimizing CGC compressor performance for an Olefin Plant through Real-Time Monitoring And Predictive Analytics"
+ },
+ {
+  "slug": "cwt-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics",
+  "title": "CWT Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "listTitle": "CWT Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "industry": "mfg",
+  "order": 54,
+  "summary": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/CWT-Optimization.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/CWT-Optimization-for-an-Olefin-Plant-through-Real-Time-Monitoring-and-Predictive-Analytics.pdf",
+  "seoTitle": "CWT Optimization Through Predictive Analytics | Soothsayer Analytics",
+  "seoDescription": "Here is a case study showcasing how Soothsayer Analytics assisted in CWT optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics"
+ },
+ {
+  "slug": "debutanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics",
+  "title": "Debutanizer Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "listTitle": "Debutanizer Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "industry": "mfg",
+  "order": 55,
+  "summary": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/debutanizer.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Debutanizer-Optimization-for-an-Olefin-Plant-through-Real-Time-Monitoring-and-Predictive-Analytics.pdf",
+  "seoTitle": "Debutanizer Optimization Through Predictive Analytics | Soothsayer Analytics",
+  "seoDescription": "Here is a case study showcasing how Soothsayer Analytics assisted in debutanizer optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics"
+ },
+ {
+  "slug": "deethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics",
+  "title": "Deethanizer Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "listTitle": "Deethanizer Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "industry": "mfg",
+  "order": 56,
+  "summary": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/Deethanizer.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Deethanizer-Optimization-for-an-Olefin-Plant-through-Real-Time-Monitoring-and-Predictive-Analytics.pdf",
+  "seoTitle": "Optimizing Deethanizers with Real-Time Monitoring & Analytics",
+  "seoDescription": "Discover how real-time monitoring and predictive analytics were used to optimize deethanizers in an olefin plant, boosting efficiency and performance in chemical production."
+ },
+ {
+  "slug": "demethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics",
+  "title": "Demethanizer Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "listTitle": "Demethanizer Optimization for an Olefin Plant through Real-Time Monitoring and Predictive Analytics",
+  "industry": "mfg",
+  "order": 57,
+  "summary": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for…",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k2",
+    "style": "h4",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k1",
+      "text": "THE BACKGROUND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k3",
+      "text": "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k5",
+      "text": "An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "cover": {
+   "src": "/public/home/assets/case-studies-images/demethanizer.webp",
+   "width": 266,
+   "height": 384,
+   "alt": ""
+  },
+  "pdf": "/public/home/assets/documents/Demethanizer_Optimization_for_an_Olefin_Plant_through_Real-Time_Monitoring_and_Predictive_Analytics.pdf",
+  "seoTitle": "Optimizing Olefin Plant Demethanizers with Real-Time Data",
+  "seoDescription": "Discover how real-time monitoring and predictive analytics optimize demethanizer performance in olefin plants, enhancing efficiency and reducing costs."
+ }
+]

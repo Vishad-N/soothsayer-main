@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useMemo, useState, type ReactNode } from "react";
-import type { IndustryKey } from "@/lib/data";
+import type { CaseStudy, IndustryKey } from "@/lib/data";
 
 export type Filter = IndustryKey | "all";
 
@@ -13,6 +13,7 @@ export const SHORT: Record<IndustryKey, string> = {
 };
 
 interface State {
+  cases: readonly CaseStudy[];
   filter: Filter;
   setFilter: (f: Filter) => void;
   query: string;
@@ -22,10 +23,10 @@ interface State {
 const Context = createContext<State | null>(null);
 
 /** The industry filter is shared by the dot field and the library; the search text belongs to the library. */
-export function CaseFilterProvider({ children }: { children: ReactNode }) {
+export function CaseFilterProvider({ cases, children }: { cases: readonly CaseStudy[]; children: ReactNode }) {
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
-  const value = useMemo(() => ({ filter, setFilter, query, setQuery }), [filter, query]);
+  const value = useMemo(() => ({ cases, filter, setFilter, query, setQuery }), [cases, filter, query]);
   return <Context value={value}>{children}</Context>;
 }
 

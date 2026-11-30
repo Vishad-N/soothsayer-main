@@ -1,0 +1,88 @@
+/* The enquiry, download and application forms. Every selector starts at .fx, so nothing leaks. */
+.fx-card {
+  background: #fff;
+  color: var(--text);
+  border-radius: 28px;
+  padding: clamp(22px,3.4vw,44px);
+  box-shadow: 0 50px 70px -40px rgba(6,31,49,.7);
+}
+.fx-card p { color: var(--muted); }
+.fx-section {
+  display: grid;
+  grid-template-columns: minmax(0,5fr) minmax(0,7fr);
+  gap: 36px 64px;
+  align-items: start;
+}
+.fx-section > div > p { margin-top: 20px; font-size: 19px; }
+.s-steel .fx-section > div:first-child p { color: #fff; }
+.fx-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px 20px;
+}
+.fx-wide { grid-column: 1 / -1; }
+.fx-wide:empty { display: none; }
+.fx-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.fx-field > label { font-weight: 700; font-size: 15.5px; }
+.fx-field > label small { font-weight: 400; color: var(--muted); }
+.fx .fx-hint, .fx .fx-note { margin: 0; font-size: 15px; }
+.fx-field input:not([type=checkbox]), .fx-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  font-size: max(1rem,1em);
+  background: #fff;
+  /* 3:1 against white, so the edge of the field can be seen */
+  border: 1.5px solid #6F828F;
+  border-radius: 12px;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+.fx-field textarea { resize: vertical; }
+.fx-field input:focus-visible, .fx-field textarea:focus-visible { outline: 3px solid var(--steel); outline-offset: 1px; }
+.fx-field input[aria-invalid=true], .fx-field textarea[aria-invalid=true] { border-color: #C8153F; background: #FFF5F7; }
+.fx .fx-error { display: flex; gap: 8px; align-items: baseline; margin: 0; font-size: 14.5px; font-weight: 700; color: #B01037; }
+.fx-error b {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #B01037;
+  color: #fff;
+  font-size: 12px;
+}
+.fx .fx-consent { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; font-size: 15px; padding-block: 6px; }
+.fx-consent input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--steel); }
+.fx-pot { position: absolute !important; left: -200vw; width: 1px; height: 1px; opacity: 0; }
+.fx .fx-failed {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border-left: 5px solid #B01037;
+  background: #FFF0F3;
+  color: var(--text);
+}
+.fx .btn { --liq: var(--ink); --fgh: #fff; }
+.fx .btn:disabled { cursor: progress; opacity: .65; }
+.fx .btn:disabled::before { translate: 0 calc(100% - 7px); }
+.fx-sent > h3 { margin-bottom: 12px; }
+.fx-sent > h3:focus { outline: 0; }
+.fx-sent > .btn { margin-top: 8px; }
+/* the success message arrives once, so a short entrance helps it read as a change */
+.fx-sent {
+  transition: opacity .22s cubic-bezier(.23,1,.32,1), transform .22s cubic-bezier(.23,1,.32,1);
+  @starting-style { opacity: 0; transform: translateY(8px); }
+}
+.fx-summary { display: grid; gap: 6px; margin-bottom: 20px; }
+.fx-summary a { color: inherit; }
+@media (max-width:900px) {
+  .fx-section { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width:560px) {
+  .fx-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion:reduce) {
+  /* keep the fade, drop the movement */
+  .fx-sent { transition: opacity .2s ease !important; @starting-style { transform: none; } }
+}

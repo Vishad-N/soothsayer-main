@@ -44,16 +44,16 @@ export function dividerMarkup(kind: DividerKind, from: Surface, to: Surface): st
       break;
     }
     case "histogram": {
-      const count = 60, bw = W / count;
-      for (const [layer, op, lift] of [[0, 0.35, 34], [1, 1, 0]]) {
-        for (let i = 0; i < count; i++) {
-          const u = i / (count - 1);
-          let h = 20 + 70 * Math.exp(-(((u - 0.28) / 0.14) ** 2)) + 100 * Math.exp(-(((u - 0.76) / 0.1) ** 2));
-          h = Math.min(h * r.uniform(0.82, 1.08) + lift * r.uniform(0.3, 1), 146);
-          const move = layer ? "" : ` class="dv-bar" style="animation-delay:${(-(i % 11) * 0.35).toFixed(2)}s"`;
-          o.push(`<rect${move} x="${n1(i * bw)}" y="${n1(H - h)}" width="${n1(bw + (layer ? 0.6 : -5))}" height="${n1(h)}" fill="${t}" opacity="${op}"/>`);
-        }
-      }
+      /* the shape of a distribution with two peaks, drawn as its smooth curve over a softer copy */
+      const height = (x: number) => {
+        const u = x / W;
+        return 24 + 52 * Math.exp(-(((u - 0.28) / 0.15) ** 2)) + 84 * Math.exp(-(((u - 0.76) / 0.12) ** 2));
+      };
+      const xs = range(0, W + 12, 12);
+      const back = xs.map((x): Point => [x, H - Math.min(142, height(x - 60) + 24)]);
+      o.push(`<path d="${path(back)} L${W} 150 L0 150Z" fill="${t}" opacity=".35"/>`);
+      o.push(`<path d="${path(back)}" fill="none" stroke="${sec}" stroke-width="1.5" opacity=".55"/>`);
+      o.push(`<path d="${path(xs.map((x): Point => [x, H - height(x)]))} L${W} 150 L0 150Z" fill="${t}"/>`);
       break;
     }
     case "halftone": {
@@ -94,16 +94,15 @@ export function dividerMarkup(kind: DividerKind, from: Surface, to: Surface): st
       break;
     }
     case "signal": {
-      const pts: Point[] = [], smooth: Point[] = [];
-      for (const x of range(0, W + 7, 7)) {
-        const u = Math.min(1, x / W);
-        const s = 92 - 34 * Math.sin(u * Math.PI * 2.1) - 20 * u;
-        const noise = r.uniform(-1, 1) * 44 * (1 - u) ** 1.7;
-        pts.push([x, Math.max(8, Math.min(146, s + noise))]);
-        smooth.push([x, s - 14]);
+      /* a trend with two softer readings of it above, all smooth */
+      const trend = (x: number) => 94 - 32 * Math.sin((x / W) * Math.PI * 2.1) - 20 * (x / W);
+      const layers: [lift: number, shift: number, op: number][] = [[28, 150, 0.2], [14, 75, 0.42], [0, 0, 1]];
+      for (const [lift, shift, op] of layers) {
+        const pts = range(0, W + 12, 12).map((x): Point => [x, Math.max(10, trend(x + shift) - lift)]);
+        o.push(`<path d="${path(pts)} L${W} 150 L0 150Z" fill="${t}" opacity="${op}"/>`);
       }
-      o.push(`<path d="${path(pts)} L${W} 150 L0 150Z" fill="${t}"/>`);
-      o.push(`<path class="dv-draw" d="${path(smooth)}" fill="none" stroke="${acc}" stroke-width="2.5"/>`);
+      const above = range(0, W + 12, 12).map((x): Point => [x, Math.max(8, trend(x) - 15)]);
+      o.push(`<path class="dv-draw" d="${path(above)}" fill="none" stroke="${acc}" stroke-width="2.5"/>`);
       break;
     }
     case "learning": {
@@ -124,12 +123,9 @@ export function dividerMarkup(kind: DividerKind, from: Surface, to: Surface): st
       break;
     }
     case "ruler": {
-      for (let i = 0; i < 145; i++) {
-        const h = i % 10 === 0 ? 96 : i % 5 === 0 ? 58 : 30;
-        o.push(`<rect x="${i * 10}" y="${128 - h}" width="${i % 10 === 0 ? 4 : 2}" height="${h}" fill="${t}"/>`);
-      }
-      o.push(`<rect x="0" y="126" width="${W}" height="26" fill="${t}"/>`);
-      o.push(`<g class="dv-slide"><path d="M1010 8 l11 18 h-22z" fill="${acc}" transform="rotate(180 1010 17)"/></g>`);
+      /* one long, shallow sweep with a fine line following it */
+      o.push(`<path d="M0 92 C 330 140, 760 36, 1440 74 L1440 150 L0 150Z" fill="${t}"/>`);
+      o.push(`<path d="M0 76 C 330 124, 760 20, 1440 58" fill="none" stroke="${sec}" stroke-width="1.5" opacity=".6"/>`);
       break;
     }
     case "network": {

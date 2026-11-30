@@ -1,0 +1,114 @@
+/* /predictive-analytics only. Scoped to .p-predictive. */
+
+/* ---------- hero: headline, introduction and button stay on the first screen ---------- */
+:where(.p-predictive) section.ph { padding-top: clamp(108px,17svh,140px); }
+:where(.p-predictive) section.ph h1 { font-size: clamp(36px,min(5.4vw,9.6svh),72px); }
+:where(.p-predictive) section.ph .lede { margin-top: 18px; }
+:where(.p-predictive) section.ph .ph-actions { margin-top: 26px; }
+:where(.p-predictive) section.ph .ph-split { grid-template-columns: minmax(0,6fr) minmax(0,6fr); }
+:where(.p-predictive) figure.ph-art { padding: 0; background: none; overflow: visible; }
+
+/* ---------- the board: no frame around it, so it reads as an object rather than another chart ---------- */
+:where(.p-predictive) .ob { display: grid; justify-items: center; width: min(100%,500px); margin-inline: auto; }
+:where(.p-predictive) .ob svg { display: block; width: auto; max-width: 100%; height: auto; max-height: max(340px,min(500px,calc(100svh - 285px))); overflow: visible; filter: drop-shadow(0 34px 40px rgba(0,0,0,.45)); }
+:where(.p-predictive) .ob-switch { display: flex; gap: 4px; margin-bottom: 14px; padding: 4px; border: 1px solid var(--line-d); border-radius: 999px; background: rgba(3,12,22,.72); }
+:where(.p-predictive) .ob-switch button { min-height: 38px; padding: 8px 16px; border: 0; border-radius: 999px; background: none; color: var(--muted-d); font: 700 14px/1.2 var(--body); cursor: pointer; transition: background-color .18s ease, color .18s ease, transform .16s cubic-bezier(.23,1,.32,1); }
+:where(.p-predictive) .ob-switch button[aria-pressed=true] { background: var(--ice); color: var(--deep); }
+:where(.p-predictive) .ob-switch button:active { transform: scale(.97); }
+@media (hover:hover) and (pointer:fine) {
+  :where(.p-predictive) .ob-switch button[aria-pressed=false]:hover { color: #fff; background: rgba(170,222,239,.12); }
+}
+:where(.p-predictive) .ob-back { fill: rgba(74,165,204,.07); stroke: rgba(170,222,239,.14); }
+:where(.p-predictive) .ob-glass { fill: url(#ob-glass); stroke: rgba(170,222,239,.34); stroke-width: 1.2; }
+:where(.p-predictive) .ob-shine { fill: none; stroke: rgba(255,255,255,.34); stroke-width: 1.4; stroke-linecap: round; }
+:where(.p-predictive) .ob-wall { stroke: rgba(170,222,239,.16); }
+:where(.p-predictive) .ob-floor { stroke: rgba(170,222,239,.55); stroke-width: 2; stroke-linecap: round; }
+:where(.p-predictive) .ob-peg { fill: #AADEEF; opacity: .55; }
+:where(.p-predictive) .ob-ghost { fill: none; stroke: #fff; stroke-width: 1.8; stroke-dasharray: 5 6; opacity: .78; }
+/* upright, the gate lets beads fall either way; tipped, it leans them to the right */
+:where(.p-predictive) .ob-gate { transform-origin: 240px 68px; transition: transform .45s cubic-bezier(.77,0,.175,1); }
+:where(.p-predictive) .ob-gate rect { fill: #6F94AC; transition: fill .2s ease; }
+:where(.p-predictive) .ob-gate circle { fill: var(--deep); stroke: var(--ice); stroke-width: 2.5; }
+:where(.p-predictive) .ob.acted .ob-gate { transform: rotate(-34deg); filter: drop-shadow(0 0 8px rgba(139,227,242,.75)); }
+:where(.p-predictive) .ob.acted .ob-gate rect { fill: #8BE3F2; }
+:where(.p-predictive) .ph .ob p { margin: 0; }
+:where(.p-predictive) .ph .ob p.ob-ends { display: flex; justify-content: space-between; width: min(100%,430px); margin-top: 8px; font: 500 12px/1.4 var(--mono); color: var(--muted-d); }
+:where(.p-predictive) .ob-ends span:last-child { color: #8BE3F2; }
+:where(.p-predictive) .ph .ob p.ob-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; width: min(100%,430px); margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line-d); font-size: 13.5px; color: var(--muted-d); }
+:where(.p-predictive) .ob-foot > span:last-child { font: 500 11.5px/1.8 var(--mono); }
+:where(.p-predictive) .ob-key { display: inline-flex; align-items: center; gap: 8px; }
+:where(.p-predictive) .ob-key i { width: 20px; border-top: 2px dashed #fff; }
+
+/* ---------- keys of the examples ---------- */
+:where(.p-predictive) .pa-keys { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+:where(.p-predictive) .pa-keys li { display: flex; align-items: center; gap: 8px; }
+:where(.p-predictive) .pa-keys i { flex: none; width: 18px; height: 10px; border-radius: 5px; }
+:where(.p-predictive) .pa-keys .k-past { height: 4px; background: var(--steel); }
+:where(.p-predictive) .pa-keys .k-range { background: rgba(74,165,204,.42); }
+:where(.p-predictive) .pa-keys .k-limit { height: 0; border-top: 2px dashed var(--steel); border-radius: 0; }
+:where(.p-predictive) .pa-keys .k-dot { width: 10px; background: var(--steel); }
+:where(.p-predictive) .pa-keys .k-ring { width: 12px; height: 12px; border: 2px solid var(--steel); border-radius: 50%; }
+
+/* ---------- the three examples ---------- */
+:where(.p-predictive) .pa-statement { max-width: 52ch; margin: 0 0 clamp(36px,5vw,60px); font-size: clamp(20px,2.1vw,29px); line-height: 1.5; text-wrap: pretty; }
+:where(.p-predictive) .s-white p.pa-statement { color: var(--ink); }
+:where(.p-predictive) .pa-examples { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 40px 24px; }
+:where(.p-predictive) .pa-examples h2 { margin-top: 20px; font: 600 clamp(20px,1.8vw,25px)/1.2 var(--display); }
+:where(.p-predictive) .pa-examples .pa-keys { margin-top: 10px; }
+/* .s gives a dark surface its depth; a framed panel needs none of a section's padding or edge fades */
+:where(.p-predictive) .pa-stage.s-deep { padding: 18px; border-radius: 22px; overflow: hidden; background-color: var(--deep); background-image: var(--depth-glows), var(--depth-night); }
+:where(.p-predictive) .pa-art svg { display: block; width: 100%; height: auto; }
+:where(.p-predictive) .s-white p.pa-note { margin: 32px 0 0; font: 400 12px/1.6 var(--mono); }
+
+:where(.p-predictive) .pa-art .person { fill: rgba(170,222,239,.42); }
+:where(.p-predictive) .pa-art .person.top { fill: #8BE3F2; }
+:where(.p-predictive) .pa-art .ahead { fill: rgba(74,165,204,.24); stroke: rgba(170,222,239,.3); }
+:where(.p-predictive) .pa-art .ahead.top { fill: rgba(139,227,242,.38); stroke: #8BE3F2; }
+:where(.p-predictive) .pa-art .so-far { fill: #fff; opacity: .88; }
+:where(.p-predictive) .pa-art .floor { stroke: rgba(170,222,239,.25); }
+:where(.p-predictive) .pa-art .limit { stroke: var(--ice); stroke-width: 2; stroke-dasharray: 3 6; }
+:where(.p-predictive) .pa-art .now { stroke: var(--sky); stroke-width: 1.5; }
+:where(.p-predictive) .pa-art .window { fill: rgba(74,165,204,.2); }
+:where(.p-predictive) .pa-art .wear { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; }
+:where(.p-predictive) .pa-art .next { fill: none; stroke: #8BE3F2; stroke-width: 3; stroke-dasharray: 7 6; }
+:where(.p-predictive) .pa-art .chance { fill: rgba(139,227,242,.4); }
+:where(.p-predictive) .pa-art .today { fill: #fff; }
+:where(.p-predictive) .pa-art .breach { fill: var(--deep); stroke: #8BE3F2; stroke-width: 3; }
+:where(.p-predictive) .pa-art .option rect { fill: rgba(74,165,204,.26); }
+:where(.p-predictive) .pa-art .option circle { fill: var(--ice); }
+:where(.p-predictive) .pa-art .option.best rect { fill: rgba(139,227,242,.38); }
+:where(.p-predictive) .pa-art .option.best circle { fill: #fff; }
+:where(.p-predictive) .pa-art .pick { fill: none; stroke: #8BE3F2; stroke-width: 2.5; }
+
+/* entrances wait until the drawing is first near the screen */
+:where(.p-predictive) .pa-art .pa-grow { transform-box: fill-box; transform-origin: left; animation: pa-grow .7s cubic-bezier(.23,1,.32,1) var(--d,0s) backwards; }
+:where(.p-predictive) .pa-art .pa-draw { stroke-dasharray: 1; animation: pa-draw .8s cubic-bezier(.77,0,.175,1) backwards; }
+:where(.p-predictive) .pa-art .pa-in { animation: pa-fade .5s ease var(--d,0s) backwards; }
+:where(.p-predictive) .pa-art[data-watched]:not(.on) :is(.pa-grow,.pa-draw,.pa-in) { animation-play-state: paused; }
+
+@keyframes pa-draw { from { stroke-dashoffset: 1; } }
+@keyframes pa-fade { from { opacity: 0; } }
+@keyframes pa-grow { from { transform: scaleX(.15); opacity: 0; } }
+
+/* ---------- enquiry ---------- */
+:where(.p-predictive) .pa-enquiry .fx-section > div:first-child { position: sticky; top: 110px; }
+:where(.p-predictive) .pa-enquiry .fx-card { padding: clamp(20px,2.6vw,34px); }
+:where(.p-predictive) .pa-enquiry .fx-grid { gap: 14px 18px; }
+:where(.p-predictive) .pa-enquiry .fx-field textarea { height: 88px; }
+:where(.p-predictive) .pa-asks { margin: 32px 0 0; }
+:where(.p-predictive) .pa-asks div { display: grid; grid-template-columns: 92px minmax(0,1fr); gap: 14px; align-items: baseline; padding-block: 15px; border-top: 1px solid var(--line-d); }
+:where(.p-predictive) .pa-asks dt { font: 600 19px/1.3 var(--display); color: #fff; }
+:where(.p-predictive) .pa-asks dd { margin: 0; color: #E3F1F8; }
+:where(.p-predictive) .pa-enquiry .fx-section > div:first-child p.pa-mail { margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--line-d); font-size: 16px; }
+:where(.p-predictive) .pa-mail a { font-weight: 700; text-underline-offset: 4px; overflow-wrap: anywhere; }
+
+@media (max-width:900px) {
+  :where(.p-predictive) section.ph .ph-split { grid-template-columns: minmax(0,1fr); }
+  :where(.p-predictive) figure.ph-art { max-width: 600px; width: 100%; }
+  :where(.p-predictive) .pa-examples { grid-template-columns: minmax(0,1fr); max-width: 520px; }
+  :where(.p-predictive) .pa-enquiry .fx-section > div:first-child { position: static; }
+}
+@media (prefers-reduced-motion:reduce) {
+  :where(.p-predictive) :is(.pa-grow,.pa-draw,.pa-in) { animation: none !important; }
+  :where(.p-predictive) :is(.ob-gate,.ob-switch button) { transition: none !important; }
+}

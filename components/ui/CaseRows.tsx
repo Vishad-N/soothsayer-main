@@ -1,4 +1,4 @@
-import { INDUSTRIES, caseUrl, type CaseStudy } from "@/lib/data";
+import { INDUSTRIES, caseHref, type CaseStudy } from "@/lib/data";
 import { ArrowIcon } from "./ArrowIcon";
 import { SmartLink } from "./SmartLink";
 
@@ -11,7 +11,7 @@ export function CaseRows({ cases, withTag = false, isHidden }: {
 }) {
   return cases.map((c) => (
     <li key={c.slug} data-ind={c.industry} hidden={isHidden?.(c)}>
-      <SmartLink href={caseUrl(c.slug)}>
+      <SmartLink href={caseHref(c.slug)}>
         <span>{c.title}</span>
         {withTag && <em>{INDUSTRIES[c.industry].name}</em>}
         <ArrowIcon />

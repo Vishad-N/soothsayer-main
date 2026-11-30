@@ -1,10 +1,12 @@
 /* The six industry pages: the copy from the client document joined to the choices about how each is shown. */
 import type { DividerKind } from "./art/dividers";
 import type { SectorKey } from "./art/industry";
-import { CASES, caseUrl } from "./data";
+import { caseHref, type CaseStudy } from "./data";
 import { INDUSTRY_COPY, type IndustryCopy } from "./industry-copy";
 
 export interface Story { sector?: string; headline: string; body?: string; href?: string }
+/** A story before its case study has been looked up. */
+type PlannedStory = Omit<Story, "headline" | "href"> & { headline?: string; slug?: string };
 
 export interface Industry extends Omit<IndustryCopy, "stories"> {
   href: string;
@@ -13,17 +15,11 @@ export interface Industry extends Omit<IndustryCopy, "stories"> {
   /** The divider under the hero, so neighbouring pages do not open the same way. */
   divider: DividerKind;
   /** The document calls the bullets capability categories, except where they report results. */
-  bullets: "capabilities" | "results";
-  /** Read out to screen readers in place of the hero diagram. */
-  artLabel: string;
-  stories: Story[];
+  bullets: "capabilities" | "results";artLabel: string;
+  /** The words picked out in a headline that has no second sentence. They must end the headline. */
+  mark?: string;
+  stories: PlannedStory[];
 }
-
-const study = (slug: string) => {
-  const found = CASES.find((c) => c.slug === slug);
-  if (!found) throw new Error(`Unknown case study: ${slug}`);
-  return { headline: found.title, href: caseUrl(found.slug) };
-};
 
 /* The document marks its stories as candidates to be confirmed and linked. Only the stories whose subject
    plainly matches a study in the library are linked; confirm these and add the rest when they are agreed. */
@@ -44,10 +40,10 @@ const MANUFACTURING_STUDIES = [
   "multilingual-legal-assistance-chatbot-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors",
 ];
 
-type Look = Pick<Industry, "key" | "divider" | "bullets" | "artLabel">;
+type Look = Pick<Industry, "key" | "divider" | "bullets" | "artLabel" | "mark">;
 
 const LOOKS: Record<string, Look> = {
-  manufacturing: { key: "mfg", divider: "signal", bullets: "results", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
+  manufacturing: { key: "mfg", divider: "signal", bullets: "results", mark: "better decisions.", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
   energy: { key: "energy", divider: "network", bullets: "capabilities", artLabel: "Diagram: many grid cases are screened and a few are set aside for an engineer to review." },
   "supply-chain-retail": { key: "retail", divider: "histogram", bullets: "capabilities", artLabel: "Diagram: a demand forecast with its range, compared with last year's plan." },
   finance: { key: "finance", divider: "steps", bullets: "capabilities", artLabel: "Diagram: incoming documents are matched to the ledger and the one that disagrees goes to a person." },
@@ -60,11 +56,16 @@ export const INDUSTRY_PAGES: readonly Industry[] = INDUSTRY_COPY.map((copy) => (
   ...LOOKS[copy.slug],
   href: `/industries/${copy.slug}`,
   stories: copy.slug === "manufacturing"
-    ? MANUFACTURING_STUDIES.map(study)
-    : copy.stories.map((s) => {
-      const slug = STORY_LINKS[`${copy.slug}/${s.sector}`];
-      return { ...s, href: slug ? study(slug).href : undefined };
-    }),
+    ? MANUFACTURING_STUDIES.map((slug) => ({ slug }))
+    : copy.stories.map((s) => ({ ...s, slug: STORY_LINKS[`${copy.slug}/${s.sector}`] })),
 }));
+
+/** Joins each story to its case study. A story with no words of its own needs a published study. */
+export const storiesFor = (industry: Industry, cases: readonly CaseStudy[]): Story[] =>
+  industry.stories.flatMap(({ slug, headline, ...story }) => {
+    const found = slug ? cases.find((c) => c.slug === slug) : undefined;
+    const title = headline ?? found?.title;
+    return title ? [{ ...story, headline: title, href: found ? caseHref(found.slug) : undefined }] : [];
+  });
 
 export const industryBySlug = (slug: string) => INDUSTRY_PAGES.find((i) => i.slug === slug);
