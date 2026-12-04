@@ -1,6 +1,8 @@
 /**
  * Copy for the six industry pages, from "Soothsayer Website Industry Pages" dated 24 November 2026.
  * Generated from that document so the wording matches it. Layout choices live in lib/industries.ts.
+ * Healthcare, Finance and Insurance follow their later "Industry Page: Copy and Layout" documents (3 December 2026),
+ * which add the sections in `extended`. The same layout is meant for all six; add `extended` as each one's copy arrives.
  */
 
 export interface IndustryCopy {
@@ -10,6 +12,31 @@ export interface IndustryCopy {
   work: { lead?: string; areas: { theme: string; heading: string; body: string; points: string[] }[] };
   stories: { sector: string; headline: string; body: string }[];
   cta: { heading: string; button: string };
+  extended?: ExtendedCopy;
+}
+
+export interface Titled { title: string; items: string[] }
+export interface ExtendedCopy {
+  eyebrow: string;
+  /** The line set in bold under the headline. */
+  lead: string;
+  results: { figure: string; text: string }[];
+  production: { heading: string; intro: string; cards: { title: string; text: string }[]; bandStrong: string; band: string };
+  functions: {
+    heading: string; intro: string;
+    segments: { name: string; uses: string[]; see: string }[];
+    center: { name: string; text: string; see: string };
+  };
+  systems: {
+    heading: string; intro: string;
+    sources: { title: string; groups: Titled[] };
+    connect: { title: string; groups: Titled[] };
+    cloud: { title: string; foundation: { title: string; text: string }; ai: { title: string; items: string[] } };
+    results: { title: string; groups: Titled[] };
+    securityStrong: string; security: string;
+  };
+  directory: { heading: string; intro: string; cards: Titled[]; after: string; small: string };
+  storiesLink: string;
 }
 
 export const INDUSTRY_COPY: readonly IndustryCopy[] = [
@@ -385,8 +412,8 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
       "areas": [
         {
           "theme": "The plan",
-          "heading": "Planning cycles have shortened while the questions have got harder.",
-          "body": "Boards want a view that reflects this quarter's conditions, not a budget set last autumn. Revenue depends on drivers that sit outside the ERP: commodity prices, currency, PMI, weather and customer behavior. Forecasting from those drivers, business unit by business unit, lets finance answer a scenario question in the meeting it is asked in.",
+          "heading": "Planning cycles have shortened while the questions have gotten harder.",
+          "body": "Boards want a view that reflects this quarter's conditions, not a budget set last fall. Revenue depends on drivers that sit outside the ERP: commodity prices, currency, PMI, weather and customer behavior. Forecasting from those drivers, business unit by business unit, lets finance answer a scenario question in the meeting it is asked in.",
           "points": [
             "Revenue and demand forecasting by business unit",
             "Driver-based planning and scenario testing",
@@ -488,11 +515,314 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
     },
     "title": "AI for Finance and Accounting: Planning, Ledger, Working Capital and Spend | Soothsayer Analytics",
     "description": "AI for finance and accounting teams. Revenue forecasting, invoice and sales order processing, reconciliation and close acceleration, late payment prediction, transaction scoring and spend analytics, built on the ERP records you already hold.",
-    "h1": "Finance is asked to predict further ahead and close faster. AI makes both possible.",
+    "h1": "Enterprise AI that reaches the ledger.",
     "subhead": "We help finance, accounting and risk teams forecast revenue, process invoices and orders, predict late payment and shorten the close.",
-    "body": "Finance carries more than reporting now. Planning cycles have shortened, working capital matters again, and the same teams are expected to answer scenario questions in hours rather than weeks. Underneath that, the ledger still runs on invoices, orders and remittances that arrive in whatever format a counterparty chooses to send, and on reconciliations done by hand. Models can read that record continuously, so the team spends its time on judgment and not on assembly.",
+    "body": "Planning cycles have shortened, working capital matters again, and the same teams are expected to answer scenario questions in hours rather than weeks. Underneath that, the ledger still runs on invoices, orders and remittances that arrive in whatever format a counterparty chooses to send, and on reconciliations done by hand. AI can read that record continuously, so the team spends its time on judgment and not on assembly.",
     "primary": "See what we work on",
-    "secondary": "Bring us a problem and we check your data"
+    "secondary": "Bring us a problem and we check your data",
+    "extended": {
+      "eyebrow": "Finance",
+      "lead": "Finance is asked to predict further ahead and close faster. AI makes both possible.",
+      "results": [
+        {
+          "figure": "99%",
+          "text": "less manual work on 1,500 supplier invoices a week"
+        },
+        {
+          "figure": "3 hours",
+          "text": "between reporting refreshes, where the monthly close took 8 to 12 days"
+        },
+        {
+          "figure": "Within 8%",
+          "text": "revenue forecast accuracy in every business unit"
+        }
+      ],
+      "production": {
+        "heading": "Built to reach production.",
+        "intro": "AI pilots in finance stall for the same three reasons. We built how we work around all three.",
+        "cards": [
+          {
+            "title": "Your data lives in many systems",
+            "text": "ERP, bank files, inboxes, planning tools and spreadsheets. We connect to them where they are, old and new."
+          },
+          {
+            "title": "Real work is full of exceptions",
+            "text": "Every invoice, payment and account ends up named: matched, waiting, or with a person and the reason. Posting stays with your team."
+          },
+          {
+            "title": "Someone has to own it after go-live",
+            "text": "Suppliers, customers and formats change every month. We keep it accurate, or hand it to your team, code and all."
+          }
+        ],
+        "bandStrong": "We do not start from a blank page.",
+        "band": "We build on components already running in production for other clients, so the first version runs on your data sooner and goes live with fewer surprises."
+      },
+      "functions": {
+        "heading": "AI across your operation.",
+        "intro": "Eight parts of the finance function, one knowledge assistant at the center. Select one to see where AI goes to work.",
+        "segments": [
+          {
+            "name": "Planning and FP&A",
+            "uses": [
+              "Revenue forecasting by business unit",
+              "Scenario testing",
+              "Cost and margin forecasting"
+            ],
+            "see": "The plan"
+          },
+          {
+            "name": "Accounts Payable",
+            "uses": [
+              "Invoice capture and three-way match",
+              "Non-PO approvals",
+              "Duplicate and error checks"
+            ],
+            "see": "The ledger"
+          },
+          {
+            "name": "Order to Cash",
+            "uses": [
+              "Sales order processing",
+              "Cash application",
+              "Customer master matching"
+            ],
+            "see": "The ledger"
+          },
+          {
+            "name": "Credit and Collections",
+            "uses": [
+              "Late payment prediction",
+              "Collections prioritization",
+              "Dispute analysis"
+            ],
+            "see": "The cash"
+          },
+          {
+            "name": "Close and Reporting",
+            "uses": [
+              "Account and intercompany reconciliation",
+              "Variance explanation",
+              "Management reporting"
+            ],
+            "see": "The close"
+          },
+          {
+            "name": "Treasury",
+            "uses": [
+              "Cash flow forecasting",
+              "DSO forecasting",
+              "Payment terms decisions"
+            ],
+            "see": "The cash"
+          },
+          {
+            "name": "Audit, Risk and Compliance",
+            "uses": [
+              "Transaction scoring",
+              "Control monitoring",
+              "Regulatory evidence"
+            ],
+            "see": "The exposure"
+          },
+          {
+            "name": "Procurement and Spend",
+            "uses": [
+              "Spend classification",
+              "Supplier price benchmarking",
+              "Contract extraction"
+            ],
+            "see": "The spend"
+          }
+        ],
+        "center": {
+          "name": "Finance knowledge assistant",
+          "text": "Answers from accounting policies, contracts and close checklists, with the source shown.",
+          "see": "The ledger"
+        }
+      },
+      "systems": {
+        "heading": "Works with the systems you already run.",
+        "intro": "If it holds data, we connect to it. AI works on your data where it already lives, and results go back into the tools your people use every day.",
+        "sources": {
+          "title": "Your systems",
+          "groups": [
+            {
+              "title": "Ledger and operations",
+              "items": [
+                "ERP and general ledger",
+                "AP, AR and expense tools",
+                "Billing and order systems",
+                "Procurement and contracts"
+              ]
+            },
+            {
+              "title": "Planning and control",
+              "items": [
+                "Planning and consolidation",
+                "Close and reconciliation",
+                "Treasury and banks",
+                "Audit and GRC tools"
+              ]
+            },
+            {
+              "title": "Documents and people",
+              "items": [
+                "Invoices, orders and remittances",
+                "Bank statements and lockbox files",
+                "Contracts and policies",
+                "Email inboxes and spreadsheets"
+              ]
+            }
+          ]
+        },
+        "connect": {
+          "title": "Connect",
+          "groups": [
+            {
+              "title": "How data comes in",
+              "items": [
+                "APIs and web services",
+                "Database connectors",
+                "BAI2, camt.053, MT940 and lockbox files",
+                "File exports, EDI and secure transfer",
+                "Email and document intake"
+              ]
+            },
+            {
+              "title": "How it runs",
+              "items": [
+                "Batch, scheduled or real time",
+                "Read-only access to source systems",
+                "Human approval before anything is written back"
+              ]
+            }
+          ]
+        },
+        "cloud": {
+          "title": "Data and AI on your cloud",
+          "foundation": {
+            "title": "Data foundation",
+            "text": "Cleaned, linked and governed data. Azure, Microsoft Fabric, Databricks, Snowflake, AWS or Google Cloud."
+          },
+          "ai": {
+            "title": "AI across the operation",
+            "items": [
+              "Predict: revenue, late payment, cash",
+              "Optimize: collections, terms, spend",
+              "See: scanned documents and stamps",
+              "Read: invoices, orders, remittances",
+              "Act: agents that match and route",
+              "Answer: with the source shown"
+            ]
+          }
+        },
+        "results": {
+          "title": "Where results land",
+          "groups": [
+            {
+              "title": "In your systems",
+              "items": [
+                "Vouchers and sales orders in ERP, ready to post",
+                "Cash applications prepared",
+                "Reconciliations in the close tool",
+                "Forecasts in the planning tool"
+              ]
+            },
+            {
+              "title": "With your people",
+              "items": [
+                "Exception queues",
+                "Dashboards in Power BI",
+                "Alerts in Teams or email"
+              ]
+            }
+          ]
+        },
+        "securityStrong": "Security and governance across every layer.",
+        "security": "Single sign-on, role-based access, audit trails and segregation of duties. Posting stays with your team. Your data stays in your environment."
+      },
+      "directory": {
+        "heading": "If it holds data, we connect to it.",
+        "intro": "New or decades old, cloud or on premises. Names in brackets are earlier names of the same systems.",
+        "cards": [
+          {
+            "title": "ERP and general ledger",
+            "items": [
+              "SAP S/4HANA, ECC (R/3) and Business One",
+              "Oracle Fusion Cloud ERP, E-Business Suite, PeopleSoft",
+              "JD Edwards EnterpriseOne and World (IBM i, AS/400)",
+              "Microsoft Dynamics 365, Dynamics AX, NAV and GP",
+              "Infor, Epicor, NetSuite, Sage Intacct, Sage X3, Sage 100 and 300",
+              "Workday Financials, homegrown ledgers"
+            ]
+          },
+          {
+            "title": "AP, expense and procurement",
+            "items": [
+              "Coupa, SAP Ariba, SAP Concur",
+              "Tipalti, BILL, AvidXchange, Basware",
+              "DocuSign and email approvals"
+            ]
+          },
+          {
+            "title": "AR, credit and collections",
+            "items": [
+              "HighRadius, Billtrust, Esker, Versapay",
+              "Lockbox and remittance portals"
+            ]
+          },
+          {
+            "title": "Close, consolidation and planning",
+            "items": [
+              "BlackLine, Trintech (Cadency), FloQast",
+              "OneStream, Oracle Hyperion (HFM) and EPM, SAP BPC",
+              "Anaplan, Workday Adaptive Planning, Pigment, Workiva"
+            ]
+          },
+          {
+            "title": "Treasury and banking",
+            "items": [
+              "Kyriba, GTreasury",
+              "Bank portals and APIs, SWIFT",
+              "BAI2, camt.053, MT940, EDI 820"
+            ]
+          },
+          {
+            "title": "Tax, audit and risk",
+            "items": [
+              "Vertex, Avalara, ONESOURCE",
+              "AuditBoard, Diligent (ACL), SAP GRC, ServiceNow IRM"
+            ]
+          },
+          {
+            "title": "Banking and wealth",
+            "items": [
+              "FIS, Fiserv, Jack Henry, Temenos",
+              "Bloomberg, LSEG (Refinitiv) data feeds"
+            ]
+          },
+          {
+            "title": "Documents",
+            "items": [
+              "SharePoint, OneDrive and network file shares",
+              "Hyland OnBase, OpenText, Documentum, DocuWare, Laserfiche",
+              "Email inboxes, scanned paper and PDFs"
+            ]
+          },
+          {
+            "title": "Data, cloud and reporting",
+            "items": [
+              "Microsoft Azure, Microsoft Fabric, AWS, Google Cloud",
+              "Databricks, Snowflake, SQL Server, Oracle Database, IBM Db2, Teradata",
+              "Power BI, Tableau, Qlik, Excel"
+            ]
+          }
+        ],
+        "after": "Not on the list? If it has an API, a database, a file export or an inbox, we can work with it.",
+        "small": "Product names are trademarks of their owners and are shown as examples of systems we connect to."
+      },
+      "storiesLink": "See all case studies"
+    }
   },
   {
     "slug": "insurance",
@@ -570,7 +900,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
           "heading": "Service staff answer from systems that were never joined up.",
           "body": "Representatives move between legacy applications to answer one question, and the customer waits through it. Policy wording, claim status and entitlement each live somewhere different. An assistant grounded in those systems gives one answer with the source attached, and shortens handling time without new platforms.",
           "points": [
-            "Contact centre assistants grounded in policy and claim data",
+            "Contact center assistants grounded in policy and claim data",
             "Policy and coverage question answering",
             "Agent and distribution analytics",
             "Complaint and service quality analysis"
@@ -606,11 +936,310 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
     },
     "title": "AI for Insurance: Claims, Underwriting, Fraud and Service | Soothsayer Analytics",
     "description": "AI for carriers, payers and brokers. Claims adjudication, underwriting and renewal forecasting, document extraction, fraud detection and service operations, built on the files you already receive.",
-    "h1": "Insurance decisions are only as good as the file behind them. AI builds a better file.",
+    "h1": "Enterprise AI that reaches the claim file.",
     "subhead": "We help carriers, payers and brokers assemble claim and submission files, score the risk inside them and route the cases that need a person.",
-    "body": "Loss costs are rising, litigation is more frequent and customers compare quotes in minutes. The evidence behind each decision arrives as PDFs, scans, photographs and free text, in layouts that change by sender. Teams absorb that variation by hand, which sets both how many files they can handle and how deep each look can be. Models can read and cross-check the file first, so adjusters and underwriters spend their time judging rather than collecting.",
+    "body": "Loss costs are rising, litigation is more frequent and customers compare quotes in minutes. The evidence behind each decision arrives as PDFs, scans, photographs and free text, in layouts that change by sender. Teams absorb that variation by hand, which sets both how many files they can handle and how deep each look can be. AI can read and cross-check the file first, so adjusters and underwriters spend their time judging rather than collecting.",
     "primary": "See what we work on",
-    "secondary": "Bring us a problem and we check your data"
+    "secondary": "Bring us a problem and we check your data",
+    "extended": {
+      "eyebrow": "Insurance",
+      "lead": "Insurance decisions are only as good as the file behind them. AI builds a better file.",
+      "results": [
+        {
+          "figure": "Under 2%",
+          "text": "of health claims reviewed by hand, after a legacy rules engine was retired"
+        },
+        {
+          "figure": "96%",
+          "text": "accuracy flagging claims headed for litigation"
+        },
+        {
+          "figure": "60%",
+          "text": "less time checking fake proof of purchase on auto claims"
+        }
+      ],
+      "production": {
+        "heading": "Built to reach production.",
+        "intro": "AI pilots in insurance stall for the same three reasons. We built how we work around all three.",
+        "cards": [
+          {
+            "title": "Your data lives in many systems",
+            "text": "Policy and claims cores, document stores, rating tools and contact centers, some of them decades old. We connect to them where they are."
+          },
+          {
+            "title": "Real work is full of exceptions",
+            "text": "Every claim, submission and document ends up named: cleared, flagged with the reason, or with an adjuster or underwriter."
+          },
+          {
+            "title": "Someone has to own it after go-live",
+            "text": "Fraud schemes, forms and regulations change. We keep the models accurate, or hand them to your team, code and all."
+          }
+        ],
+        "bandStrong": "We do not start from a blank page.",
+        "band": "We build on components already running in production for other clients, so the first version runs on your data sooner and goes live with fewer surprises."
+      },
+      "functions": {
+        "heading": "AI across your operation.",
+        "intro": "Eight functions, one knowledge assistant at the center. Select a function to see where AI goes to work.",
+        "segments": [
+          {
+            "name": "Claims",
+            "uses": [
+              "Straight-through adjudication",
+              "Severity and reserve prediction",
+              "Litigation risk"
+            ],
+            "see": "The claim"
+          },
+          {
+            "name": "Underwriting",
+            "uses": [
+              "Submission triage and appetite matching",
+              "Risk scoring and pricing support",
+              "Renewal and expected cost forecasting"
+            ],
+            "see": "The submission"
+          },
+          {
+            "name": "Intake and Documents",
+            "uses": [
+              "Document extraction across layouts",
+              "Cross-validation and completeness checks",
+              "Quotation and policy comparison"
+            ],
+            "see": "The evidence"
+          },
+          {
+            "name": "Fraud and SIU",
+            "uses": [
+              "Document manipulation checks",
+              "Provider and repairer anomalies",
+              "Network and collusion detection"
+            ],
+            "see": "The pattern"
+          },
+          {
+            "name": "Service and Contact Center",
+            "uses": [
+              "Assistants grounded in policy and claim data",
+              "Coverage questions",
+              "Complaint and service quality analysis"
+            ],
+            "see": "The conversation"
+          },
+          {
+            "name": "Distribution and Agents",
+            "uses": [
+              "Agent and underwriter analytics",
+              "Broker quote comparison",
+              "Retention and lapse prediction"
+            ],
+            "see": "The conversation"
+          },
+          {
+            "name": "Recovery and Subrogation",
+            "uses": [
+              "Subrogation identification",
+              "Recovery prioritization",
+              "Payment accuracy checks"
+            ],
+            "see": "The claim"
+          },
+          {
+            "name": "Finance and Actuarial",
+            "uses": [
+              "Expected cost forecasting",
+              "Reserve analysis support",
+              "Invoice and payment processing"
+            ],
+            "see": "Finance page"
+          }
+        ],
+        "center": {
+          "name": "Policy and claims assistant",
+          "text": "One answer from policy wording, claim status and entitlement, with the source shown.",
+          "see": "The conversation"
+        }
+      },
+      "systems": {
+        "heading": "Works with the systems you already run.",
+        "intro": "If it holds data, we connect to it. AI works on your data where it already lives, and results go back into the tools your people use every day.",
+        "sources": {
+          "title": "Your systems",
+          "groups": [
+            {
+              "title": "Core systems",
+              "items": [
+                "Policy administration",
+                "Claims and billing",
+                "Health payer platforms",
+                "Rating and underwriting tools"
+              ]
+            },
+            {
+              "title": "Around the core",
+              "items": [
+                "Document and image stores",
+                "Contact center and CRM",
+                "Agency and broker systems",
+                "Fraud and data services"
+              ]
+            },
+            {
+              "title": "Documents and people",
+              "items": [
+                "Claim forms, estimates and invoices",
+                "Medical records and police reports",
+                "Submissions and certificates",
+                "Photos, calls and emails"
+              ]
+            }
+          ]
+        },
+        "connect": {
+          "title": "Connect",
+          "groups": [
+            {
+              "title": "How data comes in",
+              "items": [
+                "APIs and web services",
+                "Database connectors",
+                "ACORD forms, EDI 837 and 835",
+                "File exports, EDI and secure transfer",
+                "Email and document intake"
+              ]
+            },
+            {
+              "title": "How it runs",
+              "items": [
+                "Batch, scheduled or real time",
+                "Read-only access to source systems",
+                "Human approval before anything is written back"
+              ]
+            }
+          ]
+        },
+        "cloud": {
+          "title": "Data and AI on your cloud",
+          "foundation": {
+            "title": "Data foundation",
+            "text": "Cleaned, linked and governed data. Azure, Microsoft Fabric, Databricks, Snowflake, AWS or Google Cloud."
+          },
+          "ai": {
+            "title": "AI across the operation",
+            "items": [
+              "Predict: severity, litigation, cost",
+              "Optimize: routing, reserves, recovery",
+              "See: photos and document tampering",
+              "Read: claims, submissions, records",
+              "Act: agents that assemble and route files",
+              "Answer: with the source shown"
+            ]
+          }
+        },
+        "results": {
+          "title": "Where results land",
+          "groups": [
+            {
+              "title": "In your systems",
+              "items": [
+                "Notes, flags and decisions in the claims system",
+                "Referrals in the SIU case tool",
+                "Extracted fields in policy and underwriting",
+                "Records in the document store"
+              ]
+            },
+            {
+              "title": "With your people",
+              "items": [
+                "Adjuster and underwriter queues",
+                "Service desktop answers",
+                "Dashboards and alerts"
+              ]
+            }
+          ]
+        },
+        "securityStrong": "Security and governance across every layer.",
+        "security": "Single sign-on, role-based access and audit trails. Personal and health information handled under your privacy rules. Your data stays in your environment."
+      },
+      "directory": {
+        "heading": "If it holds data, we connect to it.",
+        "intro": "New or decades old, cloud or on premises. Names in brackets are earlier names of the same systems.",
+        "cards": [
+          {
+            "title": "Policy, claims and billing",
+            "items": [
+              "Guidewire PolicyCenter, ClaimCenter and BillingCenter",
+              "Duck Creek, Sapiens, Majesco, Insurity, Origami Risk",
+              "Mainframe and COBOL policy systems on IBM z/OS and AS/400"
+            ]
+          },
+          {
+            "title": "Health payer platforms",
+            "items": [
+              "TriZetto Facets and QNXT (Cognizant)",
+              "HealthEdge HealthRules Payor",
+              "EDI 837, 835, 270 and 271"
+            ]
+          },
+          {
+            "title": "Rating, underwriting and data",
+            "items": [
+              "Rating engines and spreadsheets",
+              "Verisk (ISO), LexisNexis Risk Solutions",
+              "ACORD forms and broker portals"
+            ]
+          },
+          {
+            "title": "Auto claims and repair",
+            "items": [
+              "CCC Intelligent Solutions",
+              "Mitchell (Enlyte), Audatex (Solera)"
+            ]
+          },
+          {
+            "title": "Fraud and investigation",
+            "items": [
+              "Shift Technology, FRISS, SAS Fraud",
+              "Verisk ClaimSearch (ISO ClaimSearch)"
+            ]
+          },
+          {
+            "title": "Service and distribution",
+            "items": [
+              "Genesys, NICE, Five9, Avaya",
+              "Salesforce Financial Services Cloud, Microsoft Dynamics 365",
+              "Applied Epic, Vertafore AMS360"
+            ]
+          },
+          {
+            "title": "Documents and images",
+            "items": [
+              "Hyland OnBase, IBM FileNet, OpenText, Documentum",
+              "Vertafore ImageRight",
+              "Email inboxes, scanned mail and PDFs"
+            ]
+          },
+          {
+            "title": "ERP and finance",
+            "items": [
+              "SAP, Oracle, PeopleSoft, Workday, Microsoft Dynamics 365"
+            ]
+          },
+          {
+            "title": "Data, cloud and reporting",
+            "items": [
+              "Microsoft Azure, Microsoft Fabric, AWS, Google Cloud",
+              "Databricks, Snowflake, SQL Server, Oracle Database, IBM Db2, Teradata",
+              "Power BI, Tableau, Qlik, Excel"
+            ]
+          }
+        ],
+        "after": "Not on the list? If it has an API, a database, a file export or an inbox, we can work with it.",
+        "small": "Product names are trademarks of their owners and are shown as examples of systems we connect to."
+      },
+      "storiesLink": "See all case studies"
+    }
   },
   {
     "slug": "healthcare",
@@ -695,10 +1324,308 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
     },
     "title": "AI for Healthcare: Clinician Time, Record Access and Care Planning | Soothsayer Analytics",
     "description": "AI for health systems and care providers. Clinician documentation time, patient record access governance, therapy duration and outcome prediction, coding and clinical supply, built on the logs and records you already keep.",
-    "h1": "Clinicians spend more time documenting care than delivering it. AI gives that time back.",
+    "h1": "Enterprise AI that reaches the care team.",
     "subhead": "We help health systems and care providers measure where clinical time goes, govern who reads patient records, and plan care from what the record actually shows.",
     "body": "Clinical staff are scarce and the administrative load on them keeps growing. Health systems already generate a detailed account of their own operations in access logs, scheduling data and clinical documentation, and almost none of it is read back. Our healthcare work starts there, in the record the organization already keeps about itself.",
     "primary": "See what we work on",
-    "secondary": "Bring us a problem and we check your data"
+    "secondary": "Bring us a problem and we check your data",
+    "extended": {
+      "eyebrow": "Healthcare",
+      "lead": "Clinicians spend more time documenting care than delivering it. AI gives that time back.",
+      "results": [
+        {
+          "figure": "85%",
+          "text": "of patients with therapy duration predicted after one month of data"
+        },
+        {
+          "figure": "All",
+          "text": "patient record access screened, with out-of-role access flagged and the reason attached"
+        },
+        {
+          "figure": "Every",
+          "text": "home exercise repetition scored from motion data for stroke patients"
+        }
+      ],
+      "production": {
+        "heading": "Built to reach production.",
+        "intro": "AI pilots in healthcare stall for the same three reasons. We built how we work around all three.",
+        "cards": [
+          {
+            "title": "Your data lives in many systems",
+            "text": "EHR, audit logs, scheduling, revenue cycle and supply systems. We connect to them where they are, under your privacy controls."
+          },
+          {
+            "title": "Real work is full of exceptions",
+            "text": "Every access event, case and order ends up named: cleared, flagged with the reason, or with a clinician or reviewer."
+          },
+          {
+            "title": "Someone has to own it after go-live",
+            "text": "Workflows, staffing and coding rules change. We keep the models accurate, or hand them to your team, code and all."
+          }
+        ],
+        "bandStrong": "We do not start from a blank page.",
+        "band": "We build on components already running in production for other clients, so the first version runs on your data sooner and goes live with fewer surprises."
+      },
+      "functions": {
+        "heading": "AI across your operation.",
+        "intro": "Eight functions, one knowledge assistant at the center. Select a function to see where AI goes to work.",
+        "segments": [
+          {
+            "name": "Clinical Operations",
+            "uses": [
+              "Documentation time by role and unit",
+              "Workflow and handoff analysis",
+              "Staffing insight from activity logs"
+            ],
+            "see": "The record"
+          },
+          {
+            "name": "Privacy and Compliance",
+            "uses": [
+              "Out-of-role access detection",
+              "Exception review queues",
+              "Audit evidence"
+            ],
+            "see": "The record"
+          },
+          {
+            "name": "Care Planning",
+            "uses": [
+              "Therapy duration prediction",
+              "Dropout risk",
+              "Outcome tracking"
+            ],
+            "see": "The course of care"
+          },
+          {
+            "name": "Rehabilitation and Home Care",
+            "uses": [
+              "Motion-based exercise scoring",
+              "Home exercise coaching",
+              "Progress reports between sessions"
+            ],
+            "see": "The course of care"
+          },
+          {
+            "name": "Coding and Revenue Cycle",
+            "uses": [
+              "Coding confidence routing",
+              "Documentation gap checks",
+              "Claim checks before submission"
+            ],
+            "see": "The back office"
+          },
+          {
+            "name": "Clinical Supply",
+            "uses": [
+              "Consumption forecasting",
+              "Item master cleanup",
+              "Contract and price benchmarking"
+            ],
+            "see": "The back office"
+          },
+          {
+            "name": "Patient Access and Engagement",
+            "uses": [
+              "No-show prediction",
+              "Patient retention",
+              "Intake document reading"
+            ],
+            "see": "The course of care"
+          },
+          {
+            "name": "Workforce and Staffing",
+            "uses": [
+              "Demand-based staffing",
+              "Overtime forecasting",
+              "Onboarding assistant"
+            ],
+            "see": "The record"
+          }
+        ],
+        "center": {
+          "name": "Policy and procedure assistant",
+          "text": "Answers from clinical policies, procedures and protocols for staff, with the source shown.",
+          "see": "The record"
+        }
+      },
+      "systems": {
+        "heading": "Works with the systems you already run.",
+        "intro": "If it holds data, we connect to it. AI works on your data where it already lives, and results go back into the tools your people use every day.",
+        "sources": {
+          "title": "Your systems",
+          "groups": [
+            {
+              "title": "Clinical",
+              "items": [
+                "EHR and clinical documentation",
+                "Audit and access logs",
+                "Scheduling and patient access",
+                "Devices, sensors and motion capture"
+              ]
+            },
+            {
+              "title": "Business",
+              "items": [
+                "Revenue cycle and coding",
+                "Supply chain and ERP",
+                "Workforce and scheduling",
+                "Privacy monitoring"
+              ]
+            },
+            {
+              "title": "Documents and people",
+              "items": [
+                "Clinical notes and referrals",
+                "Intake forms and scanned records",
+                "Policies, procedures and protocols",
+                "Patient messages"
+              ]
+            }
+          ]
+        },
+        "connect": {
+          "title": "Connect",
+          "groups": [
+            {
+              "title": "How data comes in",
+              "items": [
+                "APIs and web services",
+                "Database connectors",
+                "HL7 v2 and FHIR APIs",
+                "File exports, EDI and secure transfer",
+                "Email and document intake"
+              ]
+            },
+            {
+              "title": "How it runs",
+              "items": [
+                "Batch, scheduled or real time",
+                "Read-only access to source systems",
+                "Human approval before anything is written back"
+              ]
+            }
+          ]
+        },
+        "cloud": {
+          "title": "Data and AI on your cloud",
+          "foundation": {
+            "title": "Data foundation",
+            "text": "Cleaned, linked and governed data. Azure, Microsoft Fabric, Databricks, Snowflake, AWS or Google Cloud."
+          },
+          "ai": {
+            "title": "AI across the operation",
+            "items": [
+              "Predict: duration, dropout, no-shows",
+              "Optimize: staffing, supply, queues",
+              "See: movement from motion capture",
+              "Read: notes, intake forms, records",
+              "Act: agents that route reviews",
+              "Answer: with the source shown"
+            ]
+          }
+        },
+        "results": {
+          "title": "Where results land",
+          "groups": [
+            {
+              "title": "In your systems",
+              "items": [
+                "Flags and worklists in the EHR",
+                "Review queues in privacy tools",
+                "Coding worklists in revenue cycle",
+                "Orders and forecasts in supply systems"
+              ]
+            },
+            {
+              "title": "With your people",
+              "items": [
+                "Clinician and therapist views",
+                "Compliance dashboards",
+                "Alerts in Teams or secure messaging"
+              ]
+            }
+          ]
+        },
+        "securityStrong": "Security and governance across every layer.",
+        "security": "Single sign-on, role-based access and audit trails. Patient data handled under your HIPAA and privacy controls. Your data stays in your environment."
+      },
+      "directory": {
+        "heading": "If it holds data, we connect to it.",
+        "intro": "New or decades old, cloud or on premises. Names in brackets are earlier names of the same systems.",
+        "cards": [
+          {
+            "title": "EHR and clinical",
+            "items": [
+              "Epic (including Clarity and Caboodle), Oracle Health (Cerner)",
+              "MEDITECH Expanse, MAGIC and Client/Server",
+              "Altera (Allscripts Sunrise), athenahealth, eClinicalWorks, NextGen"
+            ]
+          },
+          {
+            "title": "Behavioral health and therapy",
+            "items": [
+              "Netsmart, Qualifacts (CareLogic, Credible)",
+              "CentralReach, therapy practice management systems"
+            ]
+          },
+          {
+            "title": "Privacy and access monitoring",
+            "items": [
+              "EHR audit and access logs",
+              "Imprivata FairWarning, Protenus"
+            ]
+          },
+          {
+            "title": "Interoperability",
+            "items": [
+              "HL7 v2 interfaces, FHIR APIs",
+              "Mirth Connect, Rhapsody, InterSystems HealthShare"
+            ]
+          },
+          {
+            "title": "Revenue cycle and coding",
+            "items": [
+              "Epic Resolute, Oracle Health revenue cycle",
+              "3M 360 Encompass (Solventum), Optum",
+              "Waystar, clearinghouses, EDI 837 and 835"
+            ]
+          },
+          {
+            "title": "Supply chain and ERP",
+            "items": [
+              "Infor CloudSuite Healthcare (Lawson), Workday, Oracle (PeopleSoft)",
+              "GHX, group purchasing contract files"
+            ]
+          },
+          {
+            "title": "Workforce and scheduling",
+            "items": [
+              "UKG (Kronos), Symplr (API Healthcare), QGenda"
+            ]
+          },
+          {
+            "title": "Documents",
+            "items": [
+              "SharePoint, OneDrive and network file shares",
+              "Hyland OnBase, OpenText, Documentum, DocuWare, Laserfiche",
+              "Email inboxes, scanned paper and PDFs"
+            ]
+          },
+          {
+            "title": "Data, cloud and reporting",
+            "items": [
+              "Azure Health Data Services, AWS HealthLake, Google Cloud Healthcare API",
+              "Microsoft Azure, Microsoft Fabric, AWS, Google Cloud",
+              "Databricks, Snowflake, SQL Server, Oracle Database, IBM Db2, Teradata",
+              "Power BI, Tableau, Qlik, Excel"
+            ]
+          }
+        ],
+        "after": "Not on the list? If it has an API, a database, a file export or an inbox, we can work with it.",
+        "small": "Product names are trademarks of their owners and are shown as examples of systems we connect to."
+      },
+      "storiesLink": "See all case studies"
+    }
   }
 ];

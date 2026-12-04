@@ -14,8 +14,7 @@
 ## Content to decide
 
 - [ ] Read `migration/report.md` and `migration/pages-report.md`.
-- [ ] Supply the philanthropy text. Then remove the noindex line in `app/(site)/philanthropy/page.tsx` and
-      add the page to `app/sitemap.ts`.
+- [x] Philanthropy page built from the live text (2 December 2026) and listed in the sitemap.
 - [ ] Connect the 55 videos through Cloudflare R2 or Cloudinary (`docs/videos.md`). **They stop being available
       when the old server is switched off**, so download them first.
 

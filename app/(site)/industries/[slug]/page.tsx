@@ -6,6 +6,13 @@ import { Cta } from "@/components/Cta";
 import { Divider } from "@/components/Divider";
 import { OnScreen } from "@/components/OnScreen";
 import { AreaIndex } from "@/components/industry/AreaIndex";
+import { FunctionWheel, type WheelItem } from "@/components/industry/FunctionWheel";
+import { Production } from "@/components/industry/Production";
+import { Systems } from "@/components/industry/Systems";
+import { ArrowIcon } from "@/components/ui/ArrowIcon";
+import { FINANCE_ART } from "@/lib/art/industry-finance";
+import { INSURANCE_ART } from "@/lib/art/industry-insurance";
+import { HEALTH_ART, iconMarkup, type ExtendedArt } from "@/lib/art/industry-health";
 import { StoryCarousel } from "@/components/industry/StoryCarousel";
 import { Button } from "@/components/ui/Button";
 import { Head } from "@/components/ui/Head";
@@ -17,6 +24,10 @@ import { areaMarkup } from "@/lib/art/industry-work";
 import { getCaseStudyList, getCases } from "@/lib/content";
 import { INDUSTRY_PAGES, industryBySlug, storiesFor } from "@/lib/industries";
 import "./industry.css";
+import "./extended.css";
+
+/* each industry with `extended` copy needs its own drawings here */
+const EXTENDED_ART: Record<string, ExtendedArt> = { healthcare: HEALTH_ART, finance: FINANCE_ART, insurance: INSURANCE_ART };
 
 interface Props { params: Promise<{ slug: string }> }
 
@@ -52,19 +63,31 @@ export default async function IndustryPage({ params }: Props) {
   const marked = !second.length && industry.mark && first.endsWith(industry.mark) ? industry.mark : "";
   const claim = marked ? first.slice(0, -marked.length).trimEnd() : first;
   const change = marked || second.join(" ");
-  const areas = industry.work.areas.map((a) => ({ ...a, id: a.theme.toLowerCase().replace(/[^a-z]+/g, "-") }));
+  const anchor = (theme: string) => theme.toLowerCase().replace(/[^a-z]+/g, "-");
+  const areas = industry.work.areas.map((a) => ({ ...a, id: anchor(a.theme) }));
+  /* the longer layout from the later copy document; industries without it keep the shorter page */
+  const x = industry.extended;
+  const drawings = EXTENDED_ART[industry.slug];
+  const wheel: WheelItem[] = x ? [
+    ...x.functions.segments.map((s, i) => ({ ...s, icon: iconMarkup(drawings.segmentIcons[i]), /* a function covered on another industry page links there */
+      href: s.see === "Finance page" ? "/industries/finance" : `#${anchor(s.see)}` })),
+    { ...x.functions.center, icon: iconMarkup("assistant"), href: `#${anchor(x.functions.center.see)}` },
+  ] : [];
   const art = `<svg viewBox="0 0 560 440">${industryHeroMarkup(industry.key)}</svg>`;
 
   return (
     <div className="p-industry">
-      <section className="hero ih s-deep">
+      <section className={x ? "hero ih ih-x s-deep" : "hero ih s-deep"}>
         <Backdrop kind="nexus" seed={seed(3)} variant={industry.key} />
         <div className="wrap ih-in">
           <div>
-            <nav className="crumbs" aria-label="Breadcrumb">
-              <Link href="/industries">Industries</Link><span aria-hidden="true">/</span><span aria-current="page">{industry.name}</span>
-            </nav>
+            {x ? <p className="ih-eyebrow">{x.eyebrow}</p> : (
+              <nav className="crumbs" aria-label="Breadcrumb">
+                <Link href="/industries">Industries</Link><span aria-hidden="true">/</span><span aria-current="page">{industry.name}</span>
+              </nav>
+            )}
             <h1>{claim}{change && <> <span>{change}</span></>}</h1>
+            {x && <p className="ih-lead">{x.lead}</p>}
             <p className="ih-sub">{industry.subhead}</p>
             <div className="row ih-actions">
               <Button href="#work" kind="sky">{industry.primary}</Button>
@@ -75,6 +98,17 @@ export default async function IndustryPage({ params }: Props) {
             <div role="img" aria-label={industry.artLabel}><OnScreen className="ih-art" markup={art} /></div>
             <figcaption className="note">Illustrative diagram, not client data.</figcaption>
           </figure>
+          {x && (
+            <ul className="ih-results">
+              {x.results.map((r, i) => (
+                <li key={r.figure}>
+                  <OnScreen className="iv" markup={drawings.results[i]} />
+                  <strong>{r.figure}</strong>
+                  <span>{r.text}</span>
+                </li>
+              ))}
+            </ul>
+          )}
           {/* the longer context follows the actions, across the full width, so it never pushes them off screen */}
           <p className="ih-body">{industry.body}</p>
         </div>
@@ -82,7 +116,9 @@ export default async function IndustryPage({ params }: Props) {
 
       <Divider kind={industry.divider} from="deep" to="white" />
 
-      <section className="s s-white sectors" id="sectors">
+      {x && <><Production copy={x.production} art={drawings} /><Divider kind="bell" from="white" to="mist" /></>}
+
+      <section className={x ? "s s-mist sectors" : "s s-white sectors"} id="sectors">
         <div className="wrap">
           <Head title={industry.sectors.heading} lede={industry.sectors.lead} />
           {/* the sectors sit along one line, because the work runs from one to the next */}
@@ -99,7 +135,18 @@ export default async function IndustryPage({ params }: Props) {
         </div>
       </section>
 
-      <Divider kind="ruler" from="white" to="mist" />
+      {x ? (
+        <>
+          <Divider kind="ruler" from="mist" to="white" />
+          <section className="s s-white" id="operation">
+            <div className="wrap">
+              <Head title={x.functions.heading} lede={x.functions.intro} />
+              <FunctionWheel items={wheel} label={x.functions.heading} />
+            </div>
+          </section>
+          <Divider kind="fan" from="white" to="mist" />
+        </>
+      ) : <Divider kind="ruler" from="white" to="mist" />}
 
       <section className="s s-mist work" id="work">
         <div className="wrap">
@@ -130,7 +177,12 @@ export default async function IndustryPage({ params }: Props) {
         </div>
       </section>
 
-      <Divider kind="fan" from="mist" to="ink" />
+      {x ? (
+        <>
+          <Systems copy={x.systems} directory={x.directory} art={drawings} />
+          <Divider kind="network" from="mist" to="ink" />
+        </>
+      ) : <Divider kind="fan" from="mist" to="ink" />}
 
       <section className="s s-ink" id="stories">
         {/* frames the white cards without competing with them: nothing busy, and nothing as bright */}
@@ -138,6 +190,7 @@ export default async function IndustryPage({ params }: Props) {
         <div className={brief ? "wrap brief" : "wrap"}>
           <Head title="Success stories" />
           <StoryCarousel stories={stories} />
+          {x && <Link className="stories-all" href="/case-studies">{x.storiesLink} <ArrowIcon /></Link>}
         </div>
       </section>
 

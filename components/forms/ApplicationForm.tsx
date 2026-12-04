@@ -49,13 +49,13 @@ export function ApplicationForm({ jobTitle }: { jobTitle: string }) {
           ? "Attach your resume, or give a link to it."
           : "This form cannot take file uploads. Put your resume in a cloud drive, set the link so anyone who has it can view it, and paste the link below."}
       </p>
-      <Field {...field("firstName")} label="First name" autoComplete="given-name" required />
-      <Field {...field("lastName")} label="Last name" autoComplete="family-name" required />
-      <Field {...field("email")} label="Email" type="email" autoComplete="email" spellCheck={false} required />
-      <Field {...field("phone")} label="Phone" type="tel" autoComplete="tel" required />
-      <Field {...field("city")} label="City" autoComplete="address-level2" required />
-      <Field {...field("state")} label="State or region" autoComplete="address-level1" required />
-      <Field {...field("country")} label="Country" autoComplete="country-name" wide required />
+      <Field {...field("firstName")} span="third" label="First name" autoComplete="given-name" required />
+      <Field {...field("lastName")} span="third" label="Last name" autoComplete="family-name" required />
+      <Field {...field("email")} span="third" label="Email" type="email" autoComplete="email" spellCheck={false} required />
+      <Field {...field("phone")} span="third" label="Phone" type="tel" autoComplete="tel" required />
+      <Field {...field("city")} span="third" label="City" autoComplete="address-level2" required />
+      <Field {...field("state")} span="third" label="State or region" autoComplete="address-level1" required />
+      <Field {...field("country")} span="third" label="Country" autoComplete="country-name" required />
       {UPLOADS && (
         <>
           <div className="fx-field fx-wide">
@@ -68,9 +68,9 @@ export function ApplicationForm({ jobTitle }: { jobTitle: string }) {
           </div>
         </>
       )}
-      <Field {...field("resumeLink")} label="Resume link" type="url" inputMode="url" spellCheck={false} wide required={!hasFile} maxLength={1000} />
-      <Field {...field("additionalDocumentLink")} label="Additional document link" type="url" inputMode="url" spellCheck={false} wide maxLength={1000} />
-      <Field {...field("linkedin")} label="LinkedIn profile link" type="url" inputMode="url" autoComplete="url" spellCheck={false} wide required maxLength={1000} />
+      <Field {...field("resumeLink")} label="Resume link" type="url" inputMode="url" spellCheck={false} span="two-thirds" required={!hasFile} maxLength={1000} />
+      <Field {...field("additionalDocumentLink")} label="Additional document link" type="url" inputMode="url" spellCheck={false} maxLength={1000} />
+      <Field {...field("linkedin")} label="LinkedIn profile link" type="url" inputMode="url" autoComplete="url" spellCheck={false} required maxLength={1000} />
       <Field {...field("recentJobTitle")} label="Most recent job title" autoComplete="organization-title" required />
       <Field {...field("source")} label="How did you hear about this job?" required />
       <input type="hidden" name="jobTitle" value={jobTitle} />
@@ -79,7 +79,7 @@ export function ApplicationForm({ jobTitle }: { jobTitle: string }) {
       <Announcement text={announcement} />
       <Consent id={`${id}consent`} error={errors.consent} />
       <Failure status={status} reason={reason} />
-      <div className="fx-wide"><SubmitButton status={status}>Send application</SubmitButton></div>
+      <div className="fx-wide fx-send"><SubmitButton status={status}>Send application</SubmitButton></div>
     </form>
   );
 }

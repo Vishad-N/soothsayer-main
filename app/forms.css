@@ -7,11 +7,85 @@
   box-shadow: 0 50px 70px -40px rgba(6,31,49,.7);
 }
 .fx-card p { color: var(--muted); }
+/* The words stand level with the middle of the form, so the space is shared above and below them
+   instead of collecting underneath. The form takes the wider share, and is kept short. */
 .fx-section {
   display: grid;
-  grid-template-columns: minmax(0,5fr) minmax(0,7fr);
-  gap: 36px 64px;
-  align-items: start;
+  grid-template-columns: minmax(0,5fr) minmax(0,8fr);
+  gap: 32px clamp(32px,4.4vw,64px);
+  align-items: center;
+}
+.s:has(> .fx-section) {
+  padding-block: clamp(48px,4.4vw,68px);
+}
+.fx-section h2 {
+  text-wrap: balance;
+  /* sized to stand beside the form, not to tower over it */
+  font-size: clamp(30px,3vw,42px);
+  line-height: 1.14;
+}
+.fx-card {
+  container-type: inline-size;
+}
+.fx-card.fx-card {
+  padding: clamp(20px,2.4vw,32px);
+}
+.fx-card .fx-grid {
+  gap: 14px 14px;
+}
+.fx-card .fx-field textarea {
+  height: 84px;
+  min-height: 84px;
+}
+/* rows of three and of two once the form itself is wide enough, whatever the screen */
+@container (min-width: 500px) {
+  .fx-card .fx-grid { grid-template-columns: repeat(6,minmax(0,1fr)); align-items: start; }
+  .fx-card .fx-grid > * { grid-column: span 3; }
+  .fx-card .fx-grid > .fx-third { grid-column: span 2; }
+  .fx-card .fx-grid > .fx-two-thirds { grid-column: span 4; }
+  .fx-card .fx-grid > .fx-wide { grid-column: 1 / -1; }
+  /* agreeing and sending share the last row */
+  .fx-card .fx-grid > .fx-agree { grid-column: span 4; align-self: center; }
+  .fx-card .fx-grid > .fx-send { grid-column: span 2; justify-self: end; align-self: center; }
+}
+/* the published email and phone, under the words beside a form */
+.fx-ways {
+  list-style: none;
+  margin: 26px 0 0;
+  padding: 22px 0 0;
+  display: grid;
+  gap: 10px;
+  border-top: 1px solid rgba(170,222,239,.3);
+}
+.fx-ways a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  max-width: 100%;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  text-underline-offset: 4px;
+  text-decoration-color: transparent;
+  overflow-wrap: anywhere;
+}
+.fx-ways a:hover,
+.fx-ways a:focus-visible {
+  text-decoration-color: currentColor;
+}
+.fx-ways svg {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 11px;
+  border: 1px solid rgba(170,222,239,.4);
+  border-radius: 50%;
+  fill: none;
+  stroke: #BDF0FA;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .fx-section > div > p { margin-top: 20px; font-size: 19px; }
 .s-steel .fx-section > div:first-child p { color: #fff; }

@@ -1,0 +1,73 @@
+/* The cookie notice: a small card in the bottom corner that leaves the page usable behind it. */
+.cookie {
+  position: fixed;
+  left: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: min(460px, calc(100vw - 32px));
+  padding: 14px 14px 14px 18px;
+  border: 1px solid rgba(170,222,239,.28);
+  border-radius: 16px;
+  color: #EAF6FB;
+  background: var(--depth-glows), var(--depth-night);
+  box-shadow: 0 24px 50px -24px rgba(2,12,20,.8);
+  animation: cookie-in .3s cubic-bezier(.23,1,.32,1) both;
+}
+@keyframes cookie-in {
+  from { opacity: 0; transform: translateY(12px); }
+}
+.cookie p {
+  flex: 1;
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: inherit;
+}
+.cookie a {
+  color: #8BE3F2;
+  text-underline-offset: 3px;
+}
+.cookie button {
+  flex: none;
+  min-width: 76px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #35D0EA;
+  color: #03121D;
+  font: 700 15px var(--body);
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+.cookie button:hover {
+  background: #D9F8FD;
+}
+.cookie :is(a,button):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+/* it never lies over the open phone menu */
+body:has(.burger[aria-expanded="true"]) .cookie {
+  display: none;
+}
+@media (max-width:600px) {
+  .cookie {
+    left: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    width: calc(100vw - 24px);
+    gap: 12px;
+    padding: 12px 12px 12px 16px;
+  }
+  .cookie p {
+    font-size: 13.5px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .cookie {
+    animation: none;
+  }
+}

@@ -1,0 +1,99 @@
+/* /gen-ai-for-business-transformation. Every selector is limited to .p-genai without adding specificity,
+   apart from the few that must outrank the shared content styles. The hero and the figures are shared
+   with other redesigned pages (components/content/feature.css). */
+
+/* ---- the drawing (lib/art/gen-ai.ts) ---- */
+:where(.p-genai) .ga-card { fill: rgba(14,52,76,.86); stroke: rgba(170,222,239,.36); stroke-width: 1.2; }
+:where(.p-genai) .ga-text { fill: rgba(170,222,239,.34); }
+:where(.p-genai) .ga-strong { fill: #E4FBFF; }
+:where(.p-genai) .ga-mark, :where(.p-genai) .ga-accent { fill: #35D0EA; }
+:where(.p-genai) .ga-grid { fill: none; stroke: rgba(170,222,239,.28); stroke-width: 1.2; }
+:where(.p-genai) .ga-signal { fill: none; stroke: #8BE3F2; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-genai) .ga-stray { fill: #8BE3F2; opacity: .6; }
+:where(.p-genai) .ga-column { fill: rgba(139,227,242,.46); transform-box: fill-box; transform-origin: bottom; }
+:where(.p-genai) .ga-best { fill: url(#ga-lit); }
+:where(.p-genai) .ga-ring { fill: rgba(53,208,234,.14); stroke: #35D0EA; stroke-width: 1.2; }
+:where(.p-genai) .ga-tick { fill: none; stroke: #E4FBFF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-genai) .ga-orbit { fill: none; stroke: rgba(139,227,242,.32); stroke-width: 1.1; stroke-dasharray: 3 8; }
+:where(.p-genai) .ga-faint { stroke: rgba(139,227,242,.14); stroke-dasharray: none; }
+:where(.p-genai) .ga-wire { fill: none; stroke-linecap: round; }
+:where(.p-genai) .ga-loose { stroke: rgba(139,227,242,.55); stroke-width: 1.6; stroke-dasharray: 2 7; }
+:where(.p-genai) .ga-bed { stroke: rgba(53,208,234,.3); stroke-width: 2; }
+:where(.p-genai) .ga-run { stroke: #DDFAFF; stroke-width: 3; stroke-dasharray: 10 150; }
+:where(.p-genai) .ga-port { fill: #0A2A42; stroke: #8BE3F2; stroke-width: 1.4; }
+:where(.p-genai) .ga-slab polygon { stroke: rgba(228,251,255,.5); stroke-width: 1; stroke-linejoin: round; }
+:where(.p-genai) .ga-base .t { fill: #17506F; }
+:where(.p-genai) .ga-base .l { fill: #0F3A55; }
+:where(.p-genai) .ga-base .r { fill: #0A2A42; }
+:where(.p-genai) .ga-mid .t { fill: #2C86A6; }
+:where(.p-genai) .ga-mid .l { fill: #1A6484; }
+:where(.p-genai) .ga-mid .r { fill: #114A66; }
+:where(.p-genai) .ga-top .t { fill: url(#ga-lit); }
+:where(.p-genai) .ga-top .l { fill: #2BA7C4; }
+:where(.p-genai) .ga-top .r { fill: #157C99; }
+:where(.p-genai) .ga-spark { fill: #fff; }
+
+/* it moves only while on screen (OnScreen adds .on); without that, or with reduced motion, it is complete and still */
+:where(.p-genai) .ga-stage.on .ga-loose { animation: ga-march 1.4s linear infinite; }
+:where(.p-genai) .ga-stage.on .ga-run { animation: ga-flow 2.4s linear calc(var(--n) * .5s) infinite; }
+:where(.p-genai) .ga-stage.on .ga-lift { animation: ga-bob 3.6s ease-in-out infinite alternate; }
+:where(.p-genai) .ga-stage.on .ga-drift { animation: ga-bob 4.2s ease-in-out calc(var(--n) * -1.4s) infinite alternate; }
+:where(.p-genai) .ga-stage.on .ga-stray { animation: ga-blink 3.4s ease-in-out calc(var(--n) * -.31s) infinite alternate; }
+:where(.p-genai) .ga-stage.on .ga-column { animation: ga-grow .9s cubic-bezier(.23,1,.32,1) calc(.25s + var(--n) * .09s) both; }
+:where(.p-genai) .ga-stage.on .ga-tick { stroke-dasharray: 1; animation: ga-tick .5s ease-out calc(.8s + var(--n) * .25s) both; }
+@keyframes ga-march { to { stroke-dashoffset: -18; } }
+@keyframes ga-flow { from { stroke-dashoffset: 160; } to { stroke-dashoffset: 0; } }
+@keyframes ga-bob { from { translate: 0 -4px; } to { translate: 0 4px; } }
+@keyframes ga-blink { to { opacity: .15; } }
+@keyframes ga-grow { from { scale: 1 0; } }
+@keyframes ga-tick { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* ---------- overview: the whole column, the requirements in their own panel ---------- */
+:where(.p-genai) .ga-over { padding-block: clamp(48px,5vw,80px); }
+:where(.p-genai) .ga-over .wrap { display: grid; grid-template-columns: minmax(0,7fr) minmax(0,5fr); gap: 32px clamp(32px,5vw,72px); align-items: center; }
+:where(.p-genai) .ga-first { margin: 0; font-size: clamp(19px,1.75vw,24px); line-height: 1.62; color: var(--ink); }
+:where(.p-genai) .ga-second { margin: 0; padding: clamp(24px,2.4vw,34px); border-radius: 0 18px 18px 0; border-left: 4px solid #007E9C; background: #F2F6F9; font-size: 16.5px; line-height: 1.7; color: #33505F; }
+
+/* ---------- solutions: three pictures, each joined to its title, stepping up ---------- */
+:where(.p-genai) .ga-work { padding-block: clamp(48px,5vw,76px); }
+:where(.p-genai) .ga-work h2 { margin: 0 0 clamp(26px,3vw,40px); max-width: none; font-size: clamp(26px,2.7vw,38px); line-height: 1.2; }
+:where(.p-genai) .ga-work ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; align-items: start; }
+:where(.p-genai) .ga-work li { overflow: hidden; border-radius: 18px; background: #fff; border: 1px solid rgba(15,49,71,.1); box-shadow: 0 1px 2px rgba(15,49,71,.05), 0 22px 44px -30px rgba(15,49,71,.45); transition: transform .3s cubic-bezier(.23,1,.32,1); }
+:where(.p-genai) .ga-work li:nth-child(1) { margin-top: 56px; }
+:where(.p-genai) .ga-work li:nth-child(2) { margin-top: 28px; }
+:where(.p-genai) .ga-work img { display: block; width: 100%; height: auto; aspect-ratio: 486 / 336; object-fit: cover; }
+:where(.p-genai) .ga-work h3 { margin: 0; padding: 20px 22px 24px; min-height: 96px; font-size: clamp(17px,1.4vw,20px); line-height: 1.35; color: var(--ink); }
+@media (hover:hover) and (pointer:fine) {
+  :where(.p-genai) .ga-work li:hover { transform: translateY(-6px); }
+}
+
+/* ---------- use cases: heading beside its introduction, five equal tabs, points beside a large video ---------- */
+:where(.p-genai) .ga-uses { padding-block: clamp(48px,5vw,76px); }
+:where(.p-genai) .ga-uses-head { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 12px 40px; align-items: end; margin-bottom: clamp(24px,2.6vw,34px); }
+:where(.p-content.p-genai) .ga-uses-head .prose :is(h2,p) { margin: 0; }
+:where(.p-content.p-genai) .ga-uses-head .prose h2 { font-size: clamp(28px,2.9vw,40px); }
+:where(.p-content.p-genai) .ga-uses-head .prose p { max-width: 62ch; color: #CFE2EC; }
+:where(.p-genai) .ga-uses .tabs [role=tablist] { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 6px; padding: 6px; margin-bottom: 28px; border: 1px solid rgba(170,222,239,.18); border-radius: 999px; background: rgba(255,255,255,.04); }
+:where(.p-genai) .ga-uses .tabs [role=tab] { width: 100%; min-height: 46px; justify-content: center; text-align: center; border: 0; border-radius: 999px; background: transparent; color: #CFE2EC; white-space: nowrap; transition: background-color .2s ease, color .2s ease; }
+:where(.p-genai) .ga-uses .tabs [role=tab]:hover { background: rgba(139,227,242,.12); color: #fff; }
+:where(.p-genai) .ga-uses .tabs [role=tab][aria-selected=true] { background: #35D0EA; color: #03121D; }
+:where(.p-genai) .ga-case { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 28px 40px; align-items: stretch; }
+:where(.p-genai) .ga-case>.prose { padding: clamp(22px,2.2vw,32px); border: 1px solid rgba(170,222,239,.16); border-radius: 18px; background: linear-gradient(165deg, rgba(31,104,134,.26), rgba(9,40,60,.3)); }
+:where(.p-content.p-genai) .ga-case>.prose h3 { margin: 0 0 16px; font-size: 22px; color: #fff; }
+:where(.p-content.p-genai) .ga-case>.prose ul { list-style: none; margin: 0; padding: 0; }
+:where(.p-content.p-genai) .ga-case>.prose li { position: relative; margin: 0; padding: 11px 0 11px 34px; font-size: 16.5px; line-height: 1.55; color: #E1EFF6; }
+:where(.p-content.p-genai) .ga-case>.prose li+li { border-top: 1px solid rgba(170,222,239,.12); }
+:where(.p-genai) .ga-case>.prose li::before { content: ""; position: absolute; left: 4px; top: 17px; width: 12px; height: 7px; border-left: 2px solid #35D0EA; border-bottom: 2px solid #35D0EA; rotate: -45deg; }
+:where(.p-genai) .ga-case>.vid { margin: 0; align-self: center; }
+:where(.p-genai) .ga-case .vid-screen { border: 1px solid rgba(170,222,239,.24); box-shadow: 0 40px 70px -40px rgba(0,0,0,.8); }
+
+/* ---------- narrower screens ---------- */
+@media (max-width:900px) {
+  :where(.p-genai) .ga-over .wrap, :where(.p-genai) .ga-uses-head, :where(.p-genai) .ga-case { grid-template-columns: minmax(0,1fr); }
+  :where(.p-genai) .ga-work ul { grid-template-columns: minmax(0,1fr); gap: 16px; max-width: 520px; }
+  :where(.p-genai) .ga-work li:nth-child(n) { margin-top: 0; }
+  :where(.p-genai) .ga-work h3 { min-height: 0; padding: 16px 18px 18px; }
+  /* five tabs do not fit across: they wrap into rows */
+  :where(.p-genai) .ga-uses .tabs [role=tablist] { display: flex; flex-wrap: wrap; border-radius: 22px; }
+  :where(.p-genai) .ga-uses .tabs [role=tab] { flex: 1 1 auto; width: auto; padding-inline: 16px; }
+}

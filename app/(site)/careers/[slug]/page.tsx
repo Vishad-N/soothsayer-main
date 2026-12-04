@@ -1,3 +1,4 @@
+import { FormContacts } from "@/components/forms/FormContacts";
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { PageHero } from "@/components/content/PageHero";
@@ -49,6 +50,7 @@ export default async function JobPage({ params }: Props) {
           <div>
             <h2 id="apply-h">Apply for this job</h2>
             <p>{job.title}{job.location ? `, ${job.location}` : ""}</p>
+            <FormContacts />
           </div>
           <div className="fx-card"><ApplicationForm jobTitle={job.title} /></div>
         </div>

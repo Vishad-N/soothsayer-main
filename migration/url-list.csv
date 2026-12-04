@@ -37,7 +37,7 @@ old_path,group,action,target_path
 /videos,Resources,build,/videos
 /blog,Resources,build,/blog
 /podcasts,Resources,build,/podcasts
-/philanthropy,Resources,build-placeholder,/philanthropy
+/philanthropy,Resources,build,/philanthropy
 /terms-conditions,Legal and HR,build,/terms-conditions
 /privacy-policy,Legal and HR,build,/privacy-policy
 /employee-referral-program,Legal and HR,build,/employee-referral-program

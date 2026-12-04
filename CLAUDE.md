@@ -34,8 +34,9 @@ lib/art/             static SVG generators: section dividers, industry illustrat
 ## Content and links
 
 - Read case studies, articles and jobs through `lib/content`, on the server. Pass what a client component needs as props. A study can be unpublished at any time, so never assume a slug exists.
+- A case study page shows about one page of its PDF after the Background, then leads to the download form (`lib/content/previews.ts`, `components/case-studies/CasePreview.tsx`). The text comes from `content/case-study-previews.json` (`node scripts/extract-case-pdfs.mjs`) and `content/case-study-previews-scanned.json` (`node scripts/ocr-case-pdfs.mjs`, Windows OCR, a few minutes); review it in `migration/case-study-extract*.md`. OCR can misread, so check it against the PDF. Do not edit those JSON files by hand; the whole study stays behind the form.
 - Never link to `https://soothsayeranalytics.com/...`; use paths. `cleanHref` in `lib/content/links.ts` rewrites links in content, and holds the table of moved pages that `next.config.ts` redirects. All permanent redirects are set up in `next.config.ts`.
-- Content from the old site is untrusted: the old server is likely compromised. Never fetch `/philanthropy`.
+- Content from the old site is untrusted: the old server is likely compromised. `/philanthropy` was hijacked once (a gambling page); it was fixed in December 2026 and is read like any other page, but check its text for spam before using it.
 - Keep odd slugs as they are (`sales-representative-AI-solutions`, `-al-driven-`, `-al-initiative`).
 - Video files are never committed. They come from Cloudflare R2 or Cloudinary: `content/video-urls.json`, then `NEXT_PUBLIC_VIDEO_BASE_URL` (see `docs/videos.md`).
 - Case study titles, industries and list order, and blog titles and summaries, follow the live site exactly. Do not shorten or rewrite them. A case study's industry is its tab on the old list page; one under no tab is `cross`.
@@ -144,12 +145,12 @@ Needs client approval: all headlines (option B is our own alternative), the grou
 
 ## Open items
 
-- **Launch:** work through `migration/launch-checklist.md`. It waits on a Sanity project, three Formspree form IDs, the philanthropy text, the 55 videos on Cloudflare R2 or Cloudinary and, if wanted, a GTM ID.
+- **Launch:** work through `migration/launch-checklist.md`. It waits on a Sanity project, three Formspree form IDs, the 55 videos on Cloudflare R2 or Cloudinary and, if wanted, a GTM ID.
 - **Sanity has not been connected.** The import, the Studio and publishing have not run against a real project.
 - **Reports to review:** `migration/report.md` and `migration/pages-report.md` (missing PDF, empty bodies, mismatched titles, broken old pictures, an unfamiliar audio player).
 - **Industry success stories** are marked in the document as candidates to be confirmed. Three are linked to case studies (`STORY_LINKS` in `lib/industries.ts`); confirm them and link the rest. Manufacturing has none in the document, so it lists six existing library studies. Finance has five candidates where the document says four cards.
 - **Hub wording.** The `/industries` headline, introduction and list heading are not from the document.
-- **Wording written during the build** needs client approval: the blog and media introductions and calls to action, the headings around the download, application and enquiry forms, form error messages, the video "being moved" note and the philanthropy placeholder.
+- **Wording written during the build** needs client approval: the blog and media introductions and calls to action, the headings around the download, application and enquiry forms, form error messages, the video "being moved" note.
 - **Office map labels** (`lib/vx/pins.ts`) show "Saudi Arabia & Bahrain" and "Bahrain" separately and omit Qatar and Kuwait, which are in the office list. Confirm with the client before changing.
 - **Dividers:** keep them smooth. The jagged `signal`, comb `ruler` and bar `histogram` drawings were replaced at the client's request.
 - **Fonts:** consider self-hosting Clash Display and Satoshi with `next/font/local` after reviewing the Fontshare licence.

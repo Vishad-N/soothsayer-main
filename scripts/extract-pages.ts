@@ -212,7 +212,7 @@ async function videosPage(): Promise<PageDoc | null> {
 
 const out: PageDoc[] = [];
 for (const row of pages) {
-  const doc = row.path === "/videos" ? await videosPage() : row.path === "/philanthropy" ? null : await extract(row.path);
+  const doc = row.path === "/videos" ? await videosPage() : await extract(row.path);
   if (doc) out.push(doc);
 }
 writeFileSync(join(ROOT, "content", "pages.json"), JSON.stringify(out, null, 1) + "\n");

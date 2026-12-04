@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { createCapabilityViz } from "@/lib/canvas/capability";
-import { CAPABILITIES } from "@/lib/data";
+import { HOME_CAPABILITIES } from "@/lib/home-content";
 
 export function CapabilityExplorer() {
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -21,9 +21,9 @@ export function CapabilityExplorer() {
   return (
     <div className="capx">
       <ul>
-        {CAPABILITIES.map((c, i) => (
+        {HOME_CAPABILITIES.map((c, i) => (
           <li key={c.id}>
-            <Link href={`/bespoke-ai#${c.id}`} className={i === active ? "on" : undefined}
+            <Link href={c.path} className={i === active ? "on" : undefined}
               onPointerEnter={() => setActive(i)} onFocus={() => setActive(i)}>
               <span>{c.name}</span>
               <small>{c.summary}</small>
@@ -33,7 +33,7 @@ export function CapabilityExplorer() {
       </ul>
       <figure>
         <canvas ref={canvas} aria-hidden="true" />
-        <figcaption>{CAPABILITIES[active].summary}</figcaption>
+        <figcaption>{HOME_CAPABILITIES[active].summary}</figcaption>
       </figure>
     </div>
   );

@@ -1,0 +1,984 @@
+{
+ "ai-driven-item-demand-forecasting-for-a-large-outdoor-clothing-company": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a globally renowned outdoor clothing and gear company, operates with a strong emphasis on sustainability and product quality. With a diverse product catalog that spans thousands of items, each categorized by style and color, the company follows a dual-season structure: Spring and Fall, each lasting six months. Accurate demand forecasting is critical for their business, driving the merchandising, inventory, and overall operational planning processes. Their existing forecasting process was limited in its ability to adapt to rapid shifts in consumer demand and emerging market trends, creating inefficiencies in product availability and inventory management. Compounding the complexity, some items carry over from one season to the next, while others are introduced anew or discontinued after a single season. Building an advanced AI-driven forecasting solution capable of handling these nuances would significantly enhance the client's ability to predict demand accurately at a granular level."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The client faced significant challenges in forecasting demand at the style-color level for approximately 7,000 items within their product lifecycle management (PLM) system. These challenges included: 1. Granular Demand Forecasting: The need to predict demand at a highly detailed level--covering both styles and colors--across two distinct seasons. 2. Seasonal Complexity: Items were either \"Fold\" (sold across multiple seasons) or \"No Fold\" (sold in a single season). This classification required distinct modeling approaches to account for the different behaviors of Fold and No Fold products. Moreover, some products were newly introduced, meaning they lacked historical demand data.",
+    "3. Multiple Forecasting Scenarios: Future Preseason Forecasting: Required predictions 12-18 months in advance to support initial buy decisions. Preseason Forecasting: In-season updates to adjust demand based on actual sales, providing the merchandising team with updated insights to refine purchasing.",
+    "In-Season Forecasting: Real-time demand updates for the current season, used by the inventory planning team to adjust stock levels between distribution centers.",
+    "Many newly launched items had insufficient transaction history, making it difficult ? for traditional models to generate accurate forecasts.",
+    "5. External Influences on Demand: The client's demand could be influenced by external factors such as housing market trends, mortgage rates, and even weather patterns. These needed to be incorporated into the forecasting solution to improve accuracy"
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics developed an AI-driven demand forecasting solution that utilized an ensemble of machine learning and time-series algorithms. The solution was customized to handle the complexity of the client's operations, incorporating advanced feature engineering, external data, and flexible modeling techniques to meet their forecasting needs. Here's an in-depth breakdown of the approach: 1. Ensemble Forecasting Models The final solution integrated several forecasting techniques: Time-Series Models: Models like ARIMA and SARIMA were used to capture seasonality and historical demand trends. These were particularly useful for long-established items with rich historical data. Machine Learning Models: Algorithms such as XGBoost and Random Forests were employed to capture non-linear relationships in the data. These models were adept at incorporating features such as promotional activity, weather, and external economic indicators. Ensemble Approach: Predictions from the time-series models and machine learning algorithms were combined to form an ensemble, ensuring robustness and accuracy for both long-term and short-term demand forecasts. 2. Advanced Feature Engineering The forecasting solution was enhanced through meticulous feature engineering. Several key features were designed to capture patterns that would not be immediately visible to traditional models: Promotional Features: The client operates various promotions throughout the year, with heavy discounting around key periods such as Christmas and end-of-season sales. These periods were identified as \"promotion-friendly\" months, and corresponding features were created to highlight these periods. Planned Promotional Data: The client supplemented the forecasting process with planned promotional data, outlining anticipated discounts for specific items. While this promotional plan could change based on actual demand, incorporating it provided additional context, allowing the forecasting model to better predict potential spikes in demand. For example, if an item was moving slower than expected, promotional activities could begin earlier than initially planned. External Economic Data: To further refine the models, external data such as housing prices, mortgage rates, and weather conditions were integrated into the forecasting process. These factors often have a direct impact on consumer behavior, influencing purchasing decisions and demand fluctuations.",
+    "3. Three-Tiered Forecasting The solution addressed the client's need for three distinct types of forecasts: Future Preseason Forecasting: The model generated demand forecasts for 12-18 months in advance. This forecast, covering around 26 retail weeks per season, allowed the merchandising team to place initial buy orders well in advance, mitigating the risk of stockouts or excess inventory. Preseason Forecasting: As the current season unfolded, the forecasting system updated demand predictions for the next season. This allowed the merchandising team to adapt to real-time market trends, making it possible to gradually increase or decrease purchase quantities throughout the season. In-Season Forecasting: The most dynamic component of the solution, in-season forecasting provided weekly demand updates for the remainder of the current season. By analyzing real-time data, this model offered insights into how demand was changing and enabled the inventory planning team to optimize stock levels across the client's two distribution centers in the U.S 4. Addressing Data Limitations with Base-Item Forecasting For newly introduced items that lacked historical sales data, the solution employed a base-item approach. This involved using sales data from similar styles and colors to estimate demand for new items. Given that new items often represented minor variations (e.g., a different color or a slight design tweak), this method provided accurate demand predictions even for products without direct sales history. 5. Weekly Granularity and Retail Week Structure Since the client operated on a retail week calendar, the forecasting solution was designed to deliver demand predictions on a weekly basis. By aligning with the retail calendar, the forecasts were seamlessly integrated into existing processes, ensuring that demand, merchandising, and inventory planning could be executed effectively."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The AI-driven demand forecasting solution delivered significant benefits to the client, transforming their ability to plan inventory, manage promotions, and meet customer demand. Key outcomes included: Enhanced Forecast Accuracy: The ensemble approach, combined with advanced feature engineering, significantly improved the accuracy of demand forecasts at the style-color level. The ability to integrate promotional activity and external data allowed the model to capture demand fluctuations that were previously missed, leading to more precise predictions. Proactive Promotion Planning: Incorporating both planned promotional data and promotionalfriendly months enabled the merchandising team to proactively plan for demand spikes. By aligning promotions with forecasted demand, the client was able to minimize overstock during nonpromotional periods and avoid stockouts during high-demand periods. Real-Time Adaptability: The solution's ability to update forecasts in real-time throughout the season empowered the merchandising and inventory teams to make data-driven adjustments. This flexibility ensured that buy orders and stock levels could be fine-tuned as the season progressed, improving operational efficiency and reducing the need for emergency restocking. New Item Forecasting: The base-item forecasting approach allowed the client to introduce new products confidently, even when they had little or no historical sales data. This method proved highly effective in predicting demand for new designs, ensuring that newly launched items could be supported without causing inventory disruption. Increased Customer Satisfaction: With more accurate demand forecasts and better inventory management, the client saw fewer stockouts and improved product availability across their retail channels. This directly contributed to higher customer satisfaction and reinforced the company's reputation for reliability. Cost Efficiency: By optimizing their inventory planning and reducing excess stock, the client experienced a significant reduction in storage costs. Additionally, the ability to forecast demand for both regular and promotional periods allowed them to minimize over-purchasing during off-peak times, further driving down costs.",
+    "The solution not only improved the client's day-to-day operations but also positioned them for long-term success by making their forecasting system more responsive, data-driven, and aligned with market trends"
+   ]
+  }
+ ],
+ "maximizing-profitability-through-al-driven-coupon-optimization-a-case-study-in-enhancing-retail-success": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Our client is committed to simplifying access to high-quality pet products, with over 675 locations across 41 states. Ranked No. 20 in Entrepreneur Magazine's Franchise 500, this leading pet retailer is now focused on optimizing its coupon strategy for maximum profitability. However, the lack of differentiation between promotional and discount coupons presents a significant challenge. Without clear insights into how these different coupon types of influence customer behavior and overall profitability, our client struggles to craft an effective strategy. Understanding the distinct impacts of these coupon types is crucial for developing a more targeted and profitable approach.",
+    "Objective The objective is to optimize the coupon strategy to maximize profitability by understanding the relationship between factors such as Gross Margin Rate, Discount Margin Rate, various Coupon Penetration Rates, Seasonal Indicators, and Economic Indicators. The approach involves a comprehensive analysis of coupon types and their impact on sales."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "To achieve this, data on different coupon types and their effects on sales were collected and analyzed. A cost-benefit analysis was conducted to measure the return on investment (ROI) of each coupon type, witha particular focus on its impact on the Discount Margin Rate and overall profitability. An AI-driven dynamic coupon allocation system was built & implemented to optimize the distribution of coupons and ensure the most effective use of resources. Real-time monitoring was established to track campaign performance, allowing for continuous adjustments to the strategy. The strategy was initially tested through a pilot program in a store and then scaled across all locations. This ensured that the approach would maximize profit by efficiently varying coupon penetration rates.",
+    "Data & Analysis The data comprised of millions of transactions over five years from various stores and was aggregated at the monthly level using Databricks notebooks to calculate relevant metrics. Derived features were used to construct a nonlinear model that explained the relationship between profit and other key variables. The outcomes of this model were then fed into an optimization algorithm which determined the optimal coupon penetration rate to achieve maximum profitability while maintaining the current revenues"
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The solution delivers significant value by enabling precise, data-driven decision-making. Through advanced modeling of the relationship between profit and key variables, it provides clear insights into the factors that most influence profitability. The optimization algorithm pinpoints the ideal coupon penetration rate and ensures that resources are allocated efficiently to maximize returns. This approach not only reduces uncertainty but also enhances financial outcomes by systematically improving margins and profitability. Moreover, the solution provides a scalable& adaptable strategy that allows the business to respond quickly to changing market conditions. Real-time monitoring and AI-driven adjustments ensure continuous alignment with the optimal strategy which drives sustained growth and a competitive edge in the marketplace. By empowering the business with actionable insights and a robust framework for de cisionmaking, the solution contributes directly to long-term profitability and success. Connect with Soothsayer Analytics to discuss your organization's needs and collaborate on designingefficient, data-driven solutions for a more successful future."
+   ]
+  }
+ ],
+ "leveraging-generative-ai-to-transform-hospitality-financial-analysis": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Our client, a financial analyst firm specializing in the hospitality sector, grappled with the taxing task of evaluating hotel performance and market competitiveness. Our client was faced with a bulk of financial documents and industry reports from various hotels, each presented in diverse and inconsistent formats. This diversity made the process labor-intensive, prone to errors, and time-consuming. Traditional methods required analysts to manually sift through and consolidate data, which delayed crucial decisionmaking and increased the risk of inaccuracies. ?"
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "From the perspective of the end-user, the challenge was profound. Analysts were hindered by the sheer variety of financial documents, each with their own unique format. This inconsistency made standardization very tedious. What made this problem daunting was the variety of data and the report analysis's critical nature. This process involves the use of critical business rules in evaluations, which require a domain expert. Generating financial reports after manually sifting through these documents is a critical task which needs a domain expert to understand and implement such reports. The manual processing of these documents was not only painstaking but also carried an elevated risk of human error--errors that can potentially result in less-profitable, illinformed financial decisions. There was an urgent need for a solution that could automate this complex process, ensuring accuracy, efficiency, and the ability to manage the intricate nuances of financial analysis in the hospitality industry. ? ?"
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "To address the complex challenges faced by our client, we developed the Hotel Evaluation Tool--a comprehensive AI-driven solution designed to automate the parsing, extraction, and analysis of diverse financial documents. This solution leverages cutting-edge Generative AI technologies, including OpenAI embedding models and Claude Anthropic LLMs, alongside Retrieval-Augmented Generation (RAG) approaches, to ensure accurate and efficient data processing. The overall solution can be understood through the following stages: Information Extraction Process Document recognition & preprocessing: The system begins by recognizing and preprocessing the input documents, which can include PDFs, Excel files, and other financial records. This stage involves converting document pages into vector formats, allowing the AI models to efficiently process and analyze thecontent. Gen AI-assisted relevant data filtering & extraction: Leveraging advanced AI techniques, such as OpenAI embedding models and FAISS vector store searches, the tool isolates relevant information from the documents. Claude Anthropic LLMs are then used to extract specific information in predefined formats, ensuring consistency and accuracy. Data validation engine: The extracted data undergoes rigorous validation processes to check document dates, validate data against industry referencedocuments, and review the financial scenarios within the hotel business context. This ensures that only accurate and relevant data proceeds to the next stage. End-to-End Automation Report-specific functions: Once validated, the relevant data is fed into reportspecific mathematical functions. These functions are tailored to generate the complex evaluation metrics typically used in the hospitality industry. By referencing industry documents for inference, the tool ensures that the calculations are in line with industry standards and practices. Web application interface: The processed data and calculations are seamlessly integrated into a web application with a user-friendly interface. This allows users to effortlessly upload documents, control the evaluation using report-specific parameters, and access detailed, accurate, well-formatted downloadable reports in just a few clicks."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The Hotel Evaluation Tool has fundamentally transformed the way financial analysis is conducted in the hospitality industry. From the end-user's perspective, the value of this tool lies in its ability to dramatically reduce the time and effort required to evaluate hotel performance. Time Saved: Traditionally, it could take anywhere from two days to a week to thoroughly evaluate a hotel's financial standing. This tool reduces that time to under 10 minutes, even when considering multiple rechecks. This represents a time savings of up to 40 hours per hotel evaluation, on average. Labor Cost Reduction: Hotel evaluations typically require the expertise of seasoned financial analysts. With this tool, the need for such expertise is significantly reduced, as the tool automates complex calculations and report generation. This leads to substantial cost savings, where the client saves the equivalent of the hourly or weekly compensation of multiple financial analysts. Increase in Revenue: Faster decision-making enabled by this tool allows stakeholders to make informed, confident decisions more swiftly, capturing opportunities that might otherwise be missed. The accelerated analysis has opened new avenues for revenue generation by enabling quicker responses to market conditions. In summary, the Hotel Evaluation Tool is not just a time-saver; it is a game-changer. By combining advanced AI technologies with a user-centric design, it empowers financial analysts to focus on strategic decision-making rather than getting bogged down by manual data processing. This has enabled our client to maintain their competitive edge in a fast-paced market, all while ensuring accuracy, efficiency, and reliability in their financial analyses."
+   ]
+  }
+ ],
+ "revolutionizing-port-and-freight-operations-a-soothsayer-al-initiative": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "In the bustling hub of the United Arab Emirates, our client stands as a paramount figure in port operations. Responsible for handling an expansive range of cargo and connecting a diverse clientele--from prominent shipping companies to agile logistics entities--they were constantly on the lookout for emerging customer opportunities. However, the manual identification process posed a challenge, with their dedicated experts investing significant hours to ensure precision. Enter Soothsayer's AI-driven solution: A game-changer that has fundamentally reshaped the approach to client discovery and engagement."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer's approach was two-fold. Firstly, we implemented an AI solution designed to handle the intricacies of data preprocessing, streamline SQL query generation using transaction and master tables, and utilize machine learning to predict potential business opportunities, including areas vulnerable to upcoming disruptions. But the ingenuity didn't stop there. Recognizing the vast landscape of our client's operations, we introduced a segmentation strategy for both their port and freight forwarding clientele. By using AI and ML technologies, we were able to classify these customers into distinct categories, providing a clearer understanding of their behaviors, needs, and potential growth areas. With these classifications in hand, our AI models actively identified cross-sell and up-sell opportunities, ensuring that our client could not only meet but anticipate the needs of their customers across both operations."
+   ]
+  },
+  {
+   "heading": "Value",
+   "paragraphs": [
+    "The transformation brought by Soothsayer's solution has been nothing short of profound. Not only has the time-intensive process of manual analysis been reduced, but the precision with which potential customers are identified and approached has reached new heights. Our client can now proactively engage with segmented clients, offering tailored services that resonate with their specific needs. Furthermore, the capacity to anticipate and act upon up-sell and cross-sell opportunities has unlocked new revenue streams, allowing our client to further solidify their dominant position in the market. In this dynamic industry, having a foresight powered by AI isn't just a luxury--it's a necessity. Soothsayer's initiative has not only streamlined operations but has paved the way for a more informed, proactive, and customer-centric approach to business. Conclusion Soothsayer worked with the client to develop and continually improve a set of explicable models that can be used to understand their environmental emissions in varying operational configurations. This provided key information to help the client make decisions to optimize their manufacturing process while meeting government regulations."
+   ]
+  }
+ ],
+ "integrated-financial-reporting-system-for-a-leading-port-operator": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Our esteemed client, a preeminent port operator headquartered in the United Arab Emirates, confronted us with a pressing challenge. Serving a vast maritime sector, they manage an extensive cargo throughput, catering to a diverse range of partners from prominent shipping lines to global logistics providers. With operations sprawled over 15 international locations, each governed by distinct time zones and regulatory environments, our client faced complications rooted in their decentralized financial accounting systems. Operating on multiple platforms, this fragmentation translated into an exhaustive monthly financial reporting process, necessitating a dedicated team's effort spanning 8-12 days to consolidate and finalize."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Recognizing the imperative nature of precise and punctual financial reporting in the shipping and logistics domain, our solution was an amalgamation of technological sophistication aligned with sector-specific requisites. Harnessing the capabilities of Azure Synapse Analytics, we presented an integrated cloud solution prioritizing data integrity, security, and scalability. Each of the client's profit centers was addressed with precision. For each segment, we tailored a distinct code to streamline data extraction, cleansing, and embed a robust error-handling mechanism. This intricate structure ensured real-time flagging and rectification of data inconsistencies or discrepancies.",
+    "Data from disparate centers was seamlessly converged into a unified data lake. This consolidated data underwent processing to deduce critical Key Performance Indicators (KPIs) fundamental for accurate financial introspection. To showcase this processed data, we crafted a high-availability table linked to a user-friendly dashboard. Enhanced with comprehensive filters and a role-based access system, this dashboard ensured a customized data view, tailored to individual user requisites."
+   ]
+  },
+  {
+   "heading": "Value",
+   "paragraphs": [
+    "Our innovative solution revolutionized our client's financial reporting paradigm. From a drawn-out monthly process, they transitioned to accessing near real-time financial data with updates every three hours. This operational optimization not only augmented internal workflows but also fortified our client's position as a partner of choice for numerous shipping lines. The timeliness and accuracy of the financial reports enabled transparent and efficient pricing negotiations, a vital aspect when finalizing agreements with port operators. Additionally, this system's integration enriched our client's capabilities in financial planning, auditing, forecasting, and real-time reporting, echoing our expertise in delivering high-impact, domain-centric solutions in the maritime ecosystem."
+   ]
+  }
+ ],
+ "fine-tuned-llm-based-information-extractor-for-fin-tech-company": [
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The Client, a FinTech company, provides innovative financial solutions for residential and commercial real estate companies. However, their current process for extracting required information from insurance documents is inefficient. The client's team spends a significant amount of time and money manually reviewing and processing different insurance documents, primarily Certificates of Insurance (COIs). To address this challenge, the Client seeks to automate the extraction and verification of information from these documents using cutting-edge AI techniques."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "Different Text Format and Jargon: Clients have PDF insurance documents from various carriers, each with unique structures, jargon, and text formats. This variation in the documents was effectively handled by meticulously implementing and testing state-of-the-art deep learning frameworks, large language models, and prompts.",
+    "Compute Resource Cost: LLMs demand hefty computational resources, often relying on expensive GPUs. We've dealt with this by using a three-step approach 1) meticulously selecting efficient LLMs, 2) optimizing fine-tuning with cost-effective resources, and 3) leveraging economical fine-tuning algorithms. This multi-faceted strategy effectively controls computational demands while extracting valuable insights from insurance documents.",
+    "Environment Setup and Package Versions: The rapid evolution of LLMs, frameworks, and dependencies poses a challenge in maintaining stable and compatible environments. We addressed this by meticulously exploring and identifying suitable environments for both fine-tuning and inference of our chosen LLMs."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics tackled the challenge of manually processing insurance documents for a client by building a powerful AI solution. Here's how it works: Understanding the Problem: We worked closely with the client to grasp their business needs and the intricacies of different insurance documents from various providers.",
+    "We analyzed hundreds of these documents, examining page length, size, and formatting to understand the extraction Extracting Text from PDFs Encrypted PDF insurance documents are decrypted and fed into specialized deep-learning based PDF-to-Text extractors for extracting text.",
+    "The extracted text is then passed to the Large Language Models to extract the relevant information from it. Fine-Tuning the AI for Accuracy: We experimented with different language models, prompts, and hyper-parameters to achieve the best results in extracting 19 critical fields like customer and policy details.",
+    "We focused on finding the most cost-effective combination that delivered high accuracy and precision. Extracting Text from PDFs Two automated systems were created: one to continuously fine-tune the AI model, and another to regularly extract information from new insurance documents.",
+    "The extracted data was validated and fed into decision-making modules, with results stored securely.",
+    "The entire solution was designed to seamlessly integrate with their existing systems, ensuring scalability and adaptability for future growth."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Improved accuracy: Soothsayer's AI solution significantly enhanced the accuracy of extracted information, minimizing data errors and downstream issues. Reduced process time: Automation dramatically cuts down manual review time, freeing up employees for more strategic tasks.",
+    "Faster turnaround: Overall document processing is now significantly faster, leading to quicker claims resolution and improved customer satisfaction.",
+    "Conclusion: This AI-powered solution for automated insurance document processing demonstrated the transformative power of AI in streamlining complex business operations. By extracting key information with superior accuracy and significantly reducing processing time, it not only addressed the client's immediate challenges of manual review and inefficiency, but also paved the way for future advancements. With automation freeing up valuable resources, the client can now focus on higher-level tasks and strategic initiatives, while also benefiting from potential cost savings down the line. This project stands as a testament to the significant impact AI can have on traditional business processes, opening doors for continuous improvement and future innovation."
+   ]
+  }
+ ],
+ "multilingual-legal-assistance-chatbot-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is one of the world's largest systems suppliers for the food, beverage, and pharmaceutical sectors, offering a portfolio of machinery, plants, advanced process technology, components, and comprehensive services. It operates through five business divisions supported by over 18,000 dedicated employees in 62 countries. As a global leader in its field, the organization's vast presence has created challenges in effectively accessing and utilizing its extensive data resources.",
+    "As a global leader employing a multilingual workforce across 62 countries, the client encounters unique challenges in streamlining legal consultations. The company struggle with the complex responsibility of managing legal inquiries in various languages, ensuring all employees have access to crucial information, including their go-to- lawyers, company information management data, approval and representation policy, and accurate, up to date legal information. The legal teams observe that many basic inquiries could be resolved using information readily available on the Legal Intranet site. This situation calls for a solution that effortlessly provides swift, precise legal advice in a friendly tone and preferred languages, connects employees with legal experts relevant to their queries, and incorporates dynamic legal resources to ensure information is comprehensive and up-to-date."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Our solution for the \"Ask Legal\" initiative is a secure, centralized web application, powered by an advanced Large Language Model (LLM) chatbot, specifically designed to meet the complex needs of client's legal team. This solution is designed to respond to queries in a specific, friendly tone, ensure accurate information, managing multilingual legal queries, and providing access to dynamic information, our web application features several key capabilities: Multi-Agent framework: Developed an advanced, single-interface framework capable of responding to queries related to any of the sub-legal departments that has both structured and unstructured data. This multi-agent framework ensures smooth interactions and the efficient resolution of a wide range of legal inquiries.",
+    "Multilingual Response Capability: Utilizing cutting-edge LLM technology, the chatbot can comprehend and respond to queries in over 20 languages, catering to the diverse linguistic needs of the client's workforce. This guarantees that all employees, irrespective of their location or language, have access to precise legal information. Data Synchronization: A built-in pipeline automatically synchronizes the data daily, ensuring the information within the web application remains up-to-date. This feature is crucial for maintaining the accuracy of legal consultations provided by the chatbot and for the client's legal team to easily update the database with new documents or policies and remove outdated information without extensive IT involvement, supporting the dynamic nature of legal documentation and compliance policies",
+    "Accurate and Precise Response: To ensure accurate and reliable responses, the application incorporates various safeguards. These measures include mechanisms to prevent the generation of inaccurate (hallucinated) responses, the capability to source information exclusively from designated data sources and to cite these sources, providing disclaimer message and the employment of the most advanced LLM models renowned for their proficiency in understanding and responding to complex queries accurately in a friendly tone and given format. Feedback Integration: Enhancing the chatbot's response quality, the application enables the collection of feedback from legal team members on each response provided by the chatbot. This feedback is crucial for refining the chatbot's responses by supplying this data for retrieval updates or document corrections, and also offers the potential to fine-tune the LLM model in the future.",
+    "By incorporating these features, our solution not only meets the specialized needs of the client's legal team but also lays a foundation for continual enhancement, ensuring the provision of up-to-date, accurate, and accessible legal support across the organization.",
+    "The Conclusion The \"Ask Legal\" initiative represents a pivotal step for Client towards bolstering its legal support framework globally. By tackling the challenges of providing multilingual support, ensuring dynamic information integration, and facilitating easy document management, Client aims to significantly elevate the quality of its legal consultation services. This initiative is not just about enhancing operational efficiency; it's also a testament to Client's dedication to fostering a supportive, informed legal environment for its workforce worldwide."
+   ]
+  }
+ ],
+ "enterprise-chat-gpt-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is one of the world's largest systems suppliers for the food, beverage, and pharmaceutical sectors, offering a portfolio of machinery, plants, advanced process technology, components, and comprehensive services. It operates through five business divisions supported by over 18,000 dedicated employees in 62 countries. As a global leader in its field, the organization's vast presence has created challenges in effectively accessing and utilizing its extensive data resources. Data retrieval a significant issue, with data not always available to the right people at the right time."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The project's objective is to build a centralized, state-of-the-art solution leveraging an advanced Large Language Model (LLM) chatbot, enabling secure and access to the company's extensive internal data, including policies, procedures, and in-depth product knowledge, while implementing strict data security protocols to prevent unauthorized access."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "Identifying the right combination of frameworks, tools, and libraries for a rapidly evolving field is crucial for creating a robust and scalable AI model.",
+    "Efficiently delivering a cutting-edge framework within a constrained timeline through strategic collaboration and execution."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Our solution is focused on creating a secure, centralized web application, powered by an advanced Large Language Model (LLM) chatbot. The application built on the latest in AI and language processing technologies, supported by cloud capabilities for a robust and scalable infrastructure. The application is designed to expand the platform's capabilities in the future, further improving efficiency and user experience. The implementation of this solution was carried out through strategic collaboration and precise execution, incorporating a wide range of advanced technologies, including the latest services, all while ensuring seamless compatibility. Key components of the solution included: Infrastructure Automation: Utilizing Terraform, the provisioning of cloud resources has been automated, eliminating manual intervention and significantly reducing setup times. This allowed for dynamic scaling and customization of the infrastructure based on the client's evolving needs. Advanced AI Integration: Integrated the latest advancements in AI, including Dall-e 3, ChatGPT 4, and Bing Chat, to power the chatbot. This ensured that the chatbot could deliver accurate, contextually relevant responses by leveraging real-time data and sophisticated language models",
+    "User Experience Redesign: A thorough overhaul of the UI and UX was undertaken, incorporating multiple iterations of wireframe designs to arrive at a user interface that was not only intuitive but also aligned with the client's branding guidelines.",
+    "Custom AI Model Development: The platform enabled the creation of custom AI models. This feature allowed departments to address niche queries with high precision, demonstrating the solution's versatility.",
+    "Advanced Multimodal Capabilities: Integrated Whisper and ChatGPT Vision technologies accommodated a diverse array of user inputs, including images and voice. This functionality enhanced the application's accessibility and engagement by supporting multiple languages, ensuring a seamless and inclusive user experience across various demographics."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The strategic implementation of this solution transformed the client's approach to data management and internal communications: Streamlined Development Workflow: The adoption of automated DevOps pipelines has optimized the web application deployment process, ensured seamless resource management and fostered an environment of continuous innovation.",
+    "Enhanced Chatbot Experience: The integration of state-of-the-art AI technologies has elevated the user experience, providing real-time, accurate, and highly relevant responses to queries.",
+    "Custom AI Models: Teams across the organization can now build and deploy custom AI solutions tailored to their specific operational needs, enhancing efficiency and productivity."
+   ]
+  }
+ ],
+ "ai-driven-electricity-and-gas-price-forecasting-for-predictive-procurement": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Client Objectives Our client occupies a unique position in the energy sector, offering predictive procurement services for electricity and gas. Their primary mission is to provide actionable, accurate forecasts of electricity and gas prices, enabling their clientele to secure these essential commodities at optimized costs. Their scope covers 12 major power generation HUBs across the Eastern USA and the Mid-West."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "Given the volatility of energy prices and the myriad factors affecting them--from supply and demand imbalances to weather fluctuations--our client required an intelligent system capable of short-term, medium-term, and long-term price forecasting. Specifically, the forecasts were to be generated for three distinct time horizons: the upcoming 14 days, the next 3 months, and the ensuing year. The objective was to equip their clients with robust predictive analytics, empowering them to make more strategic procurement decisions."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Data Sourcing & Integration To bolster the forecasting accuracy, we subscribed to premium third-party data sources providing historical and current power prices, as well as granular weather data. These data streams were integrated into our model to ensure that the forecasts were not only precise but also responsive to real-time market changes.",
+    "Multi-Horizon Forecasting Algorithms Soothsayer Analytics, leveraging its domain expertise in machine learning and data analytics, engineered a highly sophisticated forecasting model. The model utilized a variety of complex algorithms, including ARIMA, LSTM, and Prophet, each tailored to suit the forecasting needs of the different time horizons: short-term (14 days), medium-term (3 months), and long-term (1 year)"
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Precision Forecasting Soothsayer's cutting-edge forecasting algorithms have been able to achieve remarkable accuracy across all three-time horizons. This predictive accuracy offers our client's customers a compelling edge in energy procurement, facilitating more cost-effective and strategic decision-making. Comprehensive Insights The advanced analytics provided by our solution offer a deep understanding of market trends and price movements, allowing the client to offer a more comprehensive and valuable service to their customers. In summary, Soothsayer Analytics' AI-driven forecasting solution has not only met but exceeded the client's expectations, setting a new benchmark for precision and reliability in the predictive energy procurement sector. We invite other innovative companies in the energy industry to engage with us and explore how our advanced forecasting solutions can benefit your business."
+   ]
+  }
+ ],
+ "ai-driven-customer-segmentation-for-an-mro-supplier": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Client Objectives Our client sought to harness a decade's worth of customer and order data for actionable sales insights. The key goal was to create dynamic customer segments based on their evolving value to the organization. These insights would then be employed to inform and guide the sales force, either for ramping up promotional activities for less valuable customers or solidifying relationships with those demonstrating increased value."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "Two primary challenges were present: 1. Determining the segmentation technique that would offer actionable insights, beyond traditional methods. 2. Identifying the appropriate time frame to examine within the large data set that spans ten years. After analyzing these challenges, we concluded that traditional segmentation methods like RFM would not suffice. A more nuanced, AI-driven approach was required, focusing on the most recent year's data for relevance."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Technology Stack Given the enormity of the data set and the computational power needed for advanced AI methods, we deployed machine learning models on the Amazon Web Services (AWS) platform. Feature Engineering & Advanced Segmentation Rather than relying on traditional methods like RFM, we leveraged advanced machine learning techniques such as k-means clustering, Gaussian Mixture Models, and hierarchical clustering to create feature-rich profiles of customers. These features encompassed not just purchasing history but also customer interactions, feedback, and behavioral patterns over time.",
+    "Customer Segments We identified four key customer segments through our advanced AI algorithms: 1. Loyal Customers: Consistently strong across multiple metrics. 2. Promising Customers: Demonstrating upward trends in key metrics. 3. At-Risk Customers: Unstable or decreasing performance across key metrics. 4. Lost Customers: Consistently low performance in key metrics."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Dynamic Customer Insights Our system updates monthly, providing real-time, actionable insights into customer behavior and value. This constant renewal ensures the client's sales force can adapt their strategies swiftly. Sales Force Empowerment The advanced segmentation data is communicated to the client's sales team members, allowing them to tailor their strategies according to each customer's current segment. For example, if a 'Loyal Customer' transitions to 'At-Risk,' targeted retention strategies can be immediately deployed.",
+    "Long-Term Impact This advanced analytics initiative educates the sales force, offering not just immediate value but also long-term gains by making sales teams more customer-savvy.",
+    "The system's adaptability allows for proactive customer relationship management, potentially converting 'At-Risk' and 'Lost' customers back into profitable relationships over time. Soothsayer Analytics' innovative, AI-driven customer segmentation solution has equipped our client with a formidable tool for insightful, responsive customer relationship management. We invite businesses with similar challenges to discuss how our tailored analytics solutions could similarly elevate your customer management strategies."
+   ]
+  }
+ ],
+ "ai-driven-dynamic-grid-stability-check-for-a-large-power-utility": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Client Objectives The client is one of the largest power utility companies in North America, responsible for delivering consistent, reliable electricity to millions of households and businesses. The sheer size and complexity of their power grids make it an immensely challenging task to maintain a high level of stability and reliability."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "The conventional method to ensure grid stability involves running extensive simulations with various contingencies--potential disturbances like equipment failure, natural disasters, or cyberattacks that could jeopardize the grid's functionality. Transmission experts then analyze thousands of resultant signal profiles to evaluate the grid's stability. This procedure is not just labor-intensive but also time-consuming, taking several hours of expert analysis every day. Faced with these challenges, the client approached Soothsayer Analytics to develop a quicker, more efficient AI-driven solution for stability checks.",
+    "The Solution Innovative Approach: Soothsayer Analytics harnessed its deep expertise in machine learning and data science to create a cutting-edge AI solution tailored to the client's needs. The solution was designed to automate the entire process of signal analysis, thereby significantly reducing the time and effort needed for grid stability assessments. Data Pre-processing and Feature Engineering: The first step involved pre-processing the complex signals generated during the simulation tests. By utilizing advanced statistical methods, the system built new features from these signals, revealing insights that were not immediately obvious but proved to be crucial for stability assessments.",
+    "Machine Learning Algorithms: We implemented state-of-the-art machine learning algorithms trained specifically to predict grid stability under different contingencies. Each type of contingency had its own customized model to offer highly accurate predictions. Our models boasted an astounding accuracy rate of up to 98% for the majority of contingencies, well above industry standards."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Efficiency and Timesaving: Soothsayer's solution has revolutionized the way our client approaches grid stability assessments. Where previously transmission experts spent hours daily on laborious analyses, our AI-driven model provides quick, accurate evaluations of hundreds of contingencies within a matter of minutes. Strategic Advancements: The solution not only freed up valuable time for the transmission experts but also allowed them to focus on more strategic initiatives. They were able to design and develop additional studies and contingencies, the signals from which could easily be incorporated into Soothsayer's existing framework.",
+    "Future-Proof: Our solution was built with scalability and future requirements in mind. As the client continues to expand and the complexity of the power grid increases, our machine learning models can be easily updated to incorporate new data and contingencies, ensuring that the system remains effective and relevant.",
+    "Long-Term Impact The high efficiency and accuracy of Soothsayer's solution result in considerable cost savings for the client, who can now allocate resources more judiciously. In conclusion, Soothsayer Analytics' AI-driven solution has set a new standard in dynamic stability checks for power utility companies. With proven results and a satisfied, leading client in the industry, we invite other forward-thinking power utility companies to explore how our expertise can similarly transform your stability assessments and broader operational efficiency."
+   ]
+  }
+ ],
+ "opportunities-demand-forecasting-for-auto-glass-repair-and-replacement-company": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "A global leader in vehicle glass repair, replacement, and recalibration is facing challenges due to unpredictable demand and off peak seasons. The company has engaged with Soothsayer to build a robust AI/Data solution that can forecast opportunities for different job types at both the national and district levels. The solution will leverage historical opportunity data, weather, mobility, advertisement, and third-party administrator (insurance) data to provide accurate and timely forecasts. \"The Global Automotive Glass Market was valued at USD 23.2 Billion in 2021 and is projected to attain a market value of USD 31.2 Billion by 2028 at a CAGR (Compound Annual Growth Rate) of 5.1% during the forecast period, 2022\"  vantagemarketresearch"
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "Districts reorganized: Over the past 7 years, certain districts have been reorganized and rearranged, leading to inconsistent data patterns. This issue was addressed at the data preprocessing stage by leveraging machine learning techniques and the expertise of subject matter experts (SMEs).",
+    "COVID-19: The COVID-19 pandemic has caused significant disruptions and anomalies in the opportunity data. COVID correction techniques were implemented to mitigate the impact and improve forecasting accuracy.",
+    "External Data Integration Each of the considered external data sources has different time intervals and distinct time ranges. Additionally, the client follows its own calendar year. Complex, customized, and effective data engineering techniques were implemented to bring all of the datasets to the same time frame and same level of data hierarchy without losing information.",
+    "Feature Selection Each of the datasets contains a large number of attributes. State-of-the-art machine learning techniques and guidance from SMEs were used to identify only the relevant attributes that can assist in forecasting."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer developed a demand forecasting solution for a global leader in vehicle glass repair, replacement, and recalibration. The solution uses historical opportunity data, advertisement data, and additional external data sources like weather, mobility, and third-party administrators (TPA) to provide accurate and timely forecasts. The solution was developed in several essential steps: Data understanding and analysis: Performed an iterative and comprehensive data analysis. Explored and analyzed datasets such as historical opportunity data, advertisement, mobility, weather, and third-party administrator (TPA) data using ML techniques and visualization. This helped to understand the data, extract interesting insights, and identify the most important features for forecasting. Preprocessing and feature engineering: The data was aggregated and transformed to the week and month level. All the features were derived in a way to minimize the loss of information before and after merging. Various techniques were identified and implemented, both using data science and SME expertise, to prepare the data for the model. For instance, COVID extrapolation and interpolation were employed, and adjustments were made to ensure the data was relevant to the current situation. Grouping districts and model buildings: Districts were grouped based on historic patterns. This helped to ensure that similar districts were modeled together, which improved the accuracy of the forecasts. Different state-of-the-art models were explored and developed to forecast opportunities at the national, group, and district levels. These models used not only historical opportunity data but also features from other data sets, such as weather, mobility, advertisement, and TPA. Explainability: High-impact relevant attributes for forecasting were identified and explained using machine learning techniques. This helped the client understand how the model works and make better decisions about how to allocate resources By following these steps, Soothsayer has delivered a state-of-the-art grouping, demand forecasting, and explainability model that provides enhanced accuracy and valuable insights into demand behavior."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The direct impacts of the solutions created by Soothsayer Analytics include Advance Forecasting Model: Advanced state-of-the-art machine learning techniques were leveraged and used to provide the best feasible opportunities for a forecasting model.",
+    "Key Drivers: We analyzed the impact of weather, mobility, and advertisement data on the forecasting opportunities and also provided a list of features that influence the opportunities.",
+    "Business Insights: Throughout the project's execution, we provided our clients with valuable insights at each stage. For instance, during the Data Analysis stage, we highlight important patterns, such as shifts in opportunity trends during specific time periods. Additionally, during the explainability stage, we shared the impactful attributes of weather, mobility, and advertisement."
+   ]
+  }
+ ],
+ "predicting-autoglass-parts-and-building-automated-training-pipeline": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client provides repair or replacement services for auto glass parts either at in-house service centers or directly at customer site. In order to provide better customer service and increase the efficiency of their operations, it is paramount for clients to predict the auto glass part that would be needed for a specific vehicle. These days with vehicles having various Advanced Driving Assistance systems, predicting required parts is a challenging problem even for the car with same make, year, and model. The client collaborated with Soothsayer to build an AI Based solution to predict parts for a vehicle"
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "There are more than 4000 cars in the US market and the number of possible auto glass windshields for a specific vehicle range from mere 1 to as many as 32 for certain vehicles. In addition, at the time of booking the appointment, the client has only VIN information about the vehicle."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer first analyzed and assessed the data available with client to check if data could help predict the parts. Soothsayer later identified and recommended third party data source (IHS) to help augment client data and provide additional information about vehicles using VIN Decoding. Soothsayer developed a framework that builds and train model for each car make year and model. The entire solution  training pipeline and inference pipeline - was productionized and deployed using AWS. The prediction API was deployed with fully serverless architecture. This API was a collection of roughly 4000 models--with one model per vehicle. The retraining pipeline was built in a way so as to update the models with minimal manual intervention while reducing training time."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The models on average could predict the parts correctly about 94%. This helped the client strategically manage inventory, optimize appointment scheduling and provide better customer service. The fully automated pipeline allowed any business user to update the models with ease. All our client needs to do now is upload the new data into the S3 bucket and everything would run automatically with new models available in S3 for deployment. We significantly reduced the time taken to complete the hyper-parameter tuning on the whole data by 85%"
+   ]
+  }
+ ],
+ "predicting-optimum-parameters-for-straightening-machines-for-manufacturing-oil-drilling-pipes": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Our client is a leading global producer of premium seamless pipes for the oil and gas industry. Seamless pipe production involves multiple stages of continuous and discrete processing. The melting stage generates billets which are solid round tubes. The rolling process takes these tubes and goes through a sequential process of piercing, milling, heat treatment, and stretch reduction to generate `mother' tubes. These tubes are then cut into pieces and sent to the finishing facility. The lead end (or the front of the tube) suffers from a defect called `fish mouth', which impacts ovality. This leads to threading defects towards the end of the process known as Black Threads. Black Threads leads to wastage and additional costs in re-processing pipes.",
+    "As part of transforming its manufacturing process by formulating Industry 4.0 initiatives, our client wanted to minimize thread cutback (black threads) through pipe and straightener control and have straightening measurement values within acceptable range. Soothsayer collaborated to build an Artificial Intelligence-driven straightener model that predicts optimal values for parameters that define the straightening process, given an incoming straightness value to maximize the probability of getting acceptable output straightness."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Since the process involves discrete manufacturing, the main challenge was absence of pipe traceability across rolling and finishing sections that inhibit connecting pre-straightener readings with post processing readings. Second, most of the information is captured through various sensors such as IMS and LIMAB, and hence sensor failure or incorrect setting in intermediate processes lead to bad data. Third, inconsistent calibration of straightener machines impacted data distribution. Lastly, half processed batches created deviations in aggregate measurements pre and post processing. !"
+   ]
+  },
+  {
+   "heading": "Our Solution",
+   "paragraphs": [
+    "Soothsayer approached the problem in two phases. Phase 1 comprised of understanding the complete manufacturing process and conducting workshops with engineers onsite to clearly identify the use cases and define the scope. Soothsayer then analyzed different data sources and assessed data quality to come up with a multi-step solution design to address reducing Black Threads. The solution framework consisted of the following steps:",
+    "Step 1 : Modeling Relationships Between Straightener Parameters & Outgoing Straightness Machine Learning models were built to predict the outgoing straightness measurement using historical data. One model was developed at batch level to accommodate absence of pipe traceability across the manufacturing process. Another model was developed envisioning the scenario if the client were to have pipe traceability. This was developed at pipe level and training data for same was prepared using out of box approach; applying Hungarian Assignment algorithm to link and trace pipes. Step 2 : Finding Optimal Parameters for Future Straightening Setups This step was framed as an inverse classification problem i.e. given known values for a set of attributes, select values of other attributes (i.e. those which can be controlled) so as to increase the likelihood of output being from a target class. Additionally, a statistical study was done to determine the thresholds for incoming straightness measurement. As straightener machines adversely impact quality of pipes, pipes outside the threshold for incoming straightness measurements are discarded before straightening machine."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Soothsayer's comprehensive approach covering current scenario when there is no pipe traceability ensured solution generate immediate value for client. The models were delivered to client to integrate and deploy in their existing internal AI platform. The pipeline was generalized to ensure applicability of solution on future products. The models developed for future scenario assuming presence of pipe traceability and estimated increase in savings provided more impetus to implementation of pipe traceability."
+   ]
+  }
+ ],
+ "cognitive-automation-of-resume-assessment-candidate-review-for-a-recruitment-process-outsourcing-service-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client provides recruitment process outsourcing services to help its companies streamline their talent acquisition and deliver top talent. It works closely to fill in hundreds of positions every year for a specific US government role with statutory requirements. The initial screening involves reviewing candidate resumes and cover letters to determine if they meet qualifying criteria in terms of experience and location, as well as if the candidate possesses the skills, clearances, and background that would make them especially suited for the position. This was a highly manual process requiring assessment of approximately 100K resumes every year and hence ripe for cognitive automation.",
+    "The client would like to automate the manual resume and cover letter review process. The solution for this problem includes automatically determining whether candidates meet qualifying criteria for the requirement using Artificial Intelligence and Natural Language Processing and then moving them further in the process. The final solution is productionized and integrated with client's applicant tracking system."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer's approach consisted of three sequential phases. The goal of Phase 1 was to develop a detailed technical architecture and user workflow design for the proposed solution. Phase 1 also involved eliciting detailed information regarding all qualifying criteria and building a data set of annotated resumes to be used for the Artificial Intelligence model. Phase 2 consisted of taking the insights and data from Phase 1 and building state-of-the-art AI/Deep Learning & Natural Language Processing models. These models were then exposed as Application Programming Interfaces APIs within the applicant tracking system in a decision support mode, where an end user will see the model predictions but continue to work manually while confirming model outputs. Any disagreements with the model are logged, which initiates a feedback loop that enables further refinement. This allowed for a quantitative measurement and validation of model success. In Phase 3 Soothsayer fine-tuned the model based on end-user feedback to deliver a highly accurate system that was deployed in an automated fashion."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Building systems that automate the resume screening process is of great and lasting value to the client's business, and this engagement was the first step in seeing that come to fruition. Soothsayer's experience and structured approach in project delivery ensured a state-of the-art solution was developed and that it fits seamlessly into the client's workflow. This engagement consisted of a holistic journey that transforms the completely manual process to a fully automated and productionized workflow. The new system will result in recurring ROI in the form of labor savings as well as ensuring they do not miss good candidates. Additionally, the individual solution components that extract insights from resumes and cover letters, and the annotated data set, are reusable to evaluate candidates for other job requisitions."
+   ]
+  }
+ ],
+ "mro-spare-parts-deduplication-for-a-multinational-chemical-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a multinational chemical manufacturing company that has more than one million MRO spare parts in its warehouse. It was using an enterprise-wide inventory management solution (MDRM) to manage the catalogue, but an ineffective in-built search functionality led to the creation of duplicate items in the catalogue as the material engineers would create new purchase requisitions upon unsuccessful search. The existing solution separately provided a rule-based mechanism to identify these duplicates/similar parts to keep the catalogue accurate but the false positive rate was quite high. The material engineers on average approved less than 1% of the recommendations upon review. Over time, the lack of visibility into duplicate items and ineffective detection resulted in the accumulation of unused inventory items, high inventory levels and suboptimal utilization of Capex. It also resulted in inefficient sourcing of parts and price deviations for similar parts. Lastly, the client had to bear the risk of plant shutdown in times of urgency due to a lack of ability to find correct substitutable or similar spare parts.",
+    "To alleviate these issues, the client collaborated with Soothsayer to build a comprehensive AI-driven duplicate detection framework well-integrated with their existing business workflows."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Soothsayer primarily encountered two challenges while developing the solution. Firstly, the large inventory size created enormous search space to find duplicate pairs thus requiring massive computational resources and power which was beyond available infrastructure. Second, the descriptions of the materials such as attributes and their values, though following UNSPSC standards, were often incomplete and unstructured."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer began the project by conducting workshops with all the stakeholders to gather requirements, and to understand all the pain points and constraints to build the blueprint and the roadmap for the framework. After careful consideration, Soothsayer recommended a framework with the following modules: Deduplicate the existing catalogue (Master Data Record Management) database using smart algorithms/models and build a workflow to regularly clean the catalogue. Create a user-friendly portal for catalogue managers and material engineers to search and review potential duplicates suggested by the model. Develop an automated workflow that allows collaboration with vendors to enrich the data on a continual basis. Create a reporting architecture consisting of multiple dashboards to help in the accountability and governance structure of spare parts maintenance including continuous monitoring of AI solutions.",
+    "Prevent new duplicates from getting into the catalogue by integrating the model with the New Material Creation request. During phase 1 of development, Soothsayer built the model to detect duplicates using text-based material descriptions and applying various ML and NLP-based techniques. Soothsayer also evaluated and included additional data sources pertaining to parts such as drawing details, manufacturer details, equipment usage patterns, etc. to further improve the accuracy of the model.",
+    "The second phase utilised the duplicate engine developed in phase 1 for further extending the functionalities of the solution. The functionalities included grouping all the duplicate pairs into classes for faster resolution by catalogue managers, building an interface for them to review potential duplicates, and developing vendor data enrichment processes in which existing material descriptions are reviewed and updated by vendors. Comprehensive dashboards were also developed and deployed to continuously monitor the performance of this AI model, and related KPIs like the number of duplicates detected, potential cost savings etc. Soothsayer also proactively suggested and integrated the duplicate detection model with the existing New Material request workflow to prevent new duplicates from entering the system."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The model has been put into production after successful validation and is scheduled to run every quarter. The user-friendly UI app is being actively used by material engineers across enterprises to investigate and confirm potential duplicates. The higher accuracy of the model as compared to the previous mechanism resulted in a lower number of potential duplicates that need to be manually analysed. The approval rate (confirmation of potential duplicates as duplicates) also significantly increased from <1% to 80%. The cleaning of the existing database has led to savings of tens of millions of USD by avoiding the procurement of identified duplicate spare parts. Regular cleaning will ensure further savings in future. The solution has provided other benefits such as promoting interplant procurement and a virtual warehouse concept, enabling consolidation of orders to get higher discounts, and improved decision-making on purchases leading to additional cost savings."
+   ]
+  }
+ ],
+ "detecting-fraudulent-claims-for-a-large-auto-service-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The largest auto service provider in the U.S. receives millions of invoices and claims per year for glass repair, replacement, and calibration services performed on customer vehicles. These invoices and claims are submitted by client affiliated shops as well as 3rd party shops. They have detected potential fraudulent claims during manual review and observed that most fraud is committed by third party shops by charging for services or products that are not required, pricing more than what is appropriate, or by submitting bogus claims when a vehicle has not been serviced. Reviewing each claim manually to check for fraudulent activity is not feasible. The client had approximately 3.2 million records per year of claim level data which captures granular level information of each claim such as shop and its information, exact job done, parts used, vehicle details, and customer information in a well-defined and structured format. The client wanted to build an A.I. based solution to identify shops with unusual behavior that make these shops mindful of carrying out fraudulent activities."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Data was at an invoice line-item level and to capture variations in a shop behavior the data has to be aggregated at shop level which might result in dilution of anomalies. A shop might have claims that are abnormal couple of years ago but not very recently. Client had no track of historically identified suspicious shops and patterns of fraudulent activities. Also, distribution of volume of insurance claims across the shops is heavily skewed."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "We worked with business and fraud investigation team to understand their manual review approach. We elicited the Key Performance Indicators (KPIs) that business consider as important to capture the fraudulent activities. We identified and created shop-specific metrics (KPIs) that describe its activity or behavior in general. These features could capture static information about a shop such as its location, dealership or not, opening date etc. to capture dynamic behavior such as the percentage of replacement, percentage of molding usage, recalibration ratio etc. Since client didn't have labels for the shops, we used unsupervised Machine Learning anomaly detection algorithms to identify the shops which have abnormal behavior. We used two approaches to find these anomalies: (1) Isolation based approach  Explicitly isolate anomalous shops in a high dimension space and, (2) Clustering  Grouping shops in such a way that objects in the same group are more similar to each other than other groups. With thorough analysis, shops in entire cluster or shops that did not end up in any cluster can be classified as fraudulent."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Solution liberated insights from a powerful dataset that previously displayed no value to the client. It provided the ability to discover shops which were submitting abnormal claims. Prior to this, the client had no mechanism to identify potential fraudulent shops other than manual validation of invoices which was less than 5% of the whole volume of claims received. This solution gave the client a master list of shops which they can refer to while processing the claims. Any invoice claimed from this list of shops was further scrutinized giving them an automated fraud control mechanism rather auditing a smaller number of handpicked shops."
+   ]
+  }
+ ],
+ "ai-based-inventory-optimization-for-an-animal-health-distribution-company": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client's distribution network faced the intricate task of managing inventory to meet diffused customer demand across the United States. The existing manual process was labor-intensive and relied heavily on domain expertise, leading to increased transportation costs and a propensity for overstocking, which in turn led to substantial capital being tied up in unsold inventory.",
+    "The AI Optimization Challenge The core issue identified was the need for an intelligent system that could allocate inventory optimally across distribution centers while considering forecasted demand, transportation costs, network assignment constraints, and minimum order quantities (MOQ). The aim was to transition from a heuristic-based approach to a data-driven model that could scale with the growing complexity and size of operations.",
+    "Soothsayer Analytics' AI Solution Soothsayer Analytics developed a bespoke AI-driven optimization model using Integer Programming, a mathematical approach to decision-making, to determine the most cost-effective distribution of inventory. A Python optimization library was utilized to build the model, providing a high level of customization and the ability to integrate complex business rules. An open-source solver was employed to process the model to tackle the intricate optimization problem. The model included a penalty cost, set at 30% of the item's acquisition cost, to discourage overstocking and to encourage precise inventory levels.",
+    "Operational Constraints The AI model was designed to operate within several non-negotiable business constraints: Forecasted Demand Satisfaction: Ensuring that inventory levels at each distribution center meet the predicted customer demand without fail.",
+    "Single Network Assignment: Each item was assigned to only one distribution network, preventing logistical complications and redundancy.",
+    "MOQ Compliance: The inventory recommendations for each distribution center had to respect the minimum order quantity to benefit from economies of scale and vendor agreements.",
+    "Results & Value Delivered The deployment of the AI-driven optimization model yielded significant financial benefits: Overstocking Costs: The model's predictive accuracy and the overstocking penalty mechanism led to a saving of approximately $1 million in overstocking costs.",
+    "Transportation Costs: Optimized item assignment and inventory levels resulted in approximately $600K savings in transportation costs, thanks to more efficient routing and shipment consolidation. These savings, amounting to a combined $1.6 million for the year 2018, underscored the model's effectiveness and the return on investment that the client gained from this initiative.",
+    "Conclusion The implementation of Soothsayer Analytics' AI optimization model for the client stands as a testament to the power of AI in transforming supply chain logistics. By leveraging advanced algorithms and mathematical precision, the client was able to significantly reduce costs, enhance operational efficiency, and improve service levels. The success of this project serves as a benchmark for future AI-driven initiatives and paves the way for further innovation and strategic growth within the company."
+   ]
+  }
+ ],
+ "taking-action-to-reduce-incurred-claims-handling-costs-for-a-major-insurance-co": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "This insurance company is one of the leading independent insurance brokers in the United States. A major auto client of the company is an on-demand transportation company. The claims that originate from this client are primarily of two types, Bodily Injury and Property Damage. Also, there are claims that sometimes end up in litigation. The objective here is to predict the amount to be paid for each claim given a set of claim attributes and also predict the likelihood of a claim ending in litigation, so that an appropriate action can be taken ahead of time."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Predicting the pay-out on a claim can be tricky since the cost of a bad prediction can be high. To this end, we worked with the client to determine the following pay-out categories, low, medium and high. When it comes to predicting the presence of a counsel in a claim, the challenge was that the number of claims that end up in litigation are a minority of the claims received by the company. In fact, less than 1% of the claims ended up in litigation."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "We worked with the client to come up with the dollar amount ranges that they believe would be low, medium and high costs in terms of claim amounts. Once this was achieved, we predicted the appropriate bucket that a claim amount would fall under as opposed to the exact dollar amount that should be paid for a claim. For example, a zero to $5000 would be considered a low amount for a Bodily injury claim while an amount in excess of $75000 would be considered high. We have leveraged the power of machine learning algorithms to solve the pay-out and litigation probability problems."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "We have correctly identified 80% of the claims, including 71% of the claims with high cost incurred amounts. We were able to predict with 96% accuracy whether a claim would have a presence of counsel. By making use of these predictions, the client was able to allocate these claims to claim handlers with appropriate experience to manage them efficiently. By leveraging these predictions, the client was able to reduce the overall incurred costs and handling costs across all claims."
+   ]
+  }
+ ],
+ "fake-proof-of-purchase-detection-for-a-large-auto-service-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "This US-based auto glass provider processed auto glass related insurance claims as a third party administer for insurance companies. It manually reviewed all the supporting documents for a claim e.g., invoice and vehicle diagnostic reports. It was to determine if a claim was fraudulent by checking its validity and identify any tampering of the documents. The claim count per day is in the thousands and hence they wanted to automate the verification process using AI to identify suspicious claims."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "There were a variety of documents submitted to support a claim. In addition, the format of supporting documents, such as invoices, varied for each claim.",
+    "Thirdly, the image quality was not always good enough for analysis e.g., some scanned documents were tilted, upside down or even partially cut off.",
+    "Lastly, there were several reasons to suspect a claim e.g., structural anomalies in the scanned invoices,",
+    "DOCUMENT text tampering, missing signatures or customer's name, hand-written amounts, dark patches, and poor quality images."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer built a framework consisting of different modules to target each reason for suspecting a claim document. First, we built an image enhancement module to process poor quality images. Extremely poor-quality images were flagged for manual review. The next module was an AI-based document classifier that categorized documents. Then, we applied an Optical Character Recognition (OCR) technique to extract raw text. We used NLP to locate the information of interest in each document to check for content-based tampering. We extracted the information of interest such as Vehicle Identification Number (VIN), invoice dates, shipping dates, and customer name. We then validated the extracted information against other data sources and applied business rules to flag suspicious claims. Spelling mistakes in the invoice can also indicated suspicious activity. The last module used Computer Vision (CV) techniques to identify structural anomalies in fraudulent documents."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Our solution reduced the manual review effort by 60% and increased the detection of fraudulent claims. It also significantly accelerated claim processing."
+   ]
+  }
+ ],
+ "detecting-duplicate-claims-via-machine-learning": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Duplicate claims accounts for significant percent of all billing errors across medical insurance industry. In addition to direct revenue loss for paying the duplicate claim expenses, there is administrative waste and cost of reprocessing a claim for insurance provider. And if that claim must be reviewed by claim examiner, that cost rises even further. Soothsayer's client had a rule-based scoring system that was very conservative leading to lot of false positives and consequently lot of unintended efforts and costs in their review. The review process was partially automated using an expensive licensed tool, but still required a lot of manual effort as examiner had to go through tons of documents and procedures to adjudicate. Client had a team of more than 200 employees to just review these suspected duplicate claim pairs."
+   ]
+  },
+  {
+   "heading": "The Problem Statement",
+   "paragraphs": [
+    "The client was seeking an in-house Artificial Intelligence solution for professional claims that, not only detect duplicate claims with higher accuracy, but also helps discover new patterns that currently bypass the existing rule-based system. A better solution will minimize direct revenue loss, lower labor costs, and eliminate the need to pay for third party tools."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "In addition to sheer volume of claims data, generating and comparing pairs of claims made the problem more computationally expensive. High cardinality of procedure codes, diagnostics codes and modifiers coupled with need for explicability posed a challenge to encode them as inputs to the model."
+   ]
+  },
+  {
+   "heading": "Our Solution",
+   "paragraphs": [
+    "Soothsayer developed the solution in two phases. We collaborated with business stakeholders to understand the goals, with IT team to assess development infrastructure and with end users to know their pain points. We performed deep Exploratory Data Analysis (EDA) to understand the data, assess data quality, derive useful insights, and determine feasibility of the solution. The outcome of the first phase was well laid out design and architecture for the solution. The second phase was about implementing creative features and predictive models, validation and deployment using big data infrastructure."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Our custom-built ML model predicted duplicate claims with 97% recall and 98% precision. It discovered new duplicates patterns that went undetected earlier leading to further reduction in direct revenue loss. Our model was productionized and after conducting due A/B tests and analysis, it replaced existing rule-based engine and associated automation system. The replacement led to additional cost avoidance of $8M in licensing fees for existing tools. Lastly, manual efforts decreased significantly as number of claims flagged for manual reviews were reduced to ~2% of total suspected claims."
+   ]
+  }
+ ],
+ "deep-learning-vision-based-quality-inspection-for-a-leading-appliance-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "One of the largest manufacturers of home appliances wanted to transform the vision-based inspection of the electrical components to improve quality and reliability. The existing inspection system was highly inaccurate and led to both false alarms, leading to labor wastage and lower employee morale. The client had experimented with Deep Learning and was ready to build a state-of-the-art AI solution that would accurately identify bad components, and deploy the solution in a way to scale inside a plant and across plants. ! ??"
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer's approach to deliver value followed the framework, the details of which are shown below. Vision based AI inspection: Soothsayer started with the existing experiments with the clients and implemented tangible steps to modify the architecture and setup of the deep neural network to predict a component quality.Soothsayer made concrete recommendations to improve data collection and model diagnostics around the inspection process to provide better visibility into the effectiveness of the vision inspection system.",
+    "Designing a big data architecture for the future: Soothsayer did a detailed current state assessment of the infrastructure and the future state aspirations of the client to be a data and AI driven organization. Based on the assessment, Soothsayer designed an end to end big data environment in the cloud using an Infrastructure as a Service service model. Soothsayer broke the design into components per the list below. a) Streaming and Ingestion: Soothsayer designed the system to reliably stream images and other sensor data in real time into a central data repository. b) Data Storage: Soothsayer built a storage solution that supports a variety of data format and achieves high performance both of which enable this system to meet today's goals and challenges the future holds. c) AI model development and deployment: Soothsayer designed a notebook based development workflow for model deployment. d) Visualization: Soothsayer included dashboarding and search tools in the architecture to improve the customers visibility of their data and models."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "This solution provided a scalable Big Data architecture appropriate for a variety of manufacturing domainspecific analytics efforts and a set of improvements to an existing image classification model for identifying defects that will ultimately improve their product quality."
+   ]
+  }
+ ],
+ "ai-based-comprehensive-brake-rotor-degradation-assessment-crack-detection-using-computer-vision-for-automotive-testing": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Soothsayer worked with one of the largest designers and manufacturers of precision test equipment and automotive testing services to automate their inspection using vision-based testing evaluation process via Artificial Intelligence."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The client currently conducts auto-part testing by manual inspection. In this process, a technician must shut down a machine at specific intervals, let the machine cool, then manually inspect each auto-part for surface defects. This process is costly and time consuming, requiring significant manual labor. The client engaged with Soothsayer to develop the capability to automatically detect crack formation and characterize its intensity without having manual input into the process. This solution will have major implications in terms of an increase in efficiency and accuracy of testing and it will be scalable to multiple types of testing equipment."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "1. This is an industrial computer vision problem requiring design and execution of an end to end machine leaning pipeline solution which can be deployed in production. 2. Data acquisition is under industrial condition of available space, vibration, light condition, dust and heat, Image background, obstructions, shininess of auto-part surface is a challenge. 3. The client requires detection of extremely small surface defects (cracks)."
+   ]
+  },
+  {
+   "heading": "Overview of Work & Approach",
+   "paragraphs": [
+    "Soothsayer's approach includes design of the video/image data acquisition system, data preprocessing & labeling and building state-of-the-art Artificial Intelligence algorithms that fall under the class of `Convolutional Networks' to detect crack location and intensity using bounding box or apply masking around cracks.",
+    "Soothsayer started with state-of-the-art models and Region Convolution Neural Networks for crack detection. We developed a robust algorithm that can mark a bounding box around detected crack in a fast and accurate way. In parallel, Soothsayer conducted extensive literature review on existing techniques for crack detection using videos/images as well as using other sensory inputs like vibration sensors to identify their advantages and limitations.",
+    "After acquiring enough images in the dataset, Soothsayer implemented a pipeline for image preprocessing, resizing, and image augmentation. We annotated each of the cracks with bounding box using annotation tools to train our model. Soothsayer developed the models using GPU hardware in the cloud. We also performing experiments for hyper parameter tuning on these Deep Convolutional Neural Networks to improve accuracy of the models.",
+    "Conclusion Upon delivery, the client will have a fully tested software product prototype that captures images of auto-part, detects cracks, and that quantifies intensities. The solution will ultimately be integrated into the client's software, and cracks will be shown on a user interface and recorded as structured data. There will be a clear path to productionizing this software onto multiple pieces of equipment and packaging it as a service to automotive companies."
+   ]
+  }
+ ],
+ "building-a-recommendation-engine-for-largest-timeshare-vacation-exchange-network-in-the-world": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "One of the largest timeshare vacation exchange networks in the world has revamped and reintroduced its recommendation engine to help customers find the best units. The newly deployed solution followed a blended approach to recommend resorts based both on a content-based, collaborative filtering and a popularity-based algorithm. However, the recommendation engine failed to meet the desired performance. The recommendations were not as diverse as expected and were biased toward popular resorts. In addition, the extremely sparse user-resort matrix made it hard for the algorithm collaborative filtering to discover similarities across users with confidence. The company engaged with Soothsayer to assess and improve current implementation of its recommendation engine."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer assessed current implementation of recommendation engine along following dimensions: DIMENSIONS OF ASSESSMENT Soothsayer started the assessment by first understanding the business and the customer journey in depth. It worked with all stakeholders, namely Marketing, to identify and rank concrete goals of recommendation engine.",
+    "Based on that, Soothsayer came up with both academic as well as business-oriented metrics at various stages of customer journey to evaluate recommendation engine.",
+    "Soothsayer then assessed the current implementation, identified various drawbacks, and addressed the disconnect between goals and implementation. Soothsayer recommended multi-step implementation to achieve desired performance. During the process, Soothsayer also recommended tweaks in algorithm to better capture member preferences adequately and identified new relevant data sources that could be used. Soothsayer also assessed and made recommendations for improvements for the user experience when interacting with recommendation engine."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The issues that were identified and solutions that were suggested provided a method for improving the recommendation engine, which allows improved inventory management and a better customer experience."
+   ]
+  }
+ ],
+ "building-a-big-data-environment-for-a-large-international-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "A large manufacturer was developing models for their customers in a siloed way. Each team created their own models, infrastructure, data plumbing, etc. to achieve their local goal of building a product that solved a challenge their customers were facing. It became clear that many teams across the company were independently developing similar tools and skill sets without any sharing of information. Additionally, each team built an independent architecture and had to handle the pains of scaling their solution independently."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "We built a scalable solution that would be flexible enough to handle a variety of use cases, which included things like handling both edge and cloud computation and the handoff of data gracefully. The architecture had to be robust and able to handle important issues like data security and governance."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "We worked together with the end users, IT teams, and vendors to design and then implement a Big Data architecture that follows best practices. The solution was built in a modular, scalable way, allowing a single use case to be implemented at a prototype level while minimizing the cost yet still allowing the solution to scale inside that use case or across use cases as the need arose. This provided a method to demonstrate the viability and performance of the Big Data solution, which was used internally to clarify what this type of solution looks like, what problems it solves, and what the logistical impacts are with an internal use case making the impact more relatable. We maintained and monitored the environment.",
+    "The architecture was centered around a data lake where data sets of all kinds reside, including both internal and",
+    "80% external data, and data of all shapes, types, and from all departments. Bringing the data together removed barriers that prevent a complete view of any data problem and enabled the development of more powerful products.",
+    "A variety of complementary tools were implemented in the architecture to maintain responsive data queries for both small and extremely large queries. Finally, the solution was designed with automation in mind, harvesting data sources as they are produced, processing them seamlessly and scalable, and ultimately automatically generating reports for users."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "This solution provided the type of flexible, scalable architecture that is necessary for large organizations like this multi-national company while solving a variety of challenges that are common in these types of solutions that span geographic and political boundaries."
+   ]
+  }
+ ],
+ "predicting-key-process-parameters-for-a-large-integrated-steel-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a Fortune 500 company that manufactures steel. In steel manufacturing, pig iron and other raw materials are combined through a series of processes with the desired result of transforming the pig iron into a specific steel grade. At many of the intermediate stages of this process, the operator's goal is to satisfy a variety of sometimes competing constraints, including the temperature of the infrastructure, the throughput of material, and the quality of the product leaving the process. The state of the process can impact the quantity of product produced and the efficiency of the process; it can result in reduced mixing that can lead to instability in the process, and it can even put the infrastructure at risk.",
+    "A key parameter for understanding the health of the process is the chemical abundance of the material coming out of the process. When the process finishes, a sample is taken, and the chemical abundance can be measured at a laboratory. This process of taking a sample, transporting it to the laboratory, and measuring the chemical abundance takes an extended period of time. As a result of this delay, the operators are forced to use outdated information about the chemical abundances when making their decisions about how to optimize the process. The goal of this project was for Soothsayer Analytics to use the historical data on chemical abundances and the measured process parameter to predict what the chemical abundance would be at present if a sample was taken and the chemical abundance could be measured instantaneously. This prediction would give the operator more timely and accurate information to make tactical decisions on how to optimize the process."
+   ]
+  },
+  {
+   "heading": "The Impact",
+   "paragraphs": [
+    "The operator's goal is to produce as much of the product as possible while wasting as little of the raw material as possible, both in their local process and across the entire production line. Not having accurate measurements of chemical abundance reduces overall throughput, thus increasing costs and waste and decreasing productivity. The operator must also balance the chemical content so as not to have too much or too little of certain key chemicals. The right control of chemicals directly affects the quality of the product. Having real-time predictions of the chemical abundance would help the company reduce the wastage of raw materials, while also reducing the need for reworking of product later in the process. It would alsohelp the operator produce higher quality product, which is directly related to their ability to sell the product to clients who have very specific requirements for the quality of product they will purchase. Predicting the chemical abundance in real-time would provide accurate and timely information to key decision-makers to help them do their jobs more effectively. Once the strategy for predicting chemical abundances in this particular phase of the process is in place, the company could apply the strategy in other phases of the process where accurate and timely predictions are also needed."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics worked with the client to identify and prioritize the process parameters for understanding the chemical process. We built a set of complementary models that inspected the historic data in different ways to provide a data-driven determination of which approaches performed best for these predictions. We then built a comprehensive set of tests to systematically improve the performance of the models and worked with the company to build a blueprint for model deployment, retraining, and other logistical constraints."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "There were two challenges in this project that frequently occur in manufacturing environmentswhere the process is being iteratively improved. The first question is how much data to include in the modeling effort. The other question is whether to include atypical operation in the modeling effort.",
+    "In manufacturing environments, like in many data sets, we expected the nature and quality of the data to change over time as sensors were put in place, replaced, or upgraded. The further back in time we go in the data, the more of these changes we can expect. This causes a tradeoff because ML and AI models typically perform best with a large amount of data, however including time periods that behave differently than the current operation can negatively impact the model predictions. Using the expert's understanding of how frequently the equipment is changed, we chose to use approximately one year of data. One implication of this choice is that we didn't have a long enough time period to observe multiple examples of the seasonal weather patterns, which limited our ability to explore the impact of seasonal weather patterns on the process. In addition to the lack of sufficient data, the data set also had a few months' worth of anomalous data (data that the subject matter experts verified was atypical). This also presented a dilemma. Excluding the anomalous data in the modeling effort will likely improve the model accuracy during typical operation; however, the company wants the model to be able to operate during periods of atypical operation as well. We worked with the client to develop model architectures to overcome these challenges based on the specifics of their business logic as well as their preferences."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "To measure the success of our model, we used RMSE (Root Mean Squared Error), which is an error metric with good properties. We selected this metric in part due to its increased sensitivity to extreme values, which is highly relevant to the chemical abundances we wanted to predict.",
+    "At the start of the project, the company had a model in place. Throughout the project, Soothsayer provided feedback on best practices for model development, helped improve the quality of the data set, and experimented with additional complementary models. Through these steps, we decreased the error in the model (RMSE) by about 30%. We also helped guide the company in how to deploy these and other models into their technology stack. This helped empower their team to build better models, to deploy them, and ultimately to help the operators make more informed and timely decisions about how to optimize the process."
+   ]
+  }
+ ],
+ "market-intelligence-mining-emails-and-finding-actual-customer-sentiment-for-a-large-manufacturing-firm": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "This manufacturing company has been a global equipment and process technology provider for the food industry and a wide range of other industries. They have an internal newsletter that is circulated, in the form of an email, to all employees on the goings-on in all the industry wide topics that have a direct or indirect impact on the short- and long-term financial health of the company. The client wanted to know if all the enormous corpus of text across these emails can be leveraged to extract meaningful and actionable information. The goal of this exercise is to showcase how the client can harness some of the power of big data and improve their information flow throughout the organization and gain new abilities for market intelligence. This knowledge can be directly incorporated into R&D, sales efforts, and other advanced analytics initiatives. The ultimate goal is to help the client understand macro/micro level developments in the marketplace (at the consumer level) spanning all their verticals so that they can enhance decision making at all levels. This use case takes them well outside the confines of traditional data analytics and into the realm of Big Data."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "There were multiple challenges in coming up with an effective solution for this problem. One of them was that we are dealing with text that is stored in the form of emails. This poses a challenge, because parsing emails adds a layer of complexity over parsing traditional textual data sources. Another challenge was a strategic one, how would you pick a handful of important topics out of thousands of articles circulated across multiple years that would be most interesting for social media sentiment analysis."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "We built a corpus of text documents using cutting-edge big data tools. We then implemented natural language processing techniques to identify lists of words and their corresponding importance in terms of the overall context. We worked with the client to prioritize the list into the 100 most important topics to track the public sentiment of. Some of these topics even included the names of the client's vendors. We then provided the sentiment for each of these topics from a variety of social media sources including Twitter and some popular news websites. A distributed computed environment proved instrumental in processing the huge amounts of data and generating sentiment graphs in real time by scraping the internet."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "By leveraging the real-time sentiment of these topics, the client was able to take decisions that have a direct impact on the business outlook of the company. This sentiment analysis helped the client get in touch with their partner businesses and vendors to discuss the public perception of their respective firms and certain products, in particular, and work together to with them to change the overall public perception into a positive one."
+   ]
+  }
+ ],
+ "demand-forecasting-for-a-large-distributor-of-school-meals": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client provides over a million meals per day across the US, operating out of 14 distribution centers. They offer a variety of items to different clients and have a wide range of menus. The client was interested in a robust, demand planning solution that improved their existing formula-based forecast accuracies for each individual item for each menu at each school."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "The forecasts had to be highly granular (at a school, date, meal type, and menu item level). The solution was expected to handle new food items, new schools, and new item item interactions automatically. Also, a nontrivial number of items had erratic ordering patterns with seemingly arbitrary durations of zero orders."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer's solution, dubbed as `smart forecast,' is a machine learning forecasting system developed using open source technology and custom built for the business challenges. The overall system is designed to intelligently learn from the ordering patterns of customer base and create intelligent, data-driven predictions. The solution involves a system of non linear models that accurately predict if a customer is going to order and predicts the quantity if the customer is going order.",
+    "This innovative approach overcame a key data challenge that most food items were not ordered at each individual school, which was essential for obtaining a high accuracy solution. Sootsayer improved the robustness of the solution by ensembling global prediction models that learn from data on all schools with school specific models. This provides Soothsayer with the ability to learn from both the school-specific model and the overall model in order to make the most useful predictions. The forecasting models also leverage item and school level clusters that were developed using machine learning to handle new schools and new food items."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Soothsayer was able to more than double the client's existing demand forecast accuracy. The solution we built also included self-learning and adaptive functionality, meaning as new data comes in, the model can automatically learn, retrain itself, and continue increasing its accuracy. Soothsayer presented the insights from the forecast as beautiful dashboards that helped stakeholder decisions. Soothsayer's solution will provide:  Providing a more accurate forecast  Reducing inventory levels  Providing insights during the engagement that led to reworking of internal processes."
+   ]
+  }
+ ],
+ "data-analytics-to-reduce-loss-and-optimize-yieldcase-for-a-large-ductile-iron-pipe-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Ductile iron is cast into iron pipes using centrifugal casting machines. These pipes are produced intwo types and in various sizes with diameters ranging from 80-800 cm. The process runs 24 hours a day and on multiple production lines."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The client wanted to identify areas where the amount of loss could be reduced using data analytics. This was quantified as a 15% reduction in loss. Three specific areas were identified in regards to this process: availability, performance, and quality."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "The difficulty with this project was identifying not only the relevant data for the project, but also identifying issues with the data quality and gaps in the data that would impact the analysis. From here, the challenges included identifying patterns where:",
+    "Production was not reaching optimal values Waste material was exceeding minimal values Time was wasted due to poor processing or management"
+   ]
+  },
+  {
+   "heading": "Overview of Work",
+   "paragraphs": [
+    "Each type of pipe that is casted has a certain amount of steel waste that is associated with its production. It also has a set of specification it must meet (i.e. weight, uniformity, etc.). Since only three centrifugal casting machines were being used, if a new type or diameter of pipe needed to be made, the mold in the machine would need to be changed out. This, along with the shift changes, were the only machine down times that were accounted for in the estimation of total daily yield for the factory. We blended together multiple data sets collected by PLC machines and plant operator's data to build a complete view of the process and then used advanced analytics to drill down to the desired granularity in the data. Along the way, issues pertaining to data collection were identified by cross correlating information. Using this complete view, we developed Key Performance Statistics (KPS) to identify the efficiency of the factory that are designed in part to be in the language that the plant uses when discussing waste: availability, performance, and quality.",
+    "Multiple machine learning models were used to predict key productivity concerns, such as maintenance events, downtimes, and pipe rejections. For each maintenance event, the probability distributions were identified across shifts, CCM's, and pipe diameters. Aberrations were also identified, and the relative constancy of repair teams were determined in terms of efficiency achieved versus efficiency possible. On top of these insights, predictive analytics was utilized to unearth interrelationships between seemingly unconnected incidents. Conclusion Soothsayer's analytical approach allowed the client to gain unprecedented insight into their manufacturing operations. Furthermore, it allowed them to take corrective actions to increase productivity. Improvements on data collection were also recommended to build a higher quality dataset to empower the next generation of analytics solutions. The productivity of the production lines increased by 60-65% through the decrease in loss, opportunities that were identified, and insights that were gained"
+   ]
+  }
+ ],
+ "advanced-ai-based-vehicle-scheduling-and-route-optimization": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Soothsayer is helping one of largest commercial and residential cleaning companies run its operations more efficiently using advanced analytics. Soothsayer is replacing their existing vehicle scheduling software with a custom designed solution that can handle multiple constraints unique to the client, provide demonstrably better results, could do so in a reasonable amount of time, and could be updated on-the-fly as issues developed that impacted the routing."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The client has a significant presence in nearly 48 states across the U.S. and has a collection of single depots and multiple depots based on the respective size of each region of service. The client wanted a major upgrade to their existing scheduling solution to accommodate multiple constraints and to provide the schedule in a reasonable amount of time."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Multiple competing constraints have to be assimilated, and the client wanted significant control in setting the business based priorities of those constraints.",
+    "There were constraints based on distances and time required to travel, customer specific requests, employee and vehicle capabilities, etc.",
+    "Soothsayer had to accommodate various topologies in terms of depots and the need to re-optimize",
+    "SEARCH during the day in response to real time events.",
+    "A solution that gave the exact best schedules could not be built because it would take prohibitive"
+   ]
+  },
+  {
+   "heading": "Overview of Work",
+   "paragraphs": [
+    "Soothsayer began the engagement by understanding the client's business model and documenting the constraints as seen by the client. Soothsayer designed questionnaires and conducted multiple workshopswith the core client team and the end users, the dispatchers doing the scheduling. Soothsayer had access to the historical data of customer requests and the actual schedules and routes taken. Soothsayer did extensive descriptive analytics on this data to find patterns that either corroborated or contradicted the client's intuition. This allowed Soothsayer to provide a reliable picture of their operations. Given the client's complex operations, it was evident that the search space for finding the optimal schedule was going to be prohibitively large. Hence, Soothsayer decided to experiment with state-of-the-artevolutionary algorithms in Artificial Intelligence, like Genetic Algorithms, and probabilistic approximation methods, like Simulated Annealing. When designed properly, these methods work well in approximating the global optimum in a shorter amount of time than finding the exact solution. This is done by intelligently introducing randomness while navigating the solution space. Genetic algorithms",
+    "Genetic algorithms mimic the evolutionary process where there are analogous operations to mutations and crossover to ensure we find the best solution efficiently. Likewise, Simulated Annealing draws inspiration from the process of annealing of metals where there is controlled cooling of metals (selectively accepting less than optimal solutions to finally end up with more optimal solutions close to the global optimum). Soothsayer conducted extensive experimentation and customization and was able to demonstrate a Simulated Annealing based optimization that was significantly better at scheduling than the client's current method. In addition, Soothsayer developed a clever method of re-optimizing during the day which focused on taking existing routes, and selectively modifying them based on chosen constraints to provide a near real time solution.",
+    "Conclusion Soothsayer used advanced AI techniques to build efficient schedules for the client. This resulted in significant savings in terms of workforce requirements, higher on time services, and improved customer satisfaction. This solution was delivered as a scalable web service that can be used for optimization across the client operations in the US."
+   ]
+  }
+ ],
+ "acetylene-slippage-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The Acetylene Reactor, a critical unit in the Olefin plant, synthesizes acetylene by reacting calcium carbide and water. However, unreacted calcium carbide can bypass the reactor, leading to a condition known as \"acetylene slippage.\" This can contaminate downstream products, so it must be monitored and minimized. By predicting acetylene slippage in advance, operators can take corrective actions to prevent contamination of downstream products."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "TAG identification: Identifying the relevant sensors/tags/attributes is challenging because it requires a meticulous review of process documents, DCS diagrams, and PID diagrams, as well as discussion with the plant team and subject matter experts.  Sensor data cleaning: Sensor data is noisy, with gaps and anomalies, which can make it difficult to clean and pre-process.  Model interpretability: Explaining model predictions and variable importance to operators is difficult because it requires a deep understanding of the data and the models.  Alert system: Establishing an alert system that promptly notifies operators and integrates seamlessly with the current IBM alert management system is challenging because it requires careful planning and execution.",
+    "Solutions An end-to-end AI/ML solution was architected and developed using tools such as SQL, Hive, HDFS, PySpark, and Dataiku/RapidMiner: 1. Data Acquisition:  The relevant sensors and attributes were identified by working with the plant team and reviewing plant documentation.  The sensor data was collected in real time from Pi-Server.",
+    "2. Data Preparation:  The data was cleaned, transformed, and feature-engineered to prepare it for modeling.",
+    "3. Model Development:  An advanced ML/AI forecasting model was developed to predict the target TAGs 1 hour and 4 hours in advance. An explanatory model was also created to explain the forecast using influencing TAGs.",
+    "4. Deployment and Monitoring:  A dashboard was implemented to monitor the TAGs in near real time, identify patterns, display predictions, and show alert statuses.  If the forecasted TAG value deviates beyond acceptable bounds, an alert is triggered to notify operators so they can take corrective action.",
+    "Solutions 1. Continuous Improvement: Automated pipelines are in place to make regular predictions and periodically retrain the models to account for changes in the data.",
+    "Value Proposition  Process Optimization: By vigilant monitoring and analyzing acetylene slippage, the solution can help to refine the reaction process and mitigate the chances of calcium carbide slippage. This can lead to improved operational efficiency and reduced costs.  Quality control: By keeping a keen eye on acetylene slippage, the solution can help to ensure that downstream products are pristine and devoid of unwanted calcium carbide residues. This can improve product quality and customer satisfaction.",
+    "In summary, this AI solution predicts and minimizes acetylene slippage in Olefin plant, improving efficiency and product quality."
+   ]
+  }
+ ],
+ "optimizing-cgc-compressor-performance-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics. An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The Cracked Gas Compressor (CGC), a critical unit in the olefin plant, compresses the gas stream for further downstream processing. The first-stage suction drum of the CGC compressor is responsible for separating condensed liquids from the gas stream. However, a high level in this drum can lead to compressor instability or even severe damage. Therefore, a predictive solution is needed to prevent the drum level from exceeding safe limits."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "TAG identification: Identifying the relevant sensors/tags/attributes is challenging, as it requires a meticulous review of process documents, DCS diagrams, and PID diagrams, as well as discussion with the plant team and subject matter experts.",
+    "Sensor data cleaning: Sensor data is noisy, with gaps and anomalies, which can make it difficult to clean and pre-process.",
+    "Model interpretability: Explaining model predictions and variable importance to operators is difficult, as it requires a deep understanding of the data and the models.",
+    "Alert system: Establishing an alert system that promptly notifies operators and integrates seamlessly with the current IBM alert management system is challenging, as it requires careful planning and execution.",
+    "Solutions An end-to-end AI/ML solution was architected and developed using tools such as SQL, Hive, HDFS, PySpark, and Dataiku/RapidMiner: 1. Data Acquisition:  The relevant sensors and attributes were identified by working with the plant team and reviewing plant documentation.  The sensor data was collected in batch mode for model training and in real-time for forecasting.",
+    "2. Data Preparation:  The data was cleaned, transformed, and feature-engineered to prepare it for modeling.",
+    "3. Model Development:  An advanced ML/AI forecasting model was developed to predict the target TAGs 1 hour and 4 hours in advance. An explanatory model was also created to explain the forecasts using influencing TAGs.",
+    "4. Deployment and Monitoring:  A dashboard was implemented to monitor the TAGs in near real time, identify patterns, display predictions, and show alert statuses.  If the forecasted TAG value deviates beyond acceptable bounds, an alert is triggered to notify operators so they can take corrective action.",
+    "Solutions 5. Continuous Improvement: Automated pipelines are in place to make regular predictions and periodically retrain the models to account for changes in the data.",
+    "Value Proposition  Safety and Risk Management: Real-time hazard detection ensures the suction drum level is within a safe range, reducing risks associated with compressor instability or damage.",
+    "Operational Efficiency: By predicting potential upsets, operators can take preventive measures, thus reducing downtimes and improving overall plant performance.",
+    "Product Quality: Maintaining the compressor in optimal condition ensures high-purity ethylene and propylene production.",
+    "In summary, this AI/ML solution proactively detects and prevents potential upsets in the CGC compressor, thereby enhancing safety, efficiency, and product quality."
+   ]
+  }
+ ],
+ "cwt-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The Caustic Wash Tower (CWT) is a critical unit in the olefin plant that removes CO2 and H2S impurities from various process streams using a caustic solution. However, the efficiency of the CWT can be affected by the slippage of impurities like CO2 and H2S overhead, which can lead to negative environmental impacts and product quality issues. Therefore, a predictive solution is required to monitor and control the CWT to prevent these problems."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "TAG identification: Identifying the relevant sensors/tags/attributes is challenging because it requires a meticulous review of process documents, DCS diagrams, and PID diagrams, as well as discussion with the plant team and subject matter experts.  Sensor data cleaning: Sensor data is noisy, with gaps and anomalies, which can make it difficult to clean and pre-process.  Model interpretability: Explaining model predictions and variable importance to operators is difficult because it requires a deep understanding of the data and the models.  Alert system: Establishing an alert system that promptly notifies operators and integrates seamlessly with the current IBM alert management system is challenging because it requires careful planning and execution.",
+    "Solutions An end-to-end AI/ML solution was architected and developed using tools such as SQL, Hive, HDFS, PySpark, and Dataiku/RapidMiner: 1. Data Acquisition:  The relevant sensors and attributes were identified by working with the plant team and reviewing plant documentation.  The sensor data was collected in real time from Pi-Server.",
+    "2. Data Preparation:  The data was cleaned, transformed, and feature-engineered to prepare it for modeling.",
+    "3. Model Development:  An advanced ML/AI forecasting model was developed to predict the target TAGs 1 hour in advance. An explanatory model was also created to explain the forecast using influencing TAGs.",
+    "4. Deployment and Monitoring:  A dashboard was implemented to monitor the TAGs in near real time, identify patterns, display predictions, and show alert statuses.  If the forecasted TAG value deviates beyond acceptable bounds, an alert is triggered to notify operators so they can take corrective action.",
+    "Solutions 1. Continuous Improvement: Automated pipelines are in place to make regular predictions and periodically retrain the models to account for changes in the data.",
+    "Value Proposition  Process Optimization: By continuously monitoring the CWT parameters, the process undergoes continuous optimization, enhancing efficiency in impurity removal.  Quality control: Constant monitoring ensures that the CWT functions within the predefined limits, guaranteeing product quality.",
+    "Safety & Risk Management: Real-time alerts and forecasts ensure immediate detection of potential hazards, enhancing plant safety and product quality.  Environmental Impact Assessment: By tackling the possible emission of impurities, the solution aims to lessen the negative environmental implications.",
+    "In summary, this predictive AI/ML solution for monitoring, forecasting and controlling the Caustic Wash Tower (CWT) in an olefin plant can help to prevent negative environmental impacts and product quality issues."
+   ]
+  }
+ ],
+ "debutanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics. An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The debutanizer, a critical unit in the olefin plant, separates butane (C4) from other hydrocarbons at elevated temperatures and pressures. However, C5 hydrocarbons can sometimes enter the C4 product (C5 overhead slippage), and high column overhead pressure can reduce separation efficiency and product quality. A predictive solution is needed to address these challenges."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "TAG identification: Identifying the relevant sensors/tags/attributes is challenging because it requires a meticulous review of process documents, DCS diagrams, and PID diagrams, as well as discussion with the plant team and subject matter experts.",
+    "Sensor data cleaning: Sensor data is noisy, with gaps and anomalies, which can make it difficult to clean and pre-process.",
+    "Model interpretability: Explaining model predictions and variable importance to operators is difficult because it requires a deep understanding of the data and the models.",
+    "Alert system: Establishing an alert system that promptly notifies operators and integrates seamlessly with the current IBM alert management system is challenging because it requires careful planning and execution.",
+    "Solutions An end-to-end AI/ML solution was architected and developed using tools such as SQL, Hive, HDFS, PySpark, and Dataiku/RapidMiner. 1. Data Acquisition:  The relevant sensors and attributes were identified by working with the plant team and reviewing plant documentation.  The sensor data was collected in real time from Pi-Server. 2. Data Preparation:  The data was cleaned, transformed, and feature-engineered to prepare it for modeling. 3. Model Development:  An advanced ML/AI forecasting model was developed to predict the target TAGs 1 hour and 4 hours in advance. An explanatory model was also created to explain the forecast using influencing TAGs. 4. Deployment and Monitoring:  A dashboard was implemented to monitor the TAGs in near real time, identify patterns, display predictions, and show alert statuses.  If the forecasted TAG value deviates beyond acceptable bounds, an alert is triggered to notify operators so they can take corrective action.",
+    "Solutions 5. Continuous Improvement: Automated pipelines are in place to make regular predictions and periodically retrain the models to account for changes in the data.",
+    "Value Proposition 1. Process optimization:  Enhanced efficiency: Real-time monitoring and analysis of C5 overhead slippage and high pressure in the Debutanizer column improves the separation process by reducing unwanted hydrocarbons in the final product.",
+    "Reduced downtime: Early identification of potential problems can help to prevent unplanned downtime, saving the company money.",
+    "2. Quality Control:  Superior product quality: Continuous monitoring ensures that the separated hydrocarbons meet desired specifications, safeguarding product integrity and customer satisfaction.",
+    "In summary, this solution uses AI/ML techniques to monitor, analyze, and optimize the Debutanizer column in real-time, leading to improved efficiency, product quality, and uptime."
+   ]
+  }
+ ],
+ "deethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics. An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The Deethanizer, a critical unit in an olefin plant, is a distillation column that separates hydrocarbon gases like ethane and propane based on their boiling points. However, two major problems arise during its operation: high C3 overhead slippage and high pressure in the column overhead. These problems reduce yield, affect product quality, and increase safety risks. A predictive machine learning solution is needed to overcome these problems."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "TAG identification: Identifying the relevant sensors/tags/attributes is challenging because it requires a meticulous review of process documents, DCS diagrams, and PID diagrams, as well as discussion with the plant team and subject matter experts.",
+    "Sensor data cleaning: Sensor data is noisy, with gaps and anomalies, which can make it difficult to clean and pre-process.",
+    "Model interpretability: Explaining model predictions and variable importance to operators is difficult because it requires a deep understanding of the data and the models.",
+    "Alert system: Establishing an alert system that promptly notifies operators and integrates seamlessly with the current IBM alert management system is challenging because it requires careful planning and execution.",
+    "Solutions An end-to-end AI/ML solution was architected and developed using tools such as SQL, Hive, HDFS, PySpark, and Dataiku/RapidMiner. 1. Data Acquisition:  The relevant sensors and attributes were identified by working with the plant team and reviewing plant documentation.  The sensor data was collected in real time from Pi-Server. 2. Data Preparation:  The data was cleaned, transformed, and feature-engineered to prepare it for modeling. 3. Model Development:  An advanced ML/AI forecasting model was developed to predict the target TAGs 1 hour and 4 hours in advance. An explanatory model was also created to explain the forecast using influencing TAGs. 4. Deployment and Monitoring:  A dashboard was implemented to monitor the TAGs in near real time, identify patterns, display predictions, and show alert statuses.  If the forecasted TAG value deviates beyond acceptable bounds, an alert is triggered to notify operators so they can take corrective action.",
+    "Solutions 5. Continuous Improvement: Automated pipelines are in place to make regular predictions and periodically retrain the models to account for changes in the data. Value Proposition  Optimal production: The monitoring and alerting capabilities ensure that the Deethanizer column operates within acceptable limits, ensuring the highest yield of desired products.",
+    "Enhanced quality control: The AI/ML systems can detect and alert on deviations, leading to consistent product quality by allowing timely interventions.",
+    "Safety assurance: By detecting and predicting pressure surges and other anomalies, the system aids in averting potential hazards, ensuring both equipment and personnel safety.",
+    "Operational excellence: By continuously analyzing data, predicting potential issues, and automating corrective actions, the system optimizes performance, minimizes downtime, and reduces operational costs.",
+    "In summary, this AI solution to predict and prevent Deethanizer column anomalies in olefin plants, improving safety, quality, and production efficiency."
+   ]
+  }
+ ],
+ "demethanizer-optimization-for-an-olefin-plant-through-real-time-monitoring-and-predictive-analytics": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a global leader in the chemical industry, operates several olefin plants worldwide. These plants are part of its Olefins business unit, which focuses on producing olefins, fundamental building blocks for chemicals and plastics. An olefin plant uses a series of interconnected units to crack hydrocarbon feedstocks into smaller molecules, separate the different hydrocarbons, and remove impurities. The units include furnaces, quench towers, the CGC compressor, dethanizers, demethanizers, depropanizers, debutanizers, acetylene reactors, and caustic wash towers."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "The Demethanizer, a critical unit in the Olefin plant, operate at high pressure and temperatures as low as -100C. This can lead to challenges such as high differential pressure (DP), elevated overhead temperature, and excessive column pressure. These challenges can hamper the efficiency and capacity of the process unit and potentially affect the overall production profitability. A predictive machine learning solution to model and optimize the demethanizer operation could help address these problems."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "TAG identification: Identifying the relevant sensors/tags/attributes is challenging because it requires a meticulous review of process documents, DCS diagrams, and PID diagrams, as well as discussion with the plant team and subject matter experts.",
+    "Sensor data cleaning: Sensor data is noisy, with gaps and anomalies, which can make it difficult to clean and pre-process.",
+    "Model interpretability: Explaining model predictions and variable importance to operators is difficult because it requires a deep understanding of the data and the models.",
+    "Alert system: Establishing an alert system that promptly notifies operators and integrates seamlessly with the current IBM alert management system is challenging because it requires careful planning and execution.",
+    "Solutions An end-to-end AI/ML solution was architected and developed using tools such as SQL, Hive, HDFS, PySpark, and Dataiku/RapidMiner. 1. Data Acquisition:  The relevant sensors and attributes were identified by working with the plant team and reviewing plant documentation.  The sensor data was collected in real time from Pi-Server.",
+    "2. Data Preparation:  The data was cleaned, transformed, and feature-engineered to prepare it for modeling.",
+    "3. Model Development:  An advanced ML/AI forecasting model was developed to predict the target TAGs 1 hour and 4 hours in advance. An explanatory model was also created to explain the forecast using influencing TAGs.",
+    "4. Deployment and Monitoring:  A dashboard was implemented to monitor the TAGs in near real time, identify patterns, display predictions, and show alert statuses.  If the forecasted TAG value deviates beyond acceptable bounds, an alert is triggered to notify operators so they can take corrective action.",
+    "Solutions 1. Continuous Improvement: Automated pipelines are in place to make regular predictions and periodically retrain the models to account for changes in the data.",
+    "Value Proposition Process Optimization: Efficiency boost: By proactively monitoring high DP, overhead temperature, and column pressure in the Demethanizer, the system optimizes its operation, thereby elevating efficiency and the production capacity of the process unit.",
+    "Safety and Risk Management: Enhanced safety: Tracking anomalies like high DP, overhead temperature, and column pressure aids in early detection of potential safety hazards, enabling timely intervention and thus bolstering plant safety.",
+    "In summary, this AI/ML solution optimizes Demethanizer operation by harnessing real-time monitoring and forecasting to improve efficiency, capacity, and safety."
+   ]
+  }
+ ]
+}

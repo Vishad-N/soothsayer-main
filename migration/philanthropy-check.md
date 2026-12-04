@@ -1,0 +1,53 @@
+# /philanthropy Playwright check
+
+49 of 49 passed.
+
+- PASS desktop-1366x650: status 200
+- PASS desktop-1366x650: one h1 "Philanthropy"
+- PASS desktop-1366x650: no sideways scroll
+- PASS desktop-1366x650: headline, intro and button on first screen (button bottom 436 of 650)
+- PASS desktop-1366x650: header does not cover the headline (h1 top 170 header bottom 76)
+- PASS desktop-1366x650: both logos load
+- PASS desktop-1366x650: console clean, no failed requests
+- PASS content has "Soothsayer Foundation"
+- PASS content has "Environment"
+- PASS content has "Education"
+- PASS content has "Healthcare"
+- PASS content has "Kids Read Now"
+- PASS content has "160,000"
+- PASS content has "27,000"
+- PASS content has "Leib Lure"
+- PASS content has "STEAM education"
+- PASS content has "clothing drives"
+- PASS content has "reusable multi-purpose bag"
+- PASS no spam terms
+- PASS no link, image or form points to the old domain
+- PASS sections use theme surfaces
+- PASS dark surfaces keep their depth (background-image set) (3 dark sections)
+- PASS fonts: h1 Montserrat, body Satoshi
+- PASS form present and labelled
+- PASS Reach out button scrolls to the form
+- PASS canonical and description
+- PASS not noindex
+- PASS phone-375x740: status 200
+- PASS phone-375x740: one h1 "Philanthropy"
+- PASS phone-375x740: no sideways scroll
+- PASS phone-375x740: headline, intro and button on first screen (button bottom 455 of 740)
+- PASS phone-375x740: header does not cover the headline (h1 top 170 header bottom 76)
+- PASS phone-375x740: both logos load
+- PASS phone-375x740: console clean, no failed requests
+- PASS wide-1440x900: status 200
+- PASS wide-1440x900: one h1 "Philanthropy"
+- PASS wide-1440x900: no sideways scroll
+- PASS wide-1440x900: headline, intro and button on first screen (button bottom 446 of 900)
+- PASS wide-1440x900: header does not cover the headline (h1 top 170 header bottom 76)
+- PASS wide-1440x900: both logos load
+- PASS wide-1440x900: console clean, no failed requests
+- PASS small-320x640: status 200
+- PASS small-320x640: one h1 "Philanthropy"
+- PASS small-320x640: no sideways scroll
+- PASS small-320x640: headline, intro and button on first screen (button bottom 455 of 640)
+- PASS small-320x640: header does not cover the headline (h1 top 170 header bottom 76)
+- PASS small-320x640: both logos load
+- PASS small-320x640: console clean, no failed requests
+- PASS reduced motion: content visible

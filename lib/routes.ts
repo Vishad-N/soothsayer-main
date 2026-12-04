@@ -8,7 +8,7 @@ export interface Page { key: PageKey; href: string; label: string; header: "dark
 
 /** `header` is the colour of the header text while it sits over the top of the page. */
 export const PAGES: readonly Page[] = [
-  { key: "index", href: "/", label: "Home", header: "dark" },
+  { key: "index", href: "/", label: "Home", header: "light" },
   { key: "bespoke-ai", href: "/bespoke-ai", label: "Bespoke AI", header: "dark" },
   { key: "augent", href: "/augent", label: "AuGENT", header: "dark" },
   { key: "services", href: "/services", label: "Services", header: "light" },

@@ -24,13 +24,15 @@ type Props = InputHTMLAttributes<HTMLInputElement> & {
   hint?: string;
   /** Takes the full width of the form. */
   wide?: boolean;
+  /** Its share of a row where the form is wide (app/forms.css). Half if not said. */
+  span?: "third" | "two-thirds";
   multiline?: boolean;
 };
 
-export function Field({ id, label, error, hint, wide, multiline, required, ...rest }: Props) {
+export function Field({ id, label, error, hint, wide, span, multiline, required, ...rest }: Props) {
   const shared = { id, required, ...errorProps(id, error, hint ? `${id}-hint` : undefined) };
   return (
-    <div className={wide ? "fx-field fx-wide" : "fx-field"}>
+    <div className={wide ? "fx-field fx-wide" : span ? `fx-field fx-${span}` : "fx-field"}>
       <label htmlFor={id}>{label}{required ? <span aria-hidden="true"> *</span> : <small> (optional)</small>}</label>
       {hint && <p className="fx-hint" id={`${id}-hint`}>{hint}</p>}
       {multiline
@@ -43,7 +45,7 @@ export function Field({ id, label, error, hint, wide, multiline, required, ...re
 
 export function Consent({ id, error }: { id: string; error?: string }) {
   return (
-    <div className="fx-field fx-wide">
+    <div className="fx-field fx-wide fx-agree">
       <label className="fx-consent" htmlFor={id}>
         <input id={id} type="checkbox" name="consent" value="agreed" required {...errorProps(id, error)} />
         {/* the policies open in a new tab, so nothing typed here is lost */}

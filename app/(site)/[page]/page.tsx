@@ -2,16 +2,23 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CapabilityArt } from "@/components/bespoke/CapabilityArt";
+import { ConsultingSections, readConsulting } from "@/components/consulting/ConsultingSections";
 import { PageHero } from "@/components/content/PageHero";
 import { RichText } from "@/components/content/RichText";
 import { Section } from "@/components/content/Sections";
 import { Cta } from "@/components/Cta";
 import { Divider } from "@/components/Divider";
+import { GenAiSections, readGenAi } from "@/components/gen-ai/GenAiSections";
+import { OnScreen } from "@/components/OnScreen";
 import { EnquirySection } from "@/components/forms/EnquirySection";
 import { EnquiryAside } from "@/components/predictive/EnquiryAside";
 import { Examples } from "@/components/predictive/Examples";
 import { OutcomeBoard } from "@/components/predictive/OutcomeBoard";
+import { StrategySections, readStrategy } from "@/components/strategy/StrategySections";
 import { Button } from "@/components/ui/Button";
+import { CONSULTING_ART } from "@/lib/art/consulting";
+import { GEN_AI_ART } from "@/lib/art/gen-ai";
+import { BLUEPRINT_ART } from "@/lib/art/strategy";
 import { getCases } from "@/lib/content";
 import { isLegal, pageAt, parentOf, STATIC_PAGES } from "@/lib/content/pages";
 import type { PageSection } from "@/lib/content/page-types";
@@ -19,6 +26,10 @@ import type { Block } from "@/lib/content/types";
 import { CAPABILITIES } from "@/lib/data";
 import "@/app/content.css";
 import "@/components/predictive/predictive.css";
+import "@/components/content/feature.css";
+import "@/components/consulting/consulting.css";
+import "@/components/gen-ai/gen-ai.css";
+import "@/components/strategy/strategy.css";
 
 interface Props { params: Promise<{ page: string }> }
 
@@ -66,18 +77,24 @@ export default async function ContentPage({ params }: Props) {
   const seed = STATIC_PAGES.indexOf(doc) * 37 + 2300;
   /* this page has its own hero diagram, and draws the examples in its text in place of the old picture */
   const predictive = path === "/predictive-analytics";
+  /* these pages have their own arrangement of the same words, and a drawing in their hero */
+  const genai = path === "/gen-ai-for-business-transformation" ? readGenAi(doc) : null;
+  const strategy = path === "/strategy-blueprint" ? readStrategy(doc) : null;
+  const consulting = path === "/data-science-consulting" ? readConsulting(doc) : null;
+  const feature = genai ?? strategy ?? consulting;
+  const featureArt = genai ? GEN_AI_ART : strategy ? BLUEPRINT_ART : CONSULTING_ART;
 
   return (
-    <div className={`p-content${legal ? " p-legal" : ""}${predictive ? " p-predictive" : ""}`}>
-      <PageHero title={title} seed={seed} lede={lede}
+    <div className={`p-content${legal ? " p-legal" : ""}${predictive ? " p-predictive" : ""}${feature ? " p-feature" : ""}${genai ? " p-genai" : ""}${strategy ? " p-strategy" : ""}${consulting ? " p-consult" : ""}`}>
+      <PageHero title={title} seed={seed} lede={feature ? feature.lede : lede}
         crumbs={[{ label: "Home", href: "/" }, ...(parent ? [parent] : []), { label: title }]}
-        art={predictive ? <OutcomeBoard /> : capability && <CapabilityArt id={capability.id} />}>
-        {predictive && <div className="ph-actions"><Button href="#enquire" kind="sky">Talk to us</Button></div>}
+        art={predictive ? <OutcomeBoard /> : feature ? <OnScreen className={genai ? "feature-stage ga-stage" : "feature-stage"} markup={featureArt} /> : capability && <CapabilityArt id={capability.id} />}>
+        {(predictive || feature) && <div className="ph-actions"><Button href="#enquire" kind="sky">Talk to us</Button></div>}
       </PageHero>
 
       <Divider kind={legal ? "ruler" : "signal"} from="deep" to="white" />
 
-      {legal ? (
+      {genai ? <GenAiSections data={genai} /> : strategy ? <StrategySections data={strategy} /> : consulting ? <ConsultingSections data={consulting} /> : legal ? (
         <section className="s s-white">
           <div className="wrap">
             {doc.sections.map((s) => (s.type === "text" ? <RichText key={s.blocks[0]?._key} blocks={s.blocks} className="pc-read" /> : null))}

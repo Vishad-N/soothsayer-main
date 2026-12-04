@@ -91,6 +91,7 @@
 @keyframes pa-grow { from { transform: scaleX(.15); opacity: 0; } }
 
 /* ---------- enquiry ---------- */
+:where(.p-predictive) .pa-enquiry .fx-section { align-items: start; }
 :where(.p-predictive) .pa-enquiry .fx-section > div:first-child { position: sticky; top: 110px; }
 :where(.p-predictive) .pa-enquiry .fx-card { padding: clamp(20px,2.6vw,34px); }
 :where(.p-predictive) .pa-enquiry .fx-grid { gap: 14px 18px; }

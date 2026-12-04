@@ -46,7 +46,7 @@ export default async function IndustriesPage() {
                 <Link href={i.href}>
                   <span className="hub-ico"><IndustryArt sector={i.key} /></span>
                   <span className="hub-name">{i.name}</span>
-                  <span className="hub-text"><strong>{i.h1}</strong><span>{i.subhead}</span></span>
+                  <span className="hub-text"><strong>{i.extended?.lead ?? i.h1}</strong><span>{i.subhead}</span></span>
                   <ArrowIcon />
                 </Link>
               </li>

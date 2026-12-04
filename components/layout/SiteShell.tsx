@@ -2,6 +2,8 @@ import type { ReactNode } from "react";
 import { getCases } from "@/lib/content";
 import { caseHref } from "@/lib/data";
 import "@/app/globals.css";
+import { ConsultPrompt } from "../forms/ConsultPrompt";
+import { CookieNotice } from "./CookieNotice";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { SearchDialog } from "./SearchDialog";
@@ -15,6 +17,8 @@ export async function SiteShell({ children }: { children: ReactNode }) {
       <main id="main">{children}</main>
       <Footer />
       <SearchDialog published={published} />
+      <ConsultPrompt />
+      <CookieNotice />
     </>
   );
 }

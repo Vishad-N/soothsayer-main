@@ -11,12 +11,17 @@ export const REST = 24, RAISE = 42;
 const r1 = (v: number) => Math.round(v * 10) / 10;
 const rad = (degrees: number) => (degrees * Math.PI) / 180;
 
+const level = (v: number) => Math.round(v * 100);
+
 export const project = (x: number, y: number, z = 0): Point => [r1(x), r1(y * SQUASH - z)];
 export const polar = (radius: number, degrees: number, z = 0) => project(Math.cos(rad(degrees)) * radius, Math.sin(rad(degrees)) * radius, z);
 const join = (list: Point[]) => list.map((p) => p.join(",")).join(" ");
 
-/** The middle of each block's angle. The first is just right of the back, then clockwise. */
-export const middle = (i: number) => -60 + i * 60;
+/** The middle of each block's angle: the first three across the back and the last three across the front,
+    both from left to right, so each block faces its card above or below the platform. */
+export const middle = (i: number) => [-150, -90, -30, 150, 90, 30][i];
+/** Where the middle of a block's outer rim is, for the line that joins it to its card. */
+export const rim = (i: number, height = 0) => polar(OUTER, middle(i), height);
 
 /* each block is a slice of a ring, with its two ends held a fixed distance apart from its neighbours */
 const STEPS = 14;
@@ -42,12 +47,15 @@ export function block(i: number, height: number) {
     const outward = -(bx - ax) / Math.hypot(bx - ax, by - ay);
     if (outward > 0.001) walls.push({ key: n, depth: ay + by, points: join([project(ax, ay, height), project(bx, by, height), project(bx, by), project(ax, ay)]) });
   });
-  walls.sort((a, b) => a.depth - b.depth);
+  /* The platform is symmetrical, so some walls are equally near. The server's and the browser's sines can
+     differ in the last digit, so depths are compared rounded and ties keep a fixed order: otherwise the
+     two draw them differently and React reports a hydration mismatch. */
+  walls.sort((a, b) => level(a.depth) - level(b.depth) || a.key - b.key);
   return { top: join(base.map(([x, y]) => project(x, y, height))), walls };
 }
 
 /** Painted from the back to the front. */
-export const PAINT_ORDER = [0, 5, 1, 4, 2, 3].sort((a, b) => Math.sin(rad(middle(a))) - Math.sin(rad(middle(b))));
+export const PAINT_ORDER = [0, 1, 2, 3, 4, 5].sort((a, b) => level(Math.sin(rad(middle(a)))) - level(Math.sin(rad(middle(b)))) || a - b);
 
 /* one line symbol for each domain, drawn in a 48 x 48 box */
 export const EMBLEMS: readonly string[] = [

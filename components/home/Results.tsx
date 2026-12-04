@@ -171,10 +171,10 @@ function Measure({ className, figure, text, unit, icon, children }: {
 export function Results() {
   return (
     <Seen className="results">
-      <Measure className="r-money" figure="$150M+" text="in procurement impact" unit="1 coin = $1M" icon={moneyBag}><Coins /></Measure>
-      <Measure className="r-waffle" figure="70%" text="reduction in manual processes" unit="1 tile = 1%" icon={setting}><Tiles /></Measure>
-      <Measure className="r-ten" figure="10x" text="return on investment, forecasting to fulfilment" unit="1 block = 1x" icon={target}><Tower /></Measure>
-      <Measure className="r-people" figure="25,000+" text="leaders and professionals trained" unit="1 seat = 100 people" icon={notebook}><Hall /></Measure>
+      <Measure className="r-money" figure="$150 Mn+" text="Procurement Impact" unit="1 coin = $1M" icon={moneyBag}><Coins /></Measure>
+      <Measure className="r-waffle" figure="70%" text="Manual Processes Reduction" unit="1 tile = 1%" icon={setting}><Tiles /></Measure>
+      <Measure className="r-ten" figure="10x ROI" text="for Forecasting to Fulfillment" unit="1 block = 1x" icon={target}><Tower /></Measure>
+      <Measure className="r-people" figure="25,000+" text="Leaders and Professionals Trained" unit="1 seat = 100 people" icon={notebook}><Hall /></Measure>
     </Seen>
   );
 }

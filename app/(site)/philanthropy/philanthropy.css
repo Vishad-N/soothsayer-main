@@ -1,0 +1,36 @@
+/* The philanthropy page. Scoped to .p-philanthropy without adding specificity. Light and dark surfaces
+   take their colour and depth from the theme classes (s-white, s-ink), so only layout is set here. */
+
+:where(.p-philanthropy) .ph-art { padding: clamp(10px,1.6vw,18px); background: #fff; }
+:where(.p-philanthropy) .ph-art img { border-radius: 14px; }
+:where(.p-philanthropy) .ph h1 { font-size: clamp(34px,min(5.2vw,9svh),68px); }
+:where(.p-philanthropy) .ph .lede { max-width: 52ch; }
+
+/* the three core areas */
+:where(.p-philanthropy) .phil-areas { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin: 36px 0 0; padding: 0; list-style: none; }
+:where(.p-philanthropy) .phil-area { display: flex; align-items: center; gap: 16px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--mist); color: var(--ink); }
+:where(.p-philanthropy) .phil-area svg { flex: none; color: var(--sky); }
+:where(.p-philanthropy) .phil-area h3 { margin: 0; font-size: clamp(20px,1.8vw,24px); }
+
+/* the plan, one row per step; the tag is a micro-label */
+:where(.p-philanthropy) .phil-plan { display: grid; margin: clamp(32px,4vw,56px) 0 0; padding: 0; list-style: none; counter-reset: step; border-top: 1px solid var(--line); }
+:where(.p-philanthropy) .phil-plan li { counter-increment: step; display: grid; grid-template-columns: minmax(120px,1fr) minmax(0,4fr); gap: 8px 32px; padding: clamp(20px,2.6vw,32px) 0; border-bottom: 1px solid var(--line); }
+:where(.p-philanthropy) .phil-tag { font: 500 12.5px/1.6 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+:where(.p-philanthropy) .phil-tag::before { content: counter(step, decimal-leading-zero) "  "; color: var(--sky); }
+:where(.p-philanthropy) .phil-plan p { margin: 0; max-width: 72ch; font-size: 17.5px; line-height: 1.68; white-space: pre-line; }
+
+/* Kids Read Now */
+:where(.p-philanthropy) .phil-krn-in { position: relative; display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 32px clamp(32px,5vw,72px); align-items: center; }
+:where(.p-philanthropy) .phil-plate { margin: 0; padding: clamp(10px,1.6vw,18px); border-radius: 24px; background: #fff; }
+:where(.p-philanthropy) .phil-plate img { display: block; width: 100%; height: auto; border-radius: 14px; }
+:where(.p-philanthropy) .phil-krn h2 { color: #fff; font-size: clamp(28px,3.2vw,44px); }
+:where(.p-philanthropy) .phil-krn p { margin-top: 1em; max-width: 62ch; color: var(--muted-d); font-size: 17.5px; line-height: 1.68; }
+:where(.p-philanthropy) .phil-figures { position: relative; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin-top: clamp(36px,5vw,64px); margin-bottom: 0; }
+:where(.p-philanthropy) .phil-figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; padding: 22px 24px; border: 1px solid var(--line-d); border-radius: 18px; background: rgba(139,227,242,.06); }
+:where(.p-philanthropy) .phil-figures dd { margin: 0; font: 700 clamp(32px,4vw,52px)/1 var(--display); color: #fff; }
+:where(.p-philanthropy) .phil-figures dt { color: var(--muted-d); font-size: 15.5px; }
+
+@media (max-width: 860px) {
+  :where(.p-philanthropy) .phil-areas, :where(.p-philanthropy) .phil-figures { grid-template-columns: 1fr; }
+  :where(.p-philanthropy) .phil-plan li, :where(.p-philanthropy) .phil-krn-in { grid-template-columns: 1fr; }
+}

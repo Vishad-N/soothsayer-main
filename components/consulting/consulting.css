@@ -1,0 +1,85 @@
+/* /data-science-consulting. Every selector is limited to .p-consult without adding specificity. The hero
+   and the figures are shared (components/content/feature.css). */
+
+/* ---------- the hero's cycle (lib/art/consulting.ts) ---------- */
+:where(.p-consult) .dc-outer { fill: none; stroke: rgba(139,227,242,.14); stroke-width: 1; }
+:where(.p-consult) .dc-loop { fill: none; stroke: rgba(139,227,242,.5); stroke-width: 2; stroke-dasharray: 3 7; }
+:where(.p-consult) .dc-travel { fill: none; stroke: #DDFAFF; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 9 91; }
+:where(.p-consult) .dc-head { fill: none; stroke: #35D0EA; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-consult) .dc-spoke { fill: none; stroke: rgba(53,208,234,.62); stroke-width: 2; stroke-dasharray: 5 6; stroke-linecap: round; }
+:where(.p-consult) .dc-halo { fill: rgba(53,208,234,.09); stroke: rgba(139,227,242,.18); stroke-width: 1; }
+:where(.p-consult) .dc-badge { fill: #0C324B; stroke: #8BE3F2; stroke-width: 1.6; }
+:where(.p-consult) .dc-icon { fill: none; stroke: #E4FBFF; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-consult) .dc-s polygon { stroke: rgba(228,251,255,.5); stroke-width: 1; stroke-linejoin: round; }
+:where(.p-consult) .dc-base .t { fill: #17506F; }
+:where(.p-consult) .dc-base .l { fill: #0F3A55; }
+:where(.p-consult) .dc-base .r { fill: #0A2A42; }
+:where(.p-consult) .dc-mid .t { fill: #2C86A6; }
+:where(.p-consult) .dc-mid .l { fill: #1A6484; }
+:where(.p-consult) .dc-mid .r { fill: #114A66; }
+:where(.p-consult) .dc-top .t { fill: url(#dcx-lit); }
+:where(.p-consult) .dc-top .l { fill: #2BA7C4; }
+:where(.p-consult) .dc-top .r { fill: #157C99; }
+
+/* it moves only while on screen; without that, or with reduced motion, it is complete and still */
+:where(.p-consult) .feature-stage.on .dc-travel { animation: dsc-round 6s linear infinite; }
+:where(.p-consult) .feature-stage.on .dc-spoke { animation: dsc-march 1.4s linear infinite; }
+:where(.p-consult) .feature-stage.on .dc-core { animation: dsc-bob 3.4s ease-in-out infinite alternate; }
+:where(.p-consult) .feature-stage.on .dc-halo { transform-box: fill-box; transform-origin: center; animation: dsc-breathe 6s ease-in-out calc(var(--n,0) * 1.5s) infinite; }
+@keyframes dsc-round { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes dsc-march { to { stroke-dashoffset: -22; } }
+@keyframes dsc-bob { from { translate: 0 -5px; } to { translate: 0 4px; } }
+@keyframes dsc-breathe { 0%, 30%, 100% { scale: 1; } 12% { scale: 1.12; } }
+
+/* ---------- the rest of the opening: two columns across the page ---------- */
+:where(.p-consult) .dsc-open { padding-block: clamp(48px,5vw,76px); }
+:where(.p-consult) .dsc-open .wrap { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px clamp(32px,5vw,72px); }
+:where(.p-consult) .dsc-open p { margin: 0; padding-top: 22px; border-top: 3px solid #007E9C; font-size: clamp(17.5px,1.5vw,20px); line-height: 1.68; color: var(--ink); }
+:where(.p-consult) .dsc-open p+p { border-top-color: rgba(15,49,71,.18); color: #3D5566; }
+
+/* ---------- how it helps: the page's picture beside the three points, joined down one line ---------- */
+:where(.p-consult) .dsc-help { padding-block: clamp(48px,5vw,76px); }
+:where(.p-consult) .dsc-help .wrap { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 32px clamp(32px,5vw,72px); align-items: center; }
+:where(.p-consult) .dsc-help figure { position: relative; isolation: isolate; margin: 0; }
+:where(.p-consult) .dsc-help figure::before { content: ""; position: absolute; inset: 6% 0 0; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, rgba(53,208,234,.24), transparent); }
+:where(.p-consult) .dsc-help img { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; }
+:where(.p-consult) .dsc-intro { margin: 0 0 24px; font-size: 17.5px; line-height: 1.68; color: #3D5566; }
+:where(.p-consult) .dsc-help h2 { margin: 0 0 22px; max-width: none; font-size: clamp(22px,2.1vw,30px); line-height: 1.28; text-wrap: balance; }
+:where(.p-consult) .dsc-help ul { position: relative; list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+:where(.p-consult) .dsc-help ul::before { content: ""; position: absolute; left: 44px; top: 40px; bottom: 40px; width: 2px; background: linear-gradient(rgba(0,126,156,.25), #007E9C); }
+:where(.p-consult) .dsc-help li { position: relative; display: grid; grid-template-columns: auto minmax(0,1fr); gap: 18px; align-items: center; padding: 16px 20px 16px 16px; border: 1px solid rgba(15,49,71,.1); border-radius: 18px; background: #fff; box-shadow: 0 1px 2px rgba(15,49,71,.05), 0 18px 36px -30px rgba(15,49,71,.45); }
+:where(.p-consult) .dsc-help li svg { position: relative; width: 58px; height: 58px; padding: 13px; border-radius: 50%; background: #08263A; fill: none; stroke: #8BE3F2; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-consult) .dsc-help li p { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--ink); }
+
+/* ---------- the delivery method: heading beside its paragraph, six stations on one track ---------- */
+:where(.p-consult) .dsc-method { padding-block: clamp(48px,5vw,76px); }
+:where(.p-consult) .dsc-method-head { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 18px clamp(32px,5vw,72px); align-items: center; }
+:where(.p-consult) .dsc-method h2 { margin: 0; font-size: clamp(26px,2.8vw,40px); line-height: 1.2; text-wrap: balance; }
+:where(.p-consult) .dsc-method p { margin: 0; font-size: 17px; line-height: 1.72; color: #D5E7F0; }
+:where(.p-consult) .dsc-track { position: relative; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 12px; margin-top: clamp(34px,4vw,54px); }
+/* the track runs from the middle of the first station to the middle of the last */
+:where(.p-consult) .dsc-track::before { content: ""; position: absolute; left: calc((100% - 60px) / 12); right: calc((100% - 60px) / 12); top: 50%; height: 2px; margin-top: -1px; background: linear-gradient(90deg, rgba(53,208,234,.3), #35D0EA); }
+:where(.p-consult) .dsc-track span { position: relative; display: grid; place-items: center; }
+:where(.p-consult) .dsc-track svg { width: 84px; height: 84px; padding: 20px; border: 1.5px solid rgba(139,227,242,.55); border-radius: 50%; background: #0A2A42; box-shadow: 0 0 0 7px rgba(53,208,234,.08); fill: none; stroke: #E4FBFF; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-consult) .dsc-track span:last-child svg { background: #35D0EA; border-color: #E4FBFF; stroke: #04202E; }
+/* the stations light one after another when first seen; without scripts or motion they are simply there */
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference) {
+  :where(.p-consult) .dsc-track:not(.seen) span { opacity: 0; }
+  :where(.p-consult) .dsc-track.seen span { animation: dsc-arrive .5s cubic-bezier(.23,1,.32,1) calc(var(--n) * .16s) both; }
+  :where(.p-consult) .dsc-track.seen path { stroke-dasharray: 1; animation: dsc-draw .9s ease-out calc(var(--n) * .16s) both; }
+}
+@keyframes dsc-arrive { from { opacity: 0; translate: 0 14px; } }
+@keyframes dsc-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+@media (max-width:900px) {
+  :where(.p-consult) .dsc-open .wrap, :where(.p-consult) .dsc-help .wrap, :where(.p-consult) .dsc-method-head { grid-template-columns: minmax(0,1fr); }
+  :where(.p-consult) .dsc-help img { max-width: 300px; }
+  :where(.p-consult) .dsc-help ul::before { display: none; }
+  :where(.p-consult) .dsc-help li { align-items: start; gap: 14px; padding: 16px; }
+  :where(.p-consult) .dsc-help li svg { width: 46px; height: 46px; padding: 10px; }
+  /* two rows of three on a phone, each with its own line */
+  :where(.p-consult) .dsc-track { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 8px; }
+  :where(.p-consult) .dsc-track::before { display: none; }
+  :where(.p-consult) .dsc-track span:not(:nth-child(3n))::after { content: ""; position: absolute; left: calc(50% + 40px); right: calc(-50% + 32px); top: 50%; height: 2px; margin-top: -1px; background: #35D0EA; opacity: .6; }
+  :where(.p-consult) .dsc-track svg { width: 68px; height: 68px; padding: 16px; box-shadow: 0 0 0 5px rgba(53,208,234,.08); }
+}

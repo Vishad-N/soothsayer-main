@@ -1,0 +1,138 @@
+/* The consultation window: a lit navy title bar over a white form. Every selector starts at .consult. */
+.consult {
+  width: min(620px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #fff;
+  color: var(--text);
+  overflow: hidden;
+  box-shadow: 0 40px 90px -30px rgba(2,12,20,.75);
+}
+.consult::backdrop {
+  background: rgba(4,18,30,.62);
+}
+.consult[open] {
+  animation: consult-in .28s cubic-bezier(.23,1,.32,1) both;
+}
+.consult[open]::backdrop {
+  animation: consult-fade .28s ease both;
+}
+@keyframes consult-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes consult-fade {
+  from { opacity: 0; }
+}
+/* the page behind stays still while the window is open */
+html:has(.consult[open]) {
+  overflow: hidden;
+}
+/* the title bar stays; only the form scrolls when the screen is short */
+.consult-box {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 32px);
+}
+.consult-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px 16px 28px;
+  color: #fff;
+  background: var(--depth-glows), var(--depth-night);
+}
+.consult-head h2 {
+  margin: 0;
+  font-size: clamp(20px,2.4vw,26px);
+  line-height: 1.2;
+  letter-spacing: -.01em;
+}
+.consult-close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(214,238,248,.4);
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease;
+}
+.consult-close:hover {
+  background: #fff;
+  color: #061F31;
+}
+.consult-close:focus-visible {
+  outline: 3px solid #35D0EA;
+  outline-offset: 2px;
+}
+.consult-close svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.consult-body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 18px 28px 24px;
+}
+/* a little tighter than the forms in the page, so it fits a laptop screen without scrolling */
+.consult .fx-grid {
+  gap: 12px 16px;
+}
+/* in this two-column form the job title keeps a row to itself: nothing else would sit beside it */
+.consult .fx-grid > .fx-field:has(input[name=title]) {
+  grid-column: 1 / -1;
+}
+.consult .fx-field {
+  gap: 4px;
+}
+.consult .fx-field input:not([type=checkbox]) {
+  min-height: 44px;
+  padding-block: 8px;
+}
+.consult .fx-field textarea {
+  min-height: 72px;
+  height: 72px;
+}
+.consult .fx .fx-consent,
+.consult .fx-consent {
+  padding-block: 2px;
+}
+/* on a phone it rises from the bottom and leaves the top of the page in view */
+@media (max-width:600px) {
+  .consult {
+    width: 100%;
+    max-height: 86dvh;
+    margin: auto 0 0;
+    border-radius: 20px 20px 0 0;
+  }
+  .consult-box {
+    max-height: 86dvh;
+  }
+  .consult-head {
+    padding: 12px 14px 12px 20px;
+  }
+  .consult-body {
+    padding: 16px 20px calc(20px + env(safe-area-inset-bottom));
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .consult[open],
+  .consult[open]::backdrop {
+    animation: none;
+  }
+}

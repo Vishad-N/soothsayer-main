@@ -151,3 +151,77 @@
   background: linear-gradient(90deg, transparent, rgba(53,208,234,.4), transparent);
 }
 
+/* ---------- split: a long headline in two halves, standing on the city ----------
+   The two halves reach the edges of the page's column and the button sits between them, over the beacon.
+   The city's band is as tall as the drawing is at the screen's width (2000 x 484), so no block ever
+   reaches the words and nothing behind them needs shading. On narrow screens the band keeps a least
+   height and the sides of the city are cropped. */
+.cta.cta-night.cta-split {
+  --band: max(210px, 24.2vw);
+  --gap: clamp(200px, 20vw, 280px);
+  padding: clamp(48px,4.6vw,72px) 0 calc(var(--band) - 4px);
+}
+.cta-split .cc {
+  top: auto;
+  height: var(--band);
+  overflow: hidden;
+}
+.cta-split .cc svg {
+  overflow: hidden;
+}
+/* both children share one cell: the headline leaves a column free, and the button stands in it */
+.cta-split .cta-in {
+  grid-template-columns: minmax(0,1fr);
+  align-items: center;
+  gap: 0;
+}
+.cta-split .cta-in > * {
+  grid-area: 1 / 1;
+  text-shadow: none;
+}
+.cta-split .cta-in > *::before {
+  content: none;
+}
+.cta.cta-night.cta-split h2 {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) var(--gap) minmax(0,1fr);
+  align-items: center;
+  max-width: none;
+  margin: 0;
+  font-size: clamp(24px,2.6vw,36px);
+  line-height: 1.25;
+}
+.cta-split h2 span {
+  text-wrap: balance;
+}
+.cta-split h2 span:first-child {
+  grid-column: 1;
+}
+.cta-split h2 span:last-child {
+  grid-column: 3;
+  text-align: right;
+}
+.cta-split .cta-in > div {
+  justify-self: center;
+}
+.cta-split .row {
+  justify-content: center;
+  margin: 0;
+}
+@media (max-width:900px) {
+  .cta.cta-night.cta-split {
+    padding-bottom: calc(var(--band) + 4px);
+  }
+  .cta-split .cta-in {
+    gap: 22px;
+    text-align: center;
+  }
+  .cta-split .cta-in > * {
+    grid-area: auto;
+  }
+  /* one centred sentence again */
+  .cta.cta-night.cta-split h2 {
+    display: block;
+    text-wrap: balance;
+  }
+}

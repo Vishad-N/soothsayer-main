@@ -1,3 +1,4 @@
+import { FormContacts } from "@/components/forms/FormContacts";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/content/PageHero";
@@ -9,7 +10,9 @@ import { DownloadForm } from "@/components/forms/DownloadForm";
 import { Button } from "@/components/ui/Button";
 import { CaseRows } from "@/components/ui/CaseRows";
 import { getCaseStudy, getCaseStudyList, getCases } from "@/lib/content";
+import { CasePreview } from "@/components/case-studies/CasePreview";
 import { pageTitle } from "@/lib/content/format";
+import { getCasePreview } from "@/lib/content/previews";
 import { INDUSTRIES, casesIn } from "@/lib/data";
 import { SITE_URL } from "@/lib/site";
 import "@/app/content.css";
@@ -38,6 +41,7 @@ export default async function CaseStudyPage({ params }: Props) {
   const all = await getCases();
   const related = casesIn(all, study.industry).filter((c) => c.slug !== study.slug).slice(0, 4);
   const industry = INDUSTRIES[study.industry]?.name ?? INDUSTRIES.cross.name;
+  const preview = getCasePreview(study.slug, study.body);
 
   return (
     <div className="p-content">
@@ -54,7 +58,8 @@ export default async function CaseStudyPage({ params }: Props) {
         <div className="wrap pc-column">
           {study.body.length > 0
             ? <RichText blocks={study.body} />
-            : <p className="pc-empty">{study.pdf ? "Ask for the full case study below." : "Write to us and we will send you the details of this study."}</p>}
+            : !preview && <p className="pc-empty">{study.pdf ? "Ask for the full case study below." : "Write to us and we will send you the details of this study."}</p>}
+          {preview && <CasePreview preview={preview} canDownload={Boolean(study.pdf)} />}
         </div>
       </section>
 
@@ -64,6 +69,7 @@ export default async function CaseStudyPage({ params }: Props) {
             <div>
               <h2 id="download-h">Interested to see the complete case study?</h2>
               <p>Fill in your details and the download appears here. Fields marked * are required.</p>
+              <FormContacts />
             </div>
             <div className="fx-card">
               <DownloadForm study={study.title} pdf={study.pdf} pdfAddress={new URL(study.pdf, SITE_URL).toString()} />

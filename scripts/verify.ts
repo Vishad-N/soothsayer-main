@@ -60,7 +60,7 @@ try {
   });
 
   const counts = check("The CSV holds the expected number of rows for each action");
-  for (const [action, expected] of Object.entries({ exists: 5, build: 128, "build-placeholder": 1, redirect: 23, copy: 1 })) {
+  for (const [action, expected] of Object.entries({ exists: 5, build: 129, "build-placeholder": 0, redirect: 23, copy: 1 })) {
     const found = rows.filter((r) => r.action === action).length;
     counts(found === expected, `${action}: ${found}, expected ${expected}`);
   }
@@ -233,8 +233,8 @@ try {
   const robots = await (await get("/robots.txt")).text();
   seo(robots.includes(`Sitemap: ${SITE}/sitemap.xml`), "robots.txt does not name the production sitemap");
 
-  const hidden = check("The philanthropy placeholder, the studio and the previews are noindex");
-  for (const path of ["/philanthropy", "/studio", "/preview/a", "/preview/b"]) {
+  const hidden = check("The studio and the previews are noindex");
+  for (const path of ["/studio", "/preview/a", "/preview/b"]) {
     const res = await get(path);
     const html = await res.text();
     hidden(/<meta name="robots" content="[^"]*noindex/.test(html) || (res.headers.get("x-robots-tag") ?? "").includes("noindex"), path);

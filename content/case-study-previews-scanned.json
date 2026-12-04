@@ -1,0 +1,659 @@
+{
+ "ai-guided-idea-intake-for-a-global-manufacturing-group": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a global manufacturing group with several business units and a workforce spread across many sites, functions, and languages. The people closest to the work see opportunities to improve products, processes, and customer experience every day. The client wanted a better way to capture that knowledge, and not just quick suggestions, but well-reasoned ideas that name a problem, think it through, and propose a solution.",
+    "Its existing way of collecting ideas relied on standard online forms. A form can record a submission, but it offers little help in shaping a clear, well-supported idea, so the depth and completeness of what came in varied widely. The client wanted a guided approach that would encourage more people to contribute and, just as importantly, help each person raise their idea to a consistently high standard."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "Uneven quality and depth. A fixed form offers little guidance, so submissions varied widely and often lacked the problem definition, analysis, or expected impact needed to evaluate them.",
+    "A high barrier to contributing. Articulating a complete idea without support can feel demanding, which discourages participation and leaves valuable frontline insight unshared.",
+    "Extra effort to make ideas review-ready. Incomplete submissions often needed follow-up before they could be properly assessed, adding time before an idea could progress.",
+    "A multilingual workforce. Employees work across languages, and the experience needed to feel natural in each, not translated.",
+    "From idea to decision. Submissions needed to become consistent, comparable records that could feed leadership's existing reporting."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics designed and delivered AuGENT Idea Intake, an AI-guided platform that replaces the static form with a short, friendly conversation. Instead of filling in fields, the employee is guided through shaping a complete, decision-ready idea.",
+    "A guided, contextual conversation. The platform asks a short sequence of plain-language questions, one at a time, each tailored to the employee's business unit, segment, department, and role. With questions and examples drawn from their own area, people know exactly what is being asked.",
+    "Coaching, not testing. Like a patient colleague who assumes no prior experience, the platform offers tips and examples with each question and reviews every answer against the qualities that make an idea actionable. Where something is thin, it gives a friendly nudge and invites a figure or estimate, never strict.",
+    "A business case that writes itself. As the conversation unfolds, a professional idea document is drafted alongside the employee in real time, so they never have to write the formal version themselves.",
+    "A level playing field. The platform turns plain, everyday wording into clear, professional business language and works fully in English and German, so an idea is judged on its merit, not on the submitter's writing skill, formal background, or first language.",
+    "Ready-to-use output. A finished idea can be downloaded or submitted as a structured record that flows into the organization's existing reporting tools.",
+    "Enterprise-ready. It runs on the client's own secure cloud, to enterprise security and governance standards, and is maintained by their own IT team."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "AuGENT Idea Intake helped the organisation capture more ideas and, just as importantly, better ones:",
+    "Broader participation. A friendly, guided conversation made contributing approachable, so more people felt able to take part.",
+    "Higher-quality, better-reasoned ideas. Contextual prompts and coaching lifted the depth and completeness of what people submitted.",
+    "From concerns to solutions. By guiding people to think an issue through and propose a fix, the platform turned everyday observations into constructive, actionable ideas.",
+    "A smoother path to decision. With quality built in at capture, less follow-up was needed before review, shortening the journey from idea to decision."
+   ]
+  }
+ ],
+ "ai-powered-invoice-processing-for-a-large-manufacturing-group": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a global manufacturing group with a large accounts payable operation spanning several regions. Each day it receives a high volume of vendor documents, invoices, statements, and other correspondence, from many different vendors.",
+    "The client wanted all of this handled automatically and accurately, at the volumes they receive, so the finance team could work from ready-to-use records instead of raw documents."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "Documents in every layout. Every vendor lays out its documents differently, so a part number, quantity, or total sits in a different place each time, which makes reliable automation difficult.",
+    "A mix of difficult documents. Some run across many pages, some arrive as scanned images, and genuine invoices have to be separated from everything else that arrives.",
+    "More than one language. Documents arrive in different languages, sometimes mixed within a single batch.",
+    "More than a name to match. A document's contents alone are not enough. Each one has to be reconciled to the correct vendor and receiving location in the client's own records before it can be posted.",
+    "High volume, reliably. Large daily volumes had to be processed dependably, without slowing down or failing when volume spiked."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics designed and delivered AuGENT Invoice Processing, a platform that reads each incoming document end to end and produces a finished accounts payable record automatically. It runs on a set schedule and can be triggered on demand for any region. The approach centred on a few principles:",
+    "Sorts documents before processing. It sorts each document by type first, so invoices and statements are each handled the right way and unrelated correspondence is set aside, and nothing is mis-processed.",
+    "Reads any layout, in either language. It detects each document's language automatically, English or French, and pairs general AI reading with tailored handlingforthe highest-volume vendors, so documents are read correctly whatever their layout, including multi-page and scanned ones, with line items that continue past a page break stitched back together.",
+    "Extracts to the client's rules. Specific fields are pulled out following the client's own business rules, and every value is reformatted into exactly the shape the client's systems need, so the output is ready to use rather than needing cleanup.",
+    "Validated against the client's records. Extracted details are checked against the client's own master data, such as vendors and receiving branches, so each record is tied to the right entities. Where something does not match or looks off, it is flagged for a person to review rather than pushed through.",
+    "Delivered into the client's systems. Finished records are written straight into the client's downstream finance applications for review and posting, traceable back to the document they came from, with an automated notification when each run completes.",
+    "Built around the client. The workflow is configured to the client's requirements, runs inside the client's own secure cloud, and is maintained by their own IT team."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "AuGENT Invoice Processing gives finance an automated, dependable path from incoming document to system-ready record:",
+    "Straight-through processing. Most documents complete without anyone touching them, leaving people to handle only the cases that need a judgement call.",
+    "• Confidence in the numbers. Finance works from data that has been checked and can be audited, rather than taken on trust.",
+    "Scales with volume. The platform absorbs busy periods and grows with the business without adding",
+    "Fits the existing systems. It slots into the client's current finance and reporting setup instead of replacing it."
+   ]
+  }
+ ],
+ "ai-powered-sales-order-processing-for-a-large-manufacturing-group": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a global manufacturing group with a busy order intake operation across several regions. Its customers send pu rchase orders as email attachments every day, arriving from many different customers and in many different layouts.",
+    "The client wanted these purchase orders captured accurately and automatically, at the volumes they receive, and written into their system ready for the order desk to review and release."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "Orders in every layout. Every customer lays out a purchase order differently, so a part number, quantity, or address sits in a different place each time, and a customer's own item codes may stand in for the manufacturer's.",
+    "A mix of difficult documents. Some orders run across many pages with line items split across page breaks, some arrive as scanned images, and the vendor details on the page are easily confused with the customer's.",
+    "Details that must be exact. An order carries information that has to be captured precisely, such as the ship-to location, delivery method, part numbers and quantities. A single wrong value can send a shipment to the wrong place or in the wrong quantity.",
+    "More than one language. Purchase orders arrive in different languages, sometimes mixed within a single batch.",
+    "Matching to the right customer. An order cannot be placed on a name alone. The customer behind it has to be identified in the client's own records, even when the name or address is written a little differently each time.",
+    "Fast and reliable, at volume. Orders have to be turned around quickly and dependably, even when volu me spikes, without any getting delayed or lost to a passing technical glitch."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics designed and delivered AuGENT Purchase Order Processing, a platform that reads each incoming purchase order end to end and captures it as a complete, structured record in the client's system, automatically. It picks up each order from the client's email intake and processes it in real time as it arrives, and can also run on a schedule or on demand for any region. The approach centered on a few principles: c",
+    "Reads any layout, in either language. It detects each docu mentis language automatically, English or French, and reads purchase orders in any layout, including scanned and multi-page files, stitching together line items that span a page break and keeping the customer's details distinct from the vendor's printed alongside them.",
+    "Captures every detail, accurately. It pulls out the full order, the header and every line item, and applies the client's own rules for the fields that are easy to get wrong, such as account numbers with leading zeros and ambiguous dates, putting every value into the format the client's systems need.",
+    "Finds the right customer, and learns. Each order is resolved to the correct customer account in the client's own records, starting from the sender's email address and, where needed, comparing the name and address against candidate accounts. Every confirmed match is remembered, so a customer that took effort to identify today is matched instantly next time.",
+    "Asks a person when unsure. Where a match is not certain, the order is not guessed at. It is passed to the order desk with the closest candidates attached, so a person decides.",
+    "Written into the client's systems, reliably. Finished order records are written straight into the client's own system for review and release, and feed their existing reporting and workflows. Every record traces back to the document it came from, and anything held up by a passing error is retried automatically rather than lost.",
+    "Built around the client. The workflow is configured to the client's requirements, runs inside the client's own secure cloud, and is maintained by their own IT team."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "AuGENT Purchase Order Processing gives the order desk an automated, dependable path from an incoming purchase order to a system-ready record:",
+    "Real-time turnaround. Orders are processed the moment they land, without anyone touching them, so the order desk works only on the ones that need a decision.",
+    "Gets smarter over time. Because every confirmed customer match is remembered, more orders resolve automatically the longer the platform runs.",
+    "Confidence in the orders. The key order details are captured accurately and checked against the client's own records, so orders are fulfilled correctly, and every order is auditable back to its source.",
+    "Scales with volume. The platform absorbs busy periods and grows with the business without adding headcount.",
+    "Fits the existing systems. The finished orders land in the systems and reporting the client already uses, so there was no rip-and-replace."
+   ]
+  }
+ ],
+ "ai-powered-document-processing-for-finance-operations": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "A global leader in trailer axle and chassis manufacturing faced a persistent challenge. Their accounts payable team was manually processing over 1,500 supplier invoices every week. These documents contained critical information such as part names, quantities, pricing, supplier data, branch-level routing instructions, and shipping details.",
+    "Despite the operational importance of these documents, the team relied on manual review and data entry, resulting in:",
+    "Delayed invoice cycles and slow payments Frequent data entry errors and inconsistencies Operational bottlenecks and mounting overhead xo—",
+    "The company partnered with Soothsayer Analytics to modernize its invoice processing function with a scalable, AI-powered framework built for accuracy, speed, and enterprise integration."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "Supplier invoices arrived in various structures, layouts, and terminologies. Traditional automation tools could not keep up with the variability.",
+    "Accuracy-Critical Financial Data Errors in pricing, tax fields, supplier identifiers, or routing codes could lead to overpayments, misallocations, and downstream reconciliation problems.",
+    "Volume Pressure Without Visibility With thousands of invoices per month, the focus was always on keeping up, not improving the process or gaining visibility into errors and delays.",
+    "Disconnected Workflow Systems Manual handoffs between document capture, field entry, and ERP ingestion slowed everything down and introduced human error at each step."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics implemented a comprehensive AI document automation framework that handled the complete lifecycle of invoice processing, from inbox to ERP.",
+    "AI models classify documents by type Crticial data points before routing.",
+    "Data is mapped to a structured format aligned with the client schema.",
+    "Detailed logs track docments status and accuracy for audits.",
+    "Email Monitoring and Document Capture The system continuously monitored finance inboxes and automatically retrieved invoices and related attachments the moment they arrived.",
+    "Intelligent Document Classification AI models scanned the files and determined the document type, such as invoice, credit memo, or non-relevant content, before routing them appropriately for processing.",
+    "Each field was validated against client-defined business rules and existing vendor records to ensure accuracy.",
+    "Structured Output and Schema Alignment The extracted data was mapped to a structured format that aligned perfectly with the client's internal schema. This allowed for direct ingestion into enterprise systems without the need for downstream transformation.",
+    "ERP Integration The structured invoice data was seamlessly integrated into Microsoft Dynamics 365 Dataverse. The system is designed to support any ERP or financial platform through APIs or table-based ingestion.",
+    "Logging and Traceability A detailed processing log captured every document's status, flagged exceptions, and tracked field-level accuracy to support audits and compliance."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "99 percent of invoice handling tasks automated Thousands of hours in manual work eliminated annually",
+    "Invoice turnaround reduced from days to minutes Improved data integrity across pricing, supplier fields, and payment details",
+    "The system can process thousands of documents per day without performance drops Easily configurable to handle new document types or data fields",
+    "Centralized logs and dashboards for real-time status tracking Automated alerts and exception handling for process transparency",
+    "This AI document processing framework can be applied far beyond finance, across a wide range of industries and use cases."
+   ]
+  }
+ ],
+ "increasing-efficiency-of-furnaces-and-quench-towers-for-a-fortune-500-chemical-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a multinational chemical manufacturing company and a global market leader of petrochemicals such as ethylene, ethylene glycol, and other olefins. Ethylene forms the building block of the petrochemical industry and serves as the feedstock for various products in other industries.",
+    "Global ethylene production was forecasted to be 165 million metric tonnes in 2020 and is forecasted to grow to 207 million metric tonnes in 2022-2025 (source: Global News Wire). To meet dynamic global demand, industry players are increasing the production capacity of their ethylene plants and are making huge investments."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Ethylene production involves a complex, multi-stage manufacturing process. The Furnace and Quench Tower are critical components of the plant, and their optimal performance and control determines the production and economic yield.",
+    "The feedstock (naphtha or natural gas) undergoes pyrolysis (thermal cracking with steam) in the Furnace at very high temperatures (900-1300F) to produce ethylene and co-products. Maximum ethylene production requires highly saturated feedstock and high energy rates in the furnace. The cracked gases (at temperatures of 1400 — 16000F) from the furnace are then sent to the quench tower for immediate cooling to prevent undesirable reactions and to maintain the composition of ethylene gas.",
+    "Unpredictable Stack temperature in the furnace leads to more energy consumption and affects energy efficiency. Current industrial practices to control stack temperature include usage of manual air register adjustment and stack damper. Excess of air (Oxygen) in the furnace causes more energy consumption, high crossover, coils temperature affecting the convection section's metallurgy. On the other hand, lower quantities of air result in incomplete combustion and create safety issues.",
+    "High emissions of harmful Nitrogen Oxides (NOx) in the furnace cause negative impact on the environment and create regulatory compliance issues. Low steam generation at the furnace leads to reductions in plant load and capacity. Current industry practice to compensate for this is to import high and very high-pressure steam from the grid. This has negative impacts on sustainability. Higher overhead temperature in the quench tower impacts the efficiency of the Cracked Gas Compressor (CGC) and increases the fouling of the intercooler. Lower pH in the quench tower affects the metallurgy of the downstream equipment. The current industry practice to address this is to reduce the plant load.",
+    "These issues create bottlenecks in production, increase energy and operational costs, and decrease overall yield and plant efficiency. Unresolved issues lead to operating at reduced rates, taking plants offline, and/or undergoing turnarounds. Ethylene production must also meet strict health, safety, and environmental (HSE) norms such as minimizing and operating the plant between regulated permissible levels of emissions. The current redressal mechanisms approach adopted by the client and the industry at large are inefficient and unsustainable in the long run."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics worked in collaboration with the client to understand and address the specific issues at the furnace. A proactive monitoring and control tool aided by predictive analytics was developed. Soothsayer used historical and real time data from the sensors, at the furnace and quench tower, to build a predictive framework using complex Machine Learning models. These models accurately predict critical parameters such as stack temperature, o excess air, nitrogen oxides (NOx) emissions, steam generation, quench overhead temperature, and pH in advance so that necessary action can be taken, and exceedance can be avoided and addressed.",
+    "Soothsayer Analytics created customized dashboards at various levels (site, plant, process, etc.) to issue alerts to the client in advance. The Site level dashboard provides high level, real-time summary statistics of the overall site. For example, the number of processes, their current state, active alerts, overall health status of the plant, etc. The dashboard provides extensibility to add additional plants per the client's requirements and can be navigated proactively. The Plant level dashboard contains"
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Soothsayer customized visualizations that provide graphical insight into alert statuses, top processes at risk, hourly predictions, etc.",
+    "Hovering over these visualizations displays detailed quantitative insights that can be downloaded in various formats and utilized for a multitude of purposes.",
+    "Meaningful usage and leveraging of data collected at the plant to identify patterns and issues. Predictions of specific issues at the furnace and quench tower in advance for proactive control Improved decision support in furnace operations. Increased overall plant efficiency and economy - plant efficiency advancements improve fuel efficiency, which in turn reduce emissions per kW produced and extend the lifecycle of plant equipment. Ensured adherence to industry regulatory compliance as well as attainment of Sustainability & Environmental, Social, and Governance (ESG) goals of the client. Supplemented the client's and overall sector's efforts on effectively meeting global demand.",
+    "The solutions created by Soothsayer Analytics are replicable to the petroleum, chemical, and manufacturing industries. They can be customized and contextualized per the specific needs of each company."
+   ]
+  }
+ ],
+ "optimizing-and-automating-ml-model-training-pipeline-for-a-leading-auto-glass-service-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The proliferation of modern technologies like ADAS (Advanced Driver Assistance System) and ability to customize vehicles makes selection of glass parts for repair and replacement a non-trivial problem.",
+    "Soothsayer Analytics, in collaboration with the auto glass service provider had set up a platform called VCDX (Vehicle Characteristic Data Extrapolation) which predicted the most likely part to use for a given Vehicle Identification Number (VIN) during repair/replacement services. It had a prediction API that was deployed with a fully serverless architecture. This API was a collection of roughly 4000 models--with one model per make & model combination."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "While the inference pipeline was productionized by the client, the model training process was still manual. There were three use cases when the model training pipeline had to run: to recalibrate probabilities, refresh models using the same hyperparameters, and train from scratch using hyperparameter tuning.",
+    "Each use case required a pipeline to be customized and configured that made the process dependent on specific individuals. In addition, training time varied from 18 hours to up to 4 days which blocked the workstations. Given these challenges, the client wanted to host a modified training pipeline on AWS (without a costly setup of SageMaker) that would allow them to update (or replace) the models with minimal manual intervention while reducing the model training time."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "We, at Soothsayer, addressed the client needs and challenges in three steps. Firstly we reorganized the pipeline to handle all three use cases with a single configuration file. Additionally, we automated the model selection. These steps removed the need for manual intervention. Secondly, we applied multiprocessing for faster hyper-parameter tuning to decrease training time. Lastly, we conceived and implemented an architecture combining EC2, Lambda and S3 that allowed complete automation of the training pipeline.",
+    "Client uploads the new data files to S3. A Lambda function gets triggered that launches an EC2 instance to run the training pipeline. The same Lambda function also set parameters in the configuration file to run the appropriate use case by analyzing which set of data files are uploaded. Once new models are created and uploaded, another Lambda function gets triggered to close the EC2 instance."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "We migrated the model training and model selection process to the cloud. We fully automated the process in such a way that any business user could now update the models with ease. We significantly reduced the time taken to complete the hyper-parameter tuning on the whole data by 85%."
+   ]
+  }
+ ],
+ "building-foundational-cloud-capabilities-and-explaining-customer-behaviors-for-a-large-furniture-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a furniture retail company and has more than 180 stores across East Coast, Midwest, and Southeastern United States. The client is undergoing a digital transformation and envisions empowering marketing and customer analytics teams with an in-house advanced analytics solution supporting one-stop dashboards and predictive analytics to enable data-driven decision making.",
+    "The objective of this project is to build a foundational central repository of customer data in cloud and develop interactive dashboards to provide key descriptive insights for the two customer behaviors, Customer Lapse and Customer Next Buy.",
+    "\"The furniture industry of United States is largest furniture market in the world. Annually, this industry contributes $225 billion to the US economy. The market is expected to grow annually by 4.5% \" — Statista.com"
+   ]
+  },
+  {
+   "heading": "Challenges",
+   "paragraphs": [
+    "Data Complexity Data is available in many tables, and most of the tables don't have a direct relationship with each other. Merging the data was complex as it required deeper business understanding for conditional merging and complying with the business logic. Data has inconsistent, invalid, and incomplete values.",
+    "Feature Engineering Feature engineering is iterative, time expertise and an advance technical skillset. To understand customer behaviors, it was essential to build extensive set of indicators through Feature engineering."
+   ]
+  },
+  {
+   "heading": "Solution",
+   "paragraphs": [
+    "Soothsayer Analytics worked in collaboration with the client to build an automated and optimized robust statistical exploration model to consolidate data from different sources, pre-process, clean, feature engineer, and generate insights through visualization with timely data refresh. The approach outlined here:",
+    "Understanding the data from different tables at a granular level — transactional data, shipping, product categories, mode of payment, markets, promotional data, customer information and etc.",
+    "Iteratively performed complex data analysis first by understanding, identifying, and converting each of the attributes into appropriate types and then by using various statistical techniques and performed various data transformation, imputation, cleaning, attribute derivation and conditional merging of data using business logic.",
+    "Data Analysis was performed on 7+ years of historical data by closely working with the marketing team, to understand and derive various attributes to explain customer behaviors.",
+    "Designed the foundational Customer Data Hub which is the central repository of all the data by deriving the attributes both at each of the table & customer level.",
+    "Built interactive dashboards to provide key descriptive insights for customer lapse and next buy customer behaviors and insights that were in alignment to the client's requirements.",
+    "Built Automated and optimized workflow pipeline in Google Cloud Pipeline for timely data refresh.",
+    "Throughout the solution building process, domain expertise, client's business knowledge was leveraged to validate and supplement meaningful insights and comprehension,"
+   ]
+  },
+  {
+   "heading": "Value",
+   "paragraphs": [
+    "Customized Fully functional Google Cloud Platform (GCP) Environment and automated workflow. Customer Data Hub: Having clean, accessible data in a centralized location accelerates time to value for downstream analytics and A.I. projects. Interactive Power BI Dashboards to identify the key behaviors for customer next buy and customer lapse which will help them identify potential cross-sell/upsell opportunities and measure relative success of the marketing events. Supplementing the client's internal efforts for data driven decision making by collating data in a systematic, logical, and an unbiased manner. Provided the client's executive board with insights (formalistic evidence backed by statistical principles) that would inform decision making, strategy, help provide growth and revenue forecasts to shareholders."
+   ]
+  }
+ ],
+ "investigating-the-nature-and-measuring-the-degree-of-presence-of-confounding-characteristics-of-text-data": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Soothsayer worked with the largest aggregator of business data to jointly conduct original research around identifying, characterizing, and quantifying the confounding characteristics that make it challenging for machines to comprehend text in a meaningful way."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "A key part of the client's business is being able to ingest and understand large amounts of unstructured text data. The client acknowledges that there are certain aspects of natural language generation by humans that confound understanding for machines to analyze them in a consistent and scalable way.",
+    "The factors identified for this study were Sarcasm, Neologism, Grammar Variations, and Spelling Errors. After extensive R&D, Soothsayer developed a software tool that can score any text data to ascertain and quantify its inherent confoundedness based on such factors."
+   ]
+  },
+  {
+   "heading": "Overview of Work",
+   "paragraphs": [
+    "The client wanted Soothsayer to conduct extensive literature survey to truly understand the confounding characteristics from an academic perspective. Simultaneously, the client desired implementation of a practical tool that can ingest large amounts of data and score them on the degree of presence of these factors. Soothsayer had to articulate the findings of the research so as to appeal to both the client's R&D team and business users.",
+    "Soothsayer began the initiative by brainstorming details of the problem statement, proposing a framework for executing the project, and generating satisfactory deliverables. Soothsayer proposed splitting the effort for each confounding factor into the following components:",
+    "Extensive literature survey of the research ideas and outcomes that describe each confounding factor from a linguistic perspective. Explore the facets of the confounding characteristics and narrow down on a workable definition for the purpose of our project — for example: sarcasm that is dependent on worldly knowledge was deemed out of scope. Extensive literature survey of the research ideas and outcomes that describe the detection/measurement of each confounding factor from a Machine Learning and Data Science perspective. Extensive survey, documentation, and experimentation on the available open source tools to detect and/or measure the confounding factors along with their advantages and limitations pertaining to the project objective. Design of metrics for the measurement of each factor.",
+    "Design and collection of a wide variety of data sources representative of the expected input for the client's business.",
+    "Application, measurement, and calibration of the results on the data sources.",
+    "Implementation of a unified tool for automatic ingestion and dashboard generation of relevant scores across dimensions of confoundedness.",
+    "Soothsayer was successful in demonstrating the ability to independently conduct original research and ideation in solving ambiguous and challenging problems in the field of natural language processing and text analytics. Soothsayer delivered a detailed research report and a tool for scoring new text data sets for the presence of sarcasm, neologism, spelling variations, and grammar variations."
+   ]
+  }
+ ],
+ "predictive-modeling-for-a-climate-control-systems-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client manufactures climate control systems for automobile manufacturers. Their current goal is to develop personalized thermal comfort solutions with the use of smart algorithms. They collected driver comfort data for 2018 and 2019, and they are looking to create a thermal comfort prediction algorithm using the data they collected.",
+    "The algorithm will predict the comfort of the subject (the driver) over time. The client engaged Soothsayer to develop the algorithm. They provided Soothsayer with three kinds of potentially significant data to input into the algorithm: Environmental data, Vehicular data, and Personal data."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "One of the challenges in this project was in determining how to split the data into Training, Validation, and Test sets. In machine learning, the Training set is a percentage of the entire data set (usually around 60-70%) that is used for fitting the model, i.e. \"training the algorithm\". The Validation set is another percentage of the entire data set (usually around 20-30%) that is used for fine-tuning the algorithm. Finally, the Test set is the smallest percentage of the entire data set (usually around 10%) that is used to evaluate the final model; this is done after fine-tuning the algorithm, so as to be unbiased.",
+    "When data is time-stamped, as it was for this project, a sequential split, where the data is split into non-overlapping time periods, is typically used in making the Train / Validation / Test split. For example, if the entire data set is one year's worth of data, the Training set could be the first 9 months, the Validation set could be the next 2 months, and the Test set could be the last month.",
+    "For this particular data set; however, a sequential split introduced bias into the results. With a sequential split, the same subject could appear in the Training, Validation, and Test sets — a serious bias to the results of the predictive algorithm.",
+    "Rather than use a sequential split, we split the data by subject so that the data pertaining to a specific subject was contained in the same Train, Validation, or Test set. This choice of split turned out to be more effective in predicting comfort level than a sequential split, in addition to being unbiased."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer employed a number of advanced machine learning techniques to predict the thermal comfort level of a given subject with high 80% accuracies, given the set of environmental, vehicular, and personal parameters.",
+    "The client is planning to continue their data collection process for a further two years. They plan to re-train their prediction model as more and more data become available. Soothsayer expects a significant increase in the performance of the model with more data."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The client anticipates the automobile industry to move in the direction of total automation, with cars automatically predicting the driver's comfort level and adjusting the thermal settings accordingly. With the sudden increase in popularity of automatic vehicles, the client wants to pave the way in this Industry 4.0 advancement.",
+    "Soothsayer's algorithm is already predicting comfort levels with high accuracies, and with the improvement in accuracy with more data, the client is likely to be well ahead of the curve in this technology."
+   ]
+  }
+ ],
+ "quantify-summer-reading-slide-and-improve-reading-using-machine-learning-for-an-education-focused-non-profit-organization": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Most elementary students lose reading ability over the summer while they are out of school. This phenomenon is referred to as the summer slide. The objective of the non-profit organization that we worked with in this engagement is to eliminate the summer reading slide and close the achievement gap. They partner with school districts to provide a reading program to keep children reading all summer and increase family engagement.",
+    "The students enrolled in the program read books over the summer and when they report the books completed a new book is mailed to the students. The purpose of the engagement was to quantify the factors that impact the summer slide including factors that relate to engagement in the reading program."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "A key challenge in this problem is because of the extreme variance in the score data, which is essential data for quantifying the summer slide. This variance is reasonable to expect. Companies that produce reading assessment need to balance two competing factors, how much time is spent administering the test and how accurately the reading level can be determined. This results in shorter tests and scores with higher variance.",
+    "Additionally, there are many factors that are expected to impact reading performance but may not be easy to represent accurately in a data set. Also, schools have a wide variety of assessments that they can choose from, and no conversion from one test metric to another exists, which makes comparing students or including all students in a single model challenging."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "We worked together with the non-profit organization to extract, identify, prepare, and enhance internal data sources into a data set appropriate for modeling and to design and build models to quantify the improvement in the reading score of the students participating in the summer reading program. We built specific tests to quantify how various factors impact student performance and to verify the working assumptions of the team.",
+    "We took special care with the client to present the results in a way that was impactful, factual, concise, but also accessible for the end consumers of the analysis, which are typical American parents, schoolboard members, and administrators."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "This solution gives the organization the ability to quantify and test the factors that influence their ability to achieve their mission statement. This gives them the context needed to build data driven changes to their offerings to maximize their impact. It also helps them convey their effectiveness to both prospective and current clients."
+   ]
+  }
+ ],
+ "artificial-intelligence-ai-driven-multivariate-revenue-forecasting-for-a-very-large-fiber-composites-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a Fortune 500 company and is a global market leader in product innovation and process technologies. They manufacture and market a broad range of oomposites, insulation, and roofing materials. These materials play a crucial role in a multitude of applications in building and construction, infrastructure, power and energy, industrial, transportation, etc,",
+    "\"The composites industry is an economic force that fuels the American economy. Annually, this industry contributes $22.2 billion to the US economy. By 2022, the end-product market for composites is expected to reach $113.2 billion.\" -American Composites Manufacturing Association."
+   ]
+  },
+  {
+   "heading": "Challenges",
+   "paragraphs": [
+    "Complex business structure: The client's business is divided into multiple business segments and End Use Markets across a diverse geographic spread. Transient changes in the global landscape i.e., economic shifts, rapid growth in emerging markets, advances in material technology, fluctuations and volatility in material and transportation costs, supply chain, currency and tariffs etc. determine and impact the business performance on a regular basis. Sales, fluctuate dynamically with end user market conditions.",
+    "Leveraging Macro-economic Indicators: Macro economic indicators offer insight into global conditions and some indicators (especially the ones that precede important business cycles) can help financial investors such as on wall street foresæ future market expansions and oontractions, However, using these indicators for data driven decision making is challenging. There are issues such as too much data, noise, less structure as well as trying to identify which data is important and relevant to the business, what insights to generate etc, The client's internal analysis efforts were not able to adequately",
+    "• capture and reflect the performance of these economic factors and unfold the larger macro-economic developments, This brought in significant challenges to build appropriate business models to predict the performance, to comprehend the complex business and generate valuation of the company",
+    "Data at various levels: To efficiently cater to the growing demand in the commercial end markets, stay competitive yet profitable, increase the foothold in existing geographies and cope with market uncertainties(e.g., the pandemic), the client required reliable insights from a plethora of existing data (historical sales, market, non-market), analysis of performance of end user market segrnen ts, global trends, identification of key economic indicators that impact the business, performance forecasts etc. This was a huge task"
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer Analytics mrked in collaboration with the client to build a comprehensive revenue forecasting framework through the approach outlined here: • Understanding the business and reporting structure at agranular level - business segment, end user market, geography etc, End use markets that drove the sales in each of the business segments and regions være identified.",
+    "• The data shared by the client was ingested, preprocessed, transformed, and thoroughly analyzed to understand the trends and seasonality.",
+    "• Correlation analysis was performed to identify the relationships among the interacting indicators as well as with the Sales, This led to the identification of potential indicators that can be used to model the Composites industry performance, The analysis was shared with the cl ient who further shortlisted the indicators that best fit their business requirements. Machine Leaming and Time series analysis were used in building models for forecasting. Several",
+    "• models (single indicator and multi-indicator models) were built and were evaluated to select efficient models that had good accuracy. Sales forecasts with accompanying confidence intervals (to account for the uncertainty in forward forecasts) were built. • Throughout the solution building process, domain expertise, client's business knowledge was leveraged to validate and supplement meaningful insights and comprehension. The analysis included comprehensive visualizations and insights that were in alignment to the client's requirements."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The direct impact of the solutions created by Soothsayer Analytics include: Supplementing the client's internal efforts for data driven decision making by collating data in a systematic, logical, and an unbiased manner • Identification and validation of key economic factors that approximate the cash flows of the business Provided the client's executive board with insights (formalistic evidence backed by statistical",
+    "• principles) that muld inform decision making, strategy, provide growth and revenue forecasts to shareholders",
+    "Built a comprehensible narrative of the client's complex business — economic indicators, revenues, forecasts etc. The forecasting models built illustrate the trajectory of the company's performance, growth and serve as a crucial communication tool for investments. This will help attract investors and induce growth (for expansion initiatives, acquisitions, augment portfolios in new or underdeveloped geographies etc.) • Identification of economic indicators that influence the Materials sector or industry at large,",
+    "With the increase in globalization, mobilized supply chajns, integration of economies, external macroeconomic factors continue to impact businesses now more than ever. The revenue forecasting framework developed by Soothsayer Analytics for this project is replicable not just to the Materials sector companies but also to subsectors such as building and construction, transportation, consumer goods, energy, and industrial markets, The solutions can be customized and contextualized depending on the specific needs of each company,"
+   ]
+  }
+ ],
+ "ai-driven-demand-and-price-prediction-for-raw-materials-for-a-global-chemical-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Intelligent procurement is crucial to every manufacturer — so was the case with Soothsayer's multinational chemical manufacturing client. The client's procurement department received requests for raw materials from manufacturing plants and then purchased these materials from suppliers around the world. This was an inefficient and very manual process, and the procurement department faced various challenges such as limited visibility into buyer's actions. For instance, the buyer was unaware of each plant's raw material requirements until the plants approached them.",
+    "This often left the buyers with less time than desired to make informed and optimal decisions, which led to regular situations that required urgent orders and resulted in excess stock being a regular occurrence. Furthermore, the prices",
+    "Soothsayer onalu;ics of these raw materials in the market showed significant volatility. This could not be properly leveraged in existing process as buyers could not detect correctly short term and long-term trends. These impediments led to higher procurement costs. To overcome these impediments, the client wanted to develop an A.I. driven procurement optimization solution. The goal was to provide buyers with visibility six months into the future through a cost-savings ordering schedule. The schedule suggests to the buyer when to buy a raw material, how much, and from whom—to reduce procurement costs."
+   ]
+  },
+  {
+   "heading": "Challenges",
+   "paragraphs": [
+    "Direct materials can be classified as BOM (Bill of Materials) and non-BOM materials. While demand for BOM materials is driven by yearly production plans, demand for non-BOM is ad hoc. Thus, different approaches need to be designed to accurately predict the demand. In addition, consumption for any material was aggregated at plant level and not by final product.",
+    "There were also data quality and availability issues due to delayed logging and tracking of consumption. Unit of measurements were not standardized across all materials. When it comes to predicting the prices, cost drivers for materials were not known and for a specific cost driver, there were myriad of indices and regions to choose from. In addition, the different frequency of these indices (monthly and weekly) also posed a challenge."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Automated demand forecasting of raw materials at plants for the next six months was done. This gave the buyers a deep understanding of each plant's requirements. A.I. based price predictions were provided. The unit prices of raw materials changed from time to time because the suppliers often charged based on commodity index prices using pre-negotiated formulae. Therefore, Soothsayer predicted the raw material unit prices for the next six months—to buy when it was cheaper. This also gave insights to the buyer about these indices. It is to be noted that predicting the trend of indices is more crucial than accurately predicting point in time values. AI optimization on top was the third aspect that took into consideration demand forecasts, price forecasts, and various real-world constraints",
+    "(such as the plant's inventory capacity, supplier's lead time, safety stocks) to provide the buyer with a cost-savings ordering schedule."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "Soothsayer's solution was descriptive, predictive, and prescriptive. It was descriptive in the sense of providing insights into the current state through data analytics. The prescriptive piece was around suggesting actions to the buyer through the ordering schedule. The buyers were provided a greater understanding of plants and the market and are now able to anticipate and plan with greater certainty.",
+    "Buyers no longer need to wait to hear from the plants, as the solution helps create long-term plans and improve supplier negotiations. It also provided cost-savings by predicting right time to buy as well as reducing urgent orders and excess stock storage costs. All of this is helping buyers make fast and data-driven decisions. Overall, the estimated cost savings for client in first year of production is $160mn."
+   ]
+  }
+ ],
+ "ai-based-underwriting-model-forecasting-claim-expenses-for-a-leading-healthcare-insurance-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Loss ratio is one of the crucial metrics to measure the financial performance of a health insurance company. Understanding risk exposure help company estimate its loss ratio and take appropriate actions to maintain that. One way to estimate risk exposure is to forecast cost expenses for a member and group, and accordingly tweak premiums during policy renewal within accepted bounds of government laws and industry regulations.",
+    "The forecasted expenses also help business understand its current customer base, quantify overall risk, and determine business strategy such as which customer segment they should focus on in future. A large medical insurance provider, which manages millions of insurance claims per year, collaborated with Soothsayer to revamp its underwriting process using A.I. for better managing loss ratio."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "There were multiple intricacies that made the problem interesting. Even though the available data was overall humongous in terms of number of members and volume of claims submitted, but the history of individual members was limited. It did not create adequate representation for all the possible cases that could occur making the dataset skewed. The critical features such as diagnostic codes, procedure codes, NDC codes, zip codes etc. had a high cardinality to tune of thousands. Another challenge was variable forecasting horizon; the customer can ask for a premium quote on any day of the year, up to IO months prior to policy renewal date. The problem gets further complex for group policies as members can join or leave anytime during policy period or there could be substantial change in membership at renewal date.",
+    "Group size ranges from 3 members to 15,000 members and the behavior of group varies a lot with size. A single member with unexpected high expenses in small size group can lead to complete change in risk behavior profile for that group. Lastly, business nuisances such as deductibles, coordination of benefits, etc. and how it impacts member's behaviors add additional layer of"
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer collaborated with business and actuaries to first lay out the solution approach, solution design and execution plan. The whole problem was breakdown into three four key steps:",
+    "Member level predictions assuming static forecasting horizon of 12 months. For the Member level model, we choose ensemble approach using traditional Machine Learning and Deep Neural Network for predicting member expense. In the Machine Learning model where we engineered features to capture macro trends. For example, frequency of occurrence, binning medical and drug codes, recency related features like allowed amount of past 3 and 6 months were considered.",
+    "We created a pipeline which takes raw input features, clean and process the data, create features and train the model using highly efficient and optimized XGBoost, a gradient boosting model. We also tuned their parameters with hyperopt, a Bayesian optimization package.",
+    "Group level predictions assuming static forecasting horizon of 12 months and using. The Group model relies on member coverage information as well as aggregated group level information like average age, tenure, sic code, geographic location etc. In terms of inputs to the model, we have used member level prediction which is roll up to associated groups.",
+    "Along with that we have engineered features to capture group level information like proportion of married members, females and various age groups and features for retained, lost and acquired members. We trained group model using Random Forest and tuned using Randomized search algorithm.",
+    "Integration of member level prediction In terms of input data, we considered prior 2 years of persons' history from the quote given date and predicted claims expenses for the next 12 months from the policy renewal date. In the Deep Learning (DC), we developed custom architecture of Neural Network which can capture micro level information like medical and drug codes along with time dimension. We created embeddings for Medical, Drug and Demographics features to capture the relationship between code and incurred cost for submitted claims.",
+    "For each person, we have created an image-based structure with time dimension of last 2 years of their history. In the architecture, we have used techniques like Min, Max, Mean and Sum pooling to capture information at different level. To reduce over-fitting, we used dropout layers, regularization, and batch normalization methods. We trained our DL model on AWS GPU to optimize time and faster experiments for model training."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The solution is productionized and is being used as Decision Support System (DSS) for underwriters and actuaries to come up with better quotes for policy renewals. Model outperformed the traditional approach based on actuarial analysis that was in use and gives more realistic predictions.",
+    "The solution also provides visibility on high-risk members and groups which would further help with planning and making strategic business decisions. It also provides a way for enhanced targeting and providing recommendations for self-care and preventive measures. The solution is to be further enhanced by adding mortality and churn predictions."
+   ]
+  }
+ ],
+ "machine-learning-driven-agent-and-underwriter-segmentation-for-a-large-commercial-and-personal-insurance-policy-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Association for Operations Research and Development (ACORD) standardized forms are used by the insurance industry to increase efficiency, accuracy, and speed of information processing. Every day there are numerous submissions made to this insurance provider for a quotation on a commercial insurance policy. Each policy type has its own ACORD form. Insured or their agent fills and submits ACORD form to the company in a comprehensive PDF file.",
+    "Each ACCORD form contains specific information about policy holder, their business and type of coverage needed. These PDF files are converted to XML files with the relevant information. The client wanted to mine this information to extract patterns depicting agent and underwriter behavior. The modeling exercise will help in driving their top line revenue growth and identifying intervention mechanisms to reduce the declination rates of the policies received by the company."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "The quality and traceability of data available needed to be audited to determine suitability for modeling. We also needed to showcase value from existing data to make a case to persist data for longer duration going forward as a process."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "To simultaneously address each of the challenges, we parsed Commercial Line Policy data from ACORD XML files for General Liability, Auto, Property, & Workers Compensation policies in proper data structures. Parsing all of the information in a structured format provided substantial value and high-quality data that was broadly applicable. By selecting multiple problems using similar data, we were able to drive efficiency by reusing data engineering, exploration, and preparation work.",
+    "The engagement started by developing a data science environment with the tools required for the development of Machine Learning models that is flexible and allows easy collaboration. We worked together with the Underwriters, Business stakeholders, Data analytics and IT teams to identify, prepare, and enhance internal data sources into a data set appropriate for modeling and to design and build agent and underwriter clustering models."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The insights from underwriter and agency clusters helped in localizing bias and issues and streamline operations accordingly. The clusters were made explicable with easy-to-understand visuals and the ability to rebuild clusters with new data. The engagement also resulted in a repeatable pipeline to generate high-quality data that could be used in future for other AI projects. The outcomes were clearly aligned with the business objectives which provides valuable insights to the company.",
+    "The agent clustering model identifies patterns in the types of policies sent by a group of similar agents and behavior to generate cohorts of agents that submitted similar risks and their past binding record. The underwriter clustering model identifies patterns in their performance by showing the type of policies they usually deal with, likelihood of them quoting the similar types of policies, risks and the rate of declination or binding to improve their future performance. This information can be used to identify the need for intervention or provide clarity into practices or policies that may be negatively impacting the business operations and hence the revenue, so that they can be addressed systematically."
+   ]
+  }
+ ],
+ "ai-chatbot-for-customer-representatives-for-a-medical-insurance-provider": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "Soothsayer's client, a medical insurance provider, is digitally transforming its customer support and has determined key inefficiencies to address in business process such as longer training time for new customer representatives, high attrition rates among representatives, high dependencies on experienced representatives, longer call duration with end customer etc. One of the underlying root causes is that the representative must interact with the swamp of legacy applications and systems, modern solutions and third-party software that proliferated overtime and store information in silos.",
+    "A representative need to pull up at least three systems just to verify end customer and validate the policy before addressing the actual query. While client was evaluating multiple approaches and solutions to address above problem, they collaborated with Soothsayer to build an internal A.I. chatbot for its customer representatives that act as wrapper over existing systems for faster information retrieval.",
+    "The client was seeking an in-house Artificial Intelligence (A.I.) chatbot for service representatives which not only reduce the training time for service reps, but also reduce the call time due to faster information retrieval. Using this A.I. based chatbot, they also wanted to reduce the adverse impact of high turnover among service reps as well as enhance customer / provider needs and their experiences. In this engagement, the client wanted to assess their existing service representation interaction systems and develop an A.I. Chatbot which can replace these intermediate systems."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "Soothsayer developed the solution in two phases. The first phase was about assessing the feasibility, understanding the available data such as chat logs, call recordings etc., determining the chatbot type and features, intents and entities in scope, developing sample conversational design, evaluating different Chatbot development framework and finalizing the implementation plan. Various workshops with customer representatives, IT team and business stakeholders were conducted.",
+    "The outcome of first phase was well-defined intents and entities along with below mentioned architecture using Azure Bot Framework with Adaptive Dialog.",
+    "In second phase, we first trained Language Understanding model to classify user inputs into intents and recognize entities present. A dialog manager was implemented to make appropriate API calls to underlying systems/databases to retrieve information and send it back to user. The chatbot was trained to maintain and understand the context of entire chatbot session to provide better responses. Other regular features such as fallback mechanism, ratings of experience etc. were built.",
+    "To further improve the user experience with the chatbot, we added response cards that provide IJI like interactive experience, built capabilities for Chabot to understand abbreviation (shortcut) for some questions, and added spell check capabilities to autocorrect. The entire implementation lifecycle was carried out iteratively to accommodate frequent feedback and validation from end users."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The A.I. Chatbot went through rigorous testing and was able to correctly respond 98% of the time. The testing also showed reduction in average call length and positive feedback from new representatives on ease of its use. Using chatbot as a learning tool for new representatives is also conceived to expedite their training. While POC was deemed successful, it also highlighted the lack of readiness of the client to implement and deploy enterprise wide.",
+    "A need for building APIs for each system to retrieve information was identified and prioritized. Nevertheless, the project validated and strengthened the long-term vision of developing chatbot for end customers."
+   ]
+  }
+ ],
+ "understanding-emergency-call-specifics-using-technician-notes-for-a-leading-utility-company": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The utility provides a hotline where consumers can call in emergencies. In the call center, they take some notes about the call and then put in a work request for a technician to investigate the cause of the call. The primary data source about what happened during the investigation is a technician note, which is entered on a tablet and records what was found on the site. The client had approximately a half million of these technician entered notes.",
+    "They were confident that interesting patterns existed in the notes, but they didn't have the tools necessary to extract that information in a useable format.",
+    "They were interested in both identifying topics that they knew occurred in the data and in methods for identifying new topics in a data-driven manner."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Manually entered notes are a challenging data source. They tend to have all the challenges surrounding having a computer understand a human language, things like sarcasm, misspelling, neologism, and slang. They also tend to be worse than typical natural language process problems due to increased brevity, use of short-hand, subject specific-terms, and inconsistent use of acronyms."
+   ]
+  },
+  {
+   "heading": "Our Solution",
+   "paragraphs": [
+    "We built a two-part solution for this problem. In both parts, we used natural language processing best practices like stemming and removing stop words to increase the density of the dataset and to limit the variety in the language. With the subject matter experts, we identified events that were known to occur in the field, and we developed a content parsing module to extract that information.",
+    "In the second part of the solution, we wanted to identify new topics in a data-driven manner. We harnessed topic modeling algorithms to automatically identify a set of topics and to assign each document as a combination of the identified topics.",
+    "We worked with the client using interactive visualizations to explore and understand the topics. Each major topic corresponded to events or incidents of interest (e.g. dead animals causing service disruptions) and we were able to attribute topics to individual chats. We built interactive dashboards in Tableau, a popular visualization platform, which let the client explore how the content of their technician notes varied across time and geography."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "This solution liberated insights from a powerful dataset that had previously shown no value to the client. It provided the ability to discover new topics directly from the data, making it appropriate for handling new issues as they arise. Quantifying the topics that were identified allowed a granular exploration of trends in the data that could be indicative of safety issues or other topics. The client used these tools to provide supplementary information about how to prioritize limited infrastructure funding for safety upgrades."
+   ]
+  }
+ ],
+ "unstructured-report-analysis-for-a-leading-chemical-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client is a very large, multinational corporation that has been successful in scientific development and materials manufacturing for wer a hundred years. They were sæking to expand one of their more technical tools to be accessible to a larger, less technical audience. One of the steps to meet this objective was to extract a plethora of unstructured data from a library of PDF documents and put it into a structured format that their technical tool can utilize. The client's library of documents describes the processes that they use to evaluate the quality of their products before they are shipped to clients. This includes a recipe of chemistries, steps, methods, tools, and ultimately the precision of the measurement if these procedures are followed.",
+    "The client wanted to develop an automated tool that extracts specific information, from the library of PDF documents, and have it automatically placed into a predetermined structured format. There are other pieces of information contained in the documents, and in additional text-based sources, that the client was interested in extracting, As a result of this, the client was interested in a solution for the current task that can also be easily extensible and used as part of a framework for completing similar tasks in future. They engaged with Soothsayer to develop this solution."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "The key information in the PDF documents were stored in different formats, i.e. some information was in free text format, while other information was stored in a table. Because different extraction tools excel at obtaining data from disparate formats, Soothsayer used a oombination of Natural Language Processing techniques (e.g. Convolution Neural Networks & Regular Expressions/Regex) to automatically extract the information from the varied formatting in the PDF documents.",
+    "Soothsayer created a multi-pronged approach to this task, meaning the larger task was approached by tackling a set of smaller tasks. The information from the PDF documents needed to be parsed into a more appropriate format for analysis, so Soothsayer first built a solution in Python that loads the PDFs, parses the content, and prepares it for the annotation and modeling processes. The supervised leaming algorithms Soothsayer used require the data to be annotated, so next partially",
+    "Soothsayer annotated data set was constructed. Soothsayer then worked with the client to develop a lexicon of important mrds in the text in order to help the algorithms selæt the relevant information from the text. With the lexicon and annotated data set, we developed a set of complementary models to automatically extract the information from the client's PDF documents and present it in an intuitive, structured format."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "The number of PDF documents in the client's library increases every year, making the need for automatic text extraction that much more vital to their business endeavors. In this engagement, developed an automated tool that extracts specific information from the client's library of PDF documents and puts it into structured format with •90% accuracy. Previously, scientists muld have to manually rummage through a huge corpora of PDFs in order to find the relevant information. With our solution, scientists and non-technical users can directly query for relevant information, This saves labor time for high value resources while opening opportunities for other systems to automatically query the information."
+   ]
+  }
+ ],
+ "using-advanced-machine-learning-to-reduce-the-costs-and-time-of-simulations": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "A leading international automobile manufacturer conducts a large amount of Finite Element Analysis (FEA) models for simulations. FEA takes the material and external properties along with the geometry of the object under consideration to simulate the target variables of interest like the strain. Soothsayer is building a solution that will enable the client to obtain experimentation results using significantly fewer simulations. Conducting simulations is expensive and time consuming, and this solution will make tremendous impact in terms of cost savings and reduced time to achieve results."
+   ]
+  },
+  {
+   "heading": "Problem Statement",
+   "paragraphs": [
+    "Finite element analysis, while indispensable in manufacturing, suffers from two drawbacks. First, it is very time consuming, and second, there is no functional form (it does not directly provide the relationship between the input variables and the output variables). The second point is especially problematic, as it means the client must run the simulation again if inputs are modified."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "Limited Data: Typically, the number of variables considered here are much larger than the number of data points available. Representing complex features of the surface geometry is challenging. Separate models for each target attribute need to be built."
+   ]
+  },
+  {
+   "heading": "Overview of Work",
+   "paragraphs": [
+    "Soothsayer used a Meta Modeling approach to reduce the number of simulations. This approach takes the inputs and outputs of a small set of simulations and builds a machine learning 'meta model' that approximates the best possible functional form for the output from the simulations being run.",
+    "Soothsayer began by narrowing down the list of target attributes that will be considered for experimentation. Then, Soothsayer iteratively cycled between the discovery and modeling phases. In the discovery phase, Soothsayer thoroughly understood the current FEA process and the design of the specific simulation runs that the client executed. This was the input data set for our study. The modeling phase involved building multiple linear and non-linear machine learning algorithms like Multivariate Regression, Random Forests, Gradient Boosting, and Neural Networks on the FEA data. In addition, Soothsayer proposed novel sampling methods like Latin Hypercube, so that the best subset of data is used for the initial simulations. Soothsayer then used the best model built on the out of box data sets to directly predict the target variable without conducting simulations.",
+    "Soothsayer delivered an engine that uses the inputs and outputs of the subset of simulations and has the following components:",
+    "1. Feature Selector: This module selects the best features for model building using multiple statistical tests.",
+    "2. Model Selector: This module runs a range of powerful machine learning models on the data and chooses the best model to give a functional form.",
+    "With this solution, the client is now able to achieve significant savings by performing only the necessary simulations. The solution that Soothsayer developed was able to achieve a minimum predictive accuracy of 90% on the simulations considered."
+   ]
+  }
+ ],
+ "understanding-internal-plant-processes-effect-on-gas-emissions-using-data-analytics-for-a-large-paper-manufacturer": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "The client, a Fortune 1000 manufacturing company, owns several paper mills. During the papermaking process, pollutants are emitted into the atmosphere. These pollutant emissions are heavily regulated by the EPA (Environmental Protection Agency), so the client must monitor their emissions to prove that they meet the EPA's requirements. The client needs to meet governmentset pollutant emission limits, as measured at locations outside of the manufacturing site. The regulation puts limits on the frequency and duration that the emissions can cross specific thresholds at these external measurement locations.",
+    "There are a variety of methods the paper mill can use to mitigate the production of the pollutant, including changing operating parameters, temporarily shutting down parts of the process, and introducing a very expensive process additive to their scrubber that pulls the pollutant out of the exhaust. Each of these methods has an associated cost. The scrubbing additive would be prohibitive to operate at high levels 100% of the time.",
+    "The client is interested in gaining a quantitative understanding of how the operating variables and combined source operation conditions impact the pollutant emissions. This will enable the evelopment of control strategies for reducing those emissions. They are also interested in being able to predict when the pollutant gas monitor levels will surpass upper limits based upon operational and weather data so they can implement the control strategies."
+   ]
+  },
+  {
+   "heading": "The Challenges",
+   "paragraphs": [
+    "The manufacturer provided Soothsayer with over two years of data and a few hundred feature columns related to key parts of the paper-making process. The difficulty was in identifying, not only the relevant data for the project, but also in identifying issues with the data quality and gaps in the data that would impact the analysis.",
+    "Data quality, in particular, posed a challenge. For example, many of the process parameters have a corresponding tagged column that identifies \"bad\" data values by various tags. In theory, removing the tagged values would be enough to remove the \"bad\" data values; however, exploration showed that this simple cleaning method was not sufficient. An extensive effort was undertaken to clean the most important and impacted columns. As a part of this effort, Soothsayer built custom visualizations to help explore the data quality issues, to develop solutions, and to facilitate discussions with the client to keep them informed of the progress and challenges.",
+    "Another challenge in this project was to keep in mind that understanding the sources of pollutant emissions was more important to the client than maximizing the accuracy of the predictive models. Without understanding what was causing the predicted pollutant emissions to be high, a control strategy could not be developed. This required a careful selection of algorithms that would allow enough explicability to be used in developing these control strategies. This was particularly difficult due to strong correlations in the data and non-linearity in the operating process",
+    "— situations that more explicable models typically struggle to handle."
+   ]
+  },
+  {
+   "heading": "Overview of Work",
+   "paragraphs": [
+    "Soothsayer started modeling with simple models like Linear Regression to provide the explicability needed by the client. We worked with the client's subject matter experts to prioritize the most important feature columns for understanding pollutant emissions. We experimented with these features to test the subject matter experts' intuition and to quantify the impact of these variables. We also ran algorithms designed to identify if additional features, not identified by subject matter experts, also impacted pollutant gas production.",
+    "Early models were able to quantify the impact of themost important variables for understanding the process. As we ran additional experiments, the results became more stable and ultimately entered a stage of diminishing returns. To establish an upper limit for achievable accuracy, we ran more advanced, black box models to see how much of the pollutant gas production could be explained",
+    "Soothsayer with the variables that we had access to. This allowed us to have informed discussions with the client about where accuracies stood, what we had learned, and how much additional accuracy could potentially be obtained.",
+    "Soothsayer worked with the client to develop and continually improve a set of explicable models that can be used to understand their environmental emissions in varying operational configurations. This provided key information to help the client make decisions to optimize their manufacturing process while meeting government regulations."
+   ]
+  }
+ ],
+ "machine-learning-driven-patient-clustering-churn-for-a-large-national-provider-for-autism-support-aba-therapy": [
+  {
+   "heading": "The Background",
+   "paragraphs": [
+    "According to the Autism Support Network, \"ABA (Applied Behavior Analysis) is widely recognized as the single most effective treatment for Autism Spectrum Disorder, and the only treatment shown to lead to substantial, lasting improvements in the lives of children with autism.\" The healthcare provider for Autism support & ABA therapy has accumulated a wealth of data on its patient, clinicians, treatments, and outcomes. The client desired to leverage this data using machine learning in order to extract patterns leading to patient improvement and to identify intervention mechanisms to positively influence patient outcomes by systematically improving their treatment plans."
+   ]
+  },
+  {
+   "heading": "The Challenge",
+   "paragraphs": [
+    "We desired a 'quick win' and to select topics and data to investigate that would be useful for a variety of use cases for our client in order to maximize the utility of the project. There was also substantial uncertainty about the quality and the scope of the data and if it would be enough to solve any particular data science problem."
+   ]
+  },
+  {
+   "heading": "The Solution",
+   "paragraphs": [
+    "To simultaneously address each of the challenges, we selected a few POC models that all branched off the client's patient data. Although, an engagement in any part of the client's business would have been possible, their business and therefore their data is patient centric by nature. By focusing on problems related to patients, we were able to select problems that both provided substantial value and had broad and high-quality data. By selecting multiple problems using similar data, we were able to drive efficiency by reusing data engineering, exploration, and preparation work.",
+    "The engagement started by developing a data science environment with the tools required for the development of Machine Learning models that is flexible and allows easy collaboration. While the environment was used in this engagement, it was also developed to provide a central, safe environment for the client's future data science projects.",
+    "We worked together with the board-certified Clinicians, Therapists, Business Analysts, and IT teams to identify, prepare, and enhance internal data sources into a data set appropriate for modeling and to design and build patient clustering and patient churn models.",
+    "The patient clustering model identifies patterns in the treatment plan and behavior to generate cohorts of patients that showed similar severity and",
+    "Soothsayer performance throughout their treatment. Assigning new patients to clusters gives the clinicians additional information about how the patient is likely to progress. The patient churn model predicts the propensity for a client to discontinue treatment. This information can be used to identify the need for intervention or provide clarity into practices or policies that may be negatively impacting patient satisfaction so that they can be addressed systematically."
+   ]
+  },
+  {
+   "heading": "The Value",
+   "paragraphs": [
+    "As part of this solution, we provided an appropriate environment for data science work and the development of a high-quality data set appropriate for modeling work that could be used in this as well as future modeling projects. The patient clustering and patient churn models that were built provide quantitative, testable predictions about how patients are likely to behave that can be leveraged to provide insights into how to improve patient treatment."
+   ]
+  }
+ ]
+}

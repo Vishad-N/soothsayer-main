@@ -1,6 +1,7 @@
 /**
- * Reading the old site. It is treated as compromised: only paths listed in the CSV are requested,
- * /philanthropy is refused outright, and nothing that comes back is ever executed.
+ * Reading the old site. Untrusted: only paths listed in the CSV are requested and nothing that comes
+ * back is ever executed. /philanthropy was refused while the old server served a gambling page there;
+ * it was fixed in December 2026, so it is read like any other page (check the text for spam first).
  */
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -24,7 +25,7 @@ export function readCsv(): Row[] {
   });
 }
 
-const forbidden = (path: string) => /philanthropy/i.test(path);
+const forbidden = (_path: string) => false;
 
 let last = 0;
 async function politely<T>(run: () => Promise<T>): Promise<T> {

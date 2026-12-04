@@ -51,6 +51,14 @@
 :where(.p-content) .pc-cover img { display: block; width: 100%; height: auto; max-height: 560px; object-fit: contain; border-radius: 18px; }
 :where(.p-content) .pc-back { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); font-weight: 700; }
 :where(.p-content) .pc-empty { font-size: 19px; }
+/* the first page of the PDF: it fades out at the foot, and the box below leads to the form */
+:where(.p-content) .pc-preview { margin-top: 1.7em; position: relative; }
+:where(.p-content) .pc-preview section + section { margin-top: 1.05em; }
+:where(.p-content) .pc-preview > section:last-child { -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); padding-bottom: 28px; }
+:where(.p-content) .pc-more { margin-top: 8px; padding: 26px 28px; border: 1px solid var(--line); border-radius: 18px; background: var(--mist, #f3f7fa); }
+:where(.p-content) .pc-more p { margin: 0 0 14px; max-width: 62ch; }
+:where(.p-content) .pc-more .pc-more-t { font-weight: 700; font-size: 18px; margin-bottom: 6px; }
+:where(.p-content) .pc-more > :last-child { margin-bottom: 0; }
 :where(.p-content) .pc-read { max-width: 860px; }
 :where(.p-content.p-legal) .prose { font-size: 16.5px; }
 

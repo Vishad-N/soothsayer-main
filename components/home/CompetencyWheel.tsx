@@ -1,17 +1,29 @@
 "use client";
 
-import { useState, type KeyboardEvent } from "react";
-import { EMBLEMS, PAINT_ORDER, RAISE, REST, SQUASH, block, middle, polar } from "@/lib/art/competency";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { EMBLEMS, PAINT_ORDER, RAISE, REST, SQUASH, block, middle, polar, rim } from "@/lib/art/competency";
 import { useEased } from "../useEased";
 
-const DOMAINS: [name: string, text: string][] = [
-  ["Executive governance", "Leaders agree what AI is for, who owns it and how value is judged."],
-  ["Data readiness", "TekDARWIN assesses whether your data can carry the use cases you want."],
-  ["Role-based enablement", "TekLEAP builds skills matched to what each role needs to do."],
-  ["Use case portfolio", "Ideas are ranked and funded as a portfolio, not one-off pilots."],
-  ["Embedded MLOps", "Deployment and monitoring are designed in from the first release."],
-  ["Ongoing governance", "Models and policies are reviewed as the business changes."],
+/* the six domains, in the home page's words */
+const DOMAINS: string[] = [
+  "Executive vision and governance alignment",
+  "Data and infrastructure readiness (via TekDARWIN™)",
+  "Role-based enablement through TekLEAP®",
+  "Use case portfolios using gain-vs-pain analysis",
+  "Responsible deployment with embedded MLOps",
+  "Ongoing governance, measurement, and innovation",
 ];
+
+/* The drawing is 1200 units wide, the width of a row of three cards. These are the middles of the three
+   columns, and the edges the lines leave from. */
+const COLUMNS = [-409, 0, 409];
+const TOP = -272, BOTTOM = 226;
+
+/** A line from a card to its block, upright at both ends. */
+const field = (i: number, [x, y]: [number, number]) => {
+  const from = COLUMNS[i % 3], edge = i < 3 ? TOP : BOTTOM, bend = (edge + y) / 2;
+  return `M${from} ${edge}C${from} ${bend} ${x} ${bend} ${x} ${y}`;
+};
 
 const target = (active: number): number[] => DOMAINS.map((_, i) => (i === active ? 1 : 0));
 
@@ -33,9 +45,37 @@ export function CompetencyWheel() {
     if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setActive(i); }
   };
 
+  /* the lines only flow while the section is on screen */
+  const root = useRef<HTMLDivElement>(null);
+  const [live, setLive] = useState(false);
+  useEffect(() => {
+    const view = new IntersectionObserver(([e]) => setLive(e.isIntersecting));
+    view.observe(root.current!);
+    return () => view.disconnect();
+  }, []);
+
+  /* where each line meets the platform: the top edge of a back block, the foot of a front one */
+  const end = (i: number) => rim(i, i < 3 ? height(i) : 0);
+
+  const cards = (from: number) => (
+    <ol className={from ? "cx-row below" : "cx-row above"} start={from + 1}>
+      {DOMAINS.slice(from, from + 3).map((name, n) => {
+        const i = from + n;
+        return (
+          <li key={name} className={i === active ? "on" : undefined} onPointerEnter={(e) => { if (e.pointerType === "mouse") setActive(i); }}>
+            <svg className="dc-mini" viewBox="-24 -24 48 48" aria-hidden="true"><Emblem i={i} size={38} /></svg>
+            <button type="button" aria-pressed={i === active} onClick={() => setActive(i)} onFocus={() => setActive(i)}><strong>{i + 1}. {name}</strong></button>
+          </li>
+        );
+      })}
+    </ol>
+  );
+
   return (
-    <div className="wheelx">
-      <svg viewBox="-286 -222 572 410" className="wheel">
+    <div ref={root} className={live ? "wheelx live" : "wheelx"}>
+      {cards(0)}
+      <div className="cx-stage">
+        <svg viewBox={`-600 ${TOP} 1200 ${BOTTOM - TOP}`} className="wheel">
         <defs>
           <linearGradient id="dc-top" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#1C5673" />
@@ -59,17 +99,27 @@ export function CompetencyWheel() {
           </radialGradient>
         </defs>
 
-        {/* the ground, and the cycle that joins the sixth domain back to the first */}
+        {/* the ground */}
         <g aria-hidden="true">
           <ellipse rx="282" ry={282 * SQUASH} fill="url(#dc-pool)" opacity=".5" />
           {[252, 276].map((radius, i) => <ellipse key={radius} rx={radius} ry={radius * SQUASH} className={i ? "dc-orbit faint" : "dc-orbit"} />)}
-          {DOMAINS.map((_, i) => {
-            const [x, y] = polar(252, middle(i) + 30), [tx, ty] = polar(252, middle(i) + 33);
-            return <path key={i} className="dc-arrow" d="M-5 -5 3 0-5 5" transform={`translate(${x} ${y}) rotate(${(Math.atan2(ty - y, tx - x) * 180) / Math.PI})`} />;
-          })}
-          {/* a light showing how far round the cycle the chosen domain is */}
+          {/* a light on the ring beside the chosen domain */}
           <ellipse rx="252" ry={252 * SQUASH} pathLength="360" className="dc-progress" transform="rotate(0)"
             style={{ strokeDasharray: `${34} 326`, strokeDashoffset: -(((middle(active) - 17 + 360) % 360)) }} />
+        </g>
+
+        {/* the lines to the cards: data runs along each towards the platform, and the chosen one is lit */}
+        <g className="cx-fields" aria-hidden="true">
+          {DOMAINS.map((name, i) => {
+            const d = field(i, end(i));
+            return (
+              <g key={name} className={i === active ? "cx-field on" : "cx-field"}>
+                <path className="cx-bed" d={d} />
+                <path className="cx-run" d={d} pathLength="100" />
+                <circle className="cx-port" cx={COLUMNS[i % 3]} cy={i < 3 ? TOP + 6 : BOTTOM - 6} r="5.5" />
+              </g>
+            );
+          })}
         </g>
 
         {/* the blocks, back to front */}
@@ -85,6 +135,11 @@ export function CompetencyWheel() {
           })}
         </g>
 
+        {/* the end of each line, on top of its block */}
+        <g aria-hidden="true">
+          {DOMAINS.map((name, i) => <circle key={name} className={i === active ? "cx-node on" : "cx-node"} cx={end(i)[0]} cy={end(i)[1]} r="5.5" />)}
+        </g>
+
         {/* the core */}
         <g aria-hidden="true">
           <ellipse cx="0" cy="3" rx="66" ry={66 * SQUASH} fill="#041320" />
@@ -95,7 +150,7 @@ export function CompetencyWheel() {
         <text x="0" y="-15" className="hub">AI</text>
 
         {/* the symbols stand above the blocks, and the numbers lie near their outer edge */}
-        {DOMAINS.map(([name], i) => {
+        {DOMAINS.map((name, i) => {
           const [ex, ey] = polar(154, middle(i), height(i) + 30 + lift[i] * 20);
           const [fx, fy] = polar(154, middle(i), height(i));
           return (
@@ -116,15 +171,8 @@ export function CompetencyWheel() {
           );
         })}
       </svg>
-      <ol>
-        {DOMAINS.map(([name, text], i) => (
-          <li key={name} className={i === active ? "on" : undefined}>
-            <svg className="dc-mini" viewBox="-24 -24 48 48" aria-hidden="true"><Emblem i={i} size={38} /></svg>
-            <button type="button" aria-expanded={i === active} onClick={() => setActive(i)}><strong>{i + 1}. {name}</strong></button>
-            <p>{text}</p>
-          </li>
-        ))}
-      </ol>
+      </div>
+      {cards(3)}
     </div>
   );
 }

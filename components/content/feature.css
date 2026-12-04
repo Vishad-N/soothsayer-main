@@ -1,0 +1,64 @@
+/* What the redesigned carried-over pages share: a hero with words beside a drawing, all on the first
+   screen, and the band of figures. Limited to .p-feature without adding specificity, apart from the few
+   rules that must outrank the shared content styles. */
+
+:where(.p-feature) .ph {
+  padding-block: clamp(104px,15svh,150px) clamp(28px,5svh,64px);
+}
+/* the moving sky stays clear of the words: it is shown only on the drawing's side, and quietly */
+:where(.p-feature) .ph .vx {
+  --o: .4;
+  -webkit-mask-image: linear-gradient(90deg, transparent 36%, #000 68%);
+  mask-image: linear-gradient(90deg, transparent 36%, #000 68%);
+}
+:where(.p-feature) .ph-split {
+  grid-template-columns: minmax(0,6fr) minmax(0,6fr);
+  gap: 24px clamp(24px,3vw,48px);
+}
+:where(.p-content.p-feature) .ph h1 {
+  font-size: clamp(30px,min(4.3vw,7.8svh),60px);
+  line-height: 1.1;
+}
+:where(.p-content.p-feature) .ph .lede {
+  font-size: clamp(17px,1.5vw,20px);
+  max-width: 46ch;
+}
+:where(.p-feature) .ph-actions {
+  margin-top: 26px;
+}
+:where(.p-content.p-feature) .ph-art {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  overflow: visible;
+}
+:where(.p-feature) .feature-stage svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100svh - 190px);
+  min-height: 190px;
+  overflow: visible;
+}
+@media (prefers-reduced-motion:reduce) {
+  :where(.p-feature) .feature-stage * { animation: none !important; }
+}
+
+/* ---------- figures ---------- */
+:where(.p-feature) .figure-band { padding-block: clamp(36px,4vw,60px); }
+:where(.p-feature) .figure-band dl { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin-block: 0; }
+:where(.p-feature) .figure-band dl>div { display: flex; flex-direction: column-reverse; align-items: center; gap: 8px; padding: 6px 12px; text-align: center; }
+:where(.p-feature) .figure-band dl>div+div { border-left: 1px solid rgba(15,49,71,.14); }
+:where(.p-feature) .figure-band dt { font-weight: 500; color: #48606F; }
+:where(.p-feature) .figure-band dd { margin: 0; font: 600 clamp(36px,4.4vw,58px)/1 var(--display); font-variant-numeric: tabular-nums; color: var(--ink); }
+
+@media (max-width:900px) {
+  :where(.p-feature) .ph { padding-top: 96px; }
+  :where(.p-feature) .ph-split { grid-template-columns: minmax(0,1fr); }
+  :where(.p-feature) .ph .vx { -webkit-mask-image: linear-gradient(transparent 55%, #000); mask-image: linear-gradient(transparent 55%, #000); }
+  :where(.p-feature) .feature-stage svg { max-height: none; min-height: 0; max-width: 560px; margin: 0 auto; }
+}
+@media (max-width:600px) {
+  :where(.p-feature) .figure-band dl { grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 24px; }
+  :where(.p-feature) .figure-band dl>div:nth-child(3) { border-left: 0; }
+}

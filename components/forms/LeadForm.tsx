@@ -34,11 +34,11 @@ export function LeadForm({ formId, subject, hidden = {}, submitLabel, sentTitle,
   const field = (name: string) => ({ id: `${id}${name}`, name, error: errors[name] });
   return (
     <form className="fx fx-grid" aria-label={label} {...formProps}>
-      <Field {...field("name")} label="Name" autoComplete="name" required />
-      <Field {...field("email")} label="Email" type="email" autoComplete="email" spellCheck={false} required />
-      <Field {...field("phone")} label="Phone" type="tel" autoComplete="tel" required />
+      <Field {...field("name")} span="third" label="Name" autoComplete="name" required />
+      <Field {...field("email")} span="third" label="Email" type="email" autoComplete="email" spellCheck={false} required />
+      <Field {...field("phone")} span="third" label="Phone" type="tel" autoComplete="tel" required />
       <Field {...field("company")} label="Company" autoComplete="organization" required />
-      <Field {...field("title")} label="Job title" autoComplete="organization-title" wide />
+      <Field {...field("title")} label="Job title" autoComplete="organization-title" />
       <Field {...field("message")} label="Message" multiline maxLength={4000} wide />
       {Object.entries(hidden).map(([name, value]) => <input key={name} type="hidden" name={name} value={value} />)}
       <input type="hidden" name="_subject" value={subject} />
@@ -46,7 +46,7 @@ export function LeadForm({ formId, subject, hidden = {}, submitLabel, sentTitle,
       <Announcement text={announcement} />
       <Consent id={`${id}consent`} error={errors.consent} />
       <Failure status={status} reason={reason} />
-      <div className="fx-wide"><SubmitButton status={status}>{submitLabel}</SubmitButton></div>
+      <div className="fx-wide fx-send"><SubmitButton status={status}>{submitLabel}</SubmitButton></div>
     </form>
   );
 }
