@@ -1,5 +1,4 @@
 /* The six industry pages: the copy from the client document joined to the choices about how each is shown. */
-import type { DividerKind } from "./art/dividers";
 import type { SectorKey } from "./art/industry";
 import { caseHref, type CaseStudy } from "./data";
 import { INDUSTRY_COPY, type IndustryCopy } from "./industry-copy";
@@ -12,8 +11,6 @@ export interface Industry extends Omit<IndustryCopy, "stories"> {
   href: string;
   /** Picks the line drawing on the hub and the diagram in the hero. */
   key: SectorKey;
-  /** The divider under the hero, so neighbouring pages do not open the same way. */
-  divider: DividerKind;
   /** The document calls the bullets capability categories, except where they report results. */
   bullets: "capabilities" | "results";artLabel: string;
   /** The words picked out in a headline that has no second sentence. They must end the headline. */
@@ -40,15 +37,15 @@ const MANUFACTURING_STUDIES = [
   "multilingual-legal-assistance-chatbot-for-largest-system-supplier-for-food-beverage-and-pharmaceutical-sectors",
 ];
 
-type Look = Pick<Industry, "key" | "divider" | "bullets" | "artLabel" | "mark">;
+type Look = Pick<Industry, "key" | "bullets" | "artLabel" | "mark">;
 
 const LOOKS: Record<string, Look> = {
-  manufacturing: { key: "mfg", divider: "signal", bullets: "results", mark: "better decisions.", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
-  energy: { key: "energy", divider: "network", bullets: "capabilities", artLabel: "Diagram: many grid cases are screened and a few are set aside for an engineer to review." },
-  retail: { key: "retail", divider: "histogram", bullets: "capabilities", mark: "reaches the shelf.", artLabel: "Diagram: a demand forecast with its range, compared with last year's plan." },
-  finance: { key: "finance", divider: "steps", bullets: "capabilities", mark: "reaches the ledger.", artLabel: "Diagram: incoming documents are matched to the ledger and the one that disagrees goes to a person." },
-  insurance: { key: "ins", divider: "halftone", bullets: "capabilities", mark: "reaches the claim file.", artLabel: "Diagram: documents in different formats are assembled into one checked file, then routed." },
-  healthcare: { key: "health", divider: "contour", bullets: "results", mark: "reaches the care team.", artLabel: "Diagram: record system logs become a view of where clinical time goes." },
+  manufacturing: { key: "mfg", bullets: "results", mark: "better decisions.", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
+  energy: { key: "energy", bullets: "capabilities", artLabel: "Diagram: many grid cases are screened and a few are set aside for an engineer to review." },
+  retail: { key: "retail", bullets: "capabilities", mark: "reaches the shelf.", artLabel: "Diagram: a demand forecast with its range, compared with last year's plan." },
+  finance: { key: "finance", bullets: "capabilities", mark: "reaches the ledger.", artLabel: "Diagram: incoming documents are matched to the ledger and the one that disagrees goes to a person." },
+  insurance: { key: "ins", bullets: "capabilities", mark: "reaches the claim file.", artLabel: "Diagram: documents in different formats are assembled into one checked file, then routed." },
+  healthcare: { key: "health", bullets: "results", mark: "reaches the care team.", artLabel: "Diagram: record system logs become a view of where clinical time goes." },
 };
 
 export const INDUSTRY_PAGES: readonly Industry[] = INDUSTRY_COPY.map((copy) => ({

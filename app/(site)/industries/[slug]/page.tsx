@@ -116,9 +116,9 @@ export default async function IndustryPage({ params }: Props) {
         </div>
       </section>
 
-      <Divider kind={industry.divider} from="deep" to="white" />
+      <Divider kind="signal" from="deep" to="white" />
 
-      {x && <><Production copy={x.production} art={drawings} /><Divider kind="bell" from="white" to="mist" /></>}
+      {x && <><Production copy={x.production} art={drawings} /><Divider kind="signal" from="white" to="mist" /></>}
 
       <section className={x ? "s s-mist sectors" : "s s-white sectors"} id="sectors">
         <div className="wrap">
@@ -139,16 +139,16 @@ export default async function IndustryPage({ params }: Props) {
 
       {x ? (
         <>
-          <Divider kind="ruler" from="mist" to="white" />
+          <Divider kind="signal" from="mist" to="white" />
           <section className="s s-white" id="operation">
             <div className="wrap">
               <Head title={x.functions.heading} lede={x.functions.intro} />
               <FunctionWheel items={wheel} label={x.functions.heading} centreLabel={x.functions.center.see ? undefined : x.functions.center.name} />
             </div>
           </section>
-          <Divider kind="fan" from="white" to="mist" />
+          <Divider kind="signal" from="white" to="mist" />
         </>
-      ) : <Divider kind="ruler" from="white" to="mist" />}
+      ) : <Divider kind="signal" from="white" to="mist" />}
 
       <section className="s s-mist work" id="work">
         <div className="wrap">
@@ -182,9 +182,9 @@ export default async function IndustryPage({ params }: Props) {
       {x ? (
         <>
           <Systems copy={x.systems} directory={x.directory} art={drawings} />
-          <Divider kind="network" from="mist" to="ink" />
+          <Divider kind="signal" from="mist" to="ink" />
         </>
-      ) : <Divider kind="fan" from="mist" to="ink" />}
+      ) : <Divider kind="signal" from="mist" to="ink" />}
 
       <section className="s s-ink" id="stories">
         {/* frames the white cards without competing with them: nothing busy, and nothing as bright */}
@@ -196,7 +196,7 @@ export default async function IndustryPage({ params }: Props) {
         </div>
       </section>
 
-      <Divider kind="learning" from="ink" to="steel" />
+      <Divider kind="signal" from="ink" to="steel" />
 
       <Cta title={industry.cta.heading}
         primary={{ label: industry.cta.button, href: "/contact" }}

@@ -34,7 +34,7 @@ export default async function IndustriesPage() {
         <SectorColumns sectors={INDUSTRY_PAGES.map((i) => ({ id: i.key, href: i.href, title: i.name, question: i.sectors.heading, art: <IndustryArt sector={i.key} /> }))} />
       </section>
 
-      <Divider kind="fan" from="deep" to="white" />
+      <Divider kind="signal" from="deep" to="white" />
 
       <section className="s s-white">
         <div className="wrap">
@@ -55,7 +55,7 @@ export default async function IndustriesPage() {
         </div>
       </section>
 
-      <Divider kind="steps" from="white" to="mist" />
+      <Divider kind="signal" from="white" to="mist" />
 
       <section className="s s-mist grid-bg">
         <Backdrop kind="grid" seed={seed(1)} />
@@ -65,7 +65,7 @@ export default async function IndustriesPage() {
         </div>
       </section>
 
-      <Divider kind="learning" from="mist" to="steel" />
+      <Divider kind="signal" from="mist" to="steel" />
 
       <Cta title="Your industry has a question like these"
         body="Tell us yours, and what data you already hold."
