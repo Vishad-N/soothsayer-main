@@ -103,53 +103,53 @@ const ART: Record<string, () => string> = {
     return o.join("");
   },
 
-  /* ---------- supply chain and retail ---------- */
-  /* shelves filled by item, with demand rising on one of them */
-  "Retail and e-commerce"() {
-    const r = generator("retail-shelf"), o: string[] = [];
+  /* ---------- retail ---------- */
+  /* fresh shelves, item by item: each kept full against its own level */
+  "Grocery and convenience"() {
+    const o: string[] = [line("M18 40 L34 22 H196 L212 40", ICE, 2)];
     for (let s = 0; s < 3; s++) {
-      const y = 62 + s * 52;
-      o.push(line(`M18 ${y} H202`, ICE, 2));
-      let x = 24;
-      for (let i = 0; i < 8; i++) {
-        const w = r.int(13, 22), h = r.int(18, 38), gap = s === 1 && i === 4;
-        if (x + w > 198) break;
-        o.push(gap ? box(x, y - 30, w, 28, "none", `stroke="${WHITE}" stroke-dasharray="3 4" class="iv-flicker ha-loop"`) : `<rect class="ha-grow" ${delay(0.1 + s * 0.2 + i * 0.05)} x="${x}" y="${y - h}" width="${w}" height="${h - 2}" rx="3" fill="${[DUSK, SKY, ICE][(i + s) % 3]}" opacity=".85"/>`);
-        x += w + 5;
+      const y = 78 + s * 40;
+      o.push(line(`M22 ${y} H208`, ICE, 2));
+      for (let i = 0; i < 6; i++) {
+        const x = 30 + i * 30, low = s === 1 && i === 3;
+        o.push(low ? box(x, y - 26, 20, 24, "none", `stroke="${WHITE}" stroke-dasharray="3 4" class="iv-flicker ha-loop"`) : `<circle class="ha-in" ${delay(0.1 + s * 0.2 + i * 0.05)} cx="${x + 10}" cy="${y - 12}" r="${9 + ((i + s) % 3)}" fill="${[CYAN, SKY, ICE][(i + s) % 3]}" opacity=".85"/>`);
       }
     }
-    o.push(box(222, 40, 82, 112, PANEL, `stroke="${HAIR}"`), drawn("M232 132 L248 120 L262 126 L276 96 L294 62", CYAN, 3, 0.8), line("M283 64 L295 60 L296 73", CYAN, 2.5), ping(294, 62, 7, CYAN, 1.8));
+    o.push(box(228, 52, 76, 100, PANEL, `stroke="${HAIR}"`), line("M238 118 H294", HAIR, 1.4, 'stroke-dasharray="3 5"'));
+    o.push(drawn("M238 76 L252 92 L266 108 L272 112 L272 72 L284 90 L294 104", CYAN, 2.6, 0.5), dot(272, 72, 4.5, WHITE), ping(272, 72, 6, WHITE, 1.4), line("M132 118 C 180 118, 196 72, 228 72", SKY, 1.5), flow("M132 118 C 180 118, 196 72, 228 72"));
     return o.join("");
   },
-  /* one distributor, and which customers are growing or slipping */
-  "Wholesale and B2B distribution"() {
-    const o: string[] = [box(30, 70, 64, 50, "rgba(0,180,216,.18)", `stroke="${CYAN}"`), line("M42 108 V90 l20 -12 l20 12 v18 M54 108 V96 h16 v12", WHITE, 2)];
-    [[222, 30, true], [276, 74, true], [214, 112, false], [270, 158, true], [160, 164, false]].forEach(([x, y, up], i) => {
-      o.push(line(`M94 95 C 140 95, ${+x - 60} ${y}, ${+x - 18} ${y}`, up ? SKY : DUSK, 1.5, up ? "" : 'stroke-dasharray="3 5"'));
-      if (up) o.push(flow(`M94 95 C 140 95, ${+x - 60} ${y}, ${+x - 18} ${y}`));
-      o.push(dot(+x, +y, 17, PANEL, `stroke="${up ? CYAN : HAIR}"`), appear(0.4 + i * 0.2, line(up ? `M${x} ${+y + 7} V${+y - 7} M${+x - 6} ${+y - 1} L${x} ${+y - 7} L${+x + 6} ${+y - 1}` : `M${x} ${+y - 7} V${+y + 7} M${+x - 6} ${+y + 1} L${x} ${+y + 7} L${+x + 6} ${+y + 1}`, up ? CYAN : WHITE, 2.5)));
-    });
+  /* a rail of the season, bought ahead on a calendar and marked down in good time */
+  "Apparel, footwear and specialty"() {
+    const o: string[] = [ground, line("M20 46 H178 M30 46 V168 M168 46 V168", ICE, 2)];
+    [48, 84, 120].forEach((x, i) => o.push(appear(0.2 + i * 0.2, `${line(`M${x + 14} 46 v10`, ICE, 1.8)}<path d="M${x + 6} 58 q8 7 16 0 l14 9 l-6 12 l-5 -3 v44 h-22 v-44 l-5 3 l-6 -12Z" fill="${[CYAN, DUSK, SKY][i]}"/>`)));
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) o.push(box(204 + c * 26, 30 + r * 24, 20, 18, r === 0 && c === 1 ? CYAN : PANEL, `stroke="${HAIR}"`));
+    o.push(ping(240, 39, 9, CYAN, 0.8));
+    o.push(drawn("M204 122 H232 V136 H262 V150 H306", WHITE, 2.4, 0.9));
+    [232, 262].forEach((x, i) => o.push(appear(1.3 + i * 0.3, `${dot(x, i ? 150 : 136, 5, CYAN)}`)));
     return o.join("");
   },
-  /* a ship, a crane and containers, with a priced route onward */
-  "Logistics and freight"() {
-    const o: string[] = [line("M16 150 q 12 -7 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0", SKY, 1.6, 'class="iv-drift ha-loop"')];
-    o.push(line("M20 124 H166 L150 144 H36 Z", ICE, 2.5));
-    [[44, 108, CYAN], [70, 108, DUSK], [96, 108, ICE], [122, 108, SKY], [57, 92, SKY], [83, 92, CYAN], [109, 92, DUSK], [70, 76, ICE], [96, 76, CYAN]].forEach(([x, y, c], i) => o.push(`<rect class="ha-in" ${delay(i * 0.09)} x="${x}" y="${y}" width="24" height="14" rx="2" fill="${c}"/>`));
-    o.push(line("M218 168 V38 M192 38 H292 M218 38 L192 62 M218 38 L292 38 L218 66", ICE, 2.2), `<g class="iv-lift ha-loop">${line("M262 40 V86", WHITE, 1.4)}<rect x="248" y="86" width="28" height="17" rx="2" fill="${CYAN}"/></g>`);
-    o.push(box(234, 140, 28, 16, PANEL, `stroke="${ICE}"`), box(266, 140, 28, 16, PANEL, `stroke="${ICE}"`), flow("M166 124 C 194 124, 196 168, 228 168 H306"));
-    return o.join("");
-  },
-  /* the plan drawn the night before, against the day as it unfolds */
-  "Field service and last mile"() {
+  /* a long tail of slow items, each placed where it sells and shipped from the right point */
+  "Home, furniture and pet"() {
     const o: string[] = [];
-    for (let x = 30; x < 320; x += 52) o.push(line(`M${x} 14 V176`, HAIR, 1));
-    for (let y = 30; y < 190; y += 44) o.push(line(`M12 ${y} H308`, HAIR, 1));
-    o.push(line("M30 162 L82 118 L186 118 L186 74 L290 30", DUSK, 2, 'stroke-dasharray="3 6"'));
-    const live = "M30 162 L82 162 L82 118 L134 118 L134 30 L238 30 L238 74 L290 74 L290 30";
-    o.push(drawn(live, CYAN, 3, 0.3), `<circle r="6" fill="${WHITE}" class="iv-ride ha-loop" style="offset-path:path('${live}')"/>`);
-    [[82, 162], [134, 74], [238, 30], [290, 74]].forEach(([x, y], i) => o.push(dot(x, y, 7, DEEP, `stroke="${ICE}" stroke-width="2"`), appear(1 + i * 0.3, dot(x, y, 3, CYAN))));
-    o.push(box(16, 150, 28, 24, PANEL, `stroke="${WHITE}"`));
+    [70, 52, 34, 24, 17, 13, 10, 8, 7, 6].forEach((h, i) => o.push(`<rect class="ha-grow" ${delay(0.1 + i * 0.06)} x="${18 + i * 11}" y="${96 - h}" width="7" height="${h}" rx="2" fill="${i < 3 ? CYAN : DUSK}"/>`));
+    o.push(line("M26 160 v-22 q0 -8 8 -8 h46 q8 0 8 8 v22 M20 144 h6 M88 144 h6 M20 144 v20 h74 v-20 M28 164 v6 M86 164 v6", ICE, 2.4));
+    o.push(dot(120, 148, 5, ICE), dot(130, 139, 5, ICE), dot(142, 139, 5, ICE), dot(152, 148, 5, ICE), `<ellipse cx="136" cy="157" rx="11" ry="9" fill="${ICE}"/>`);
+    const pins: [number, number][] = [[198, 46], [286, 70], [232, 134]];
+    o.push(line("M198 46 L286 70 L232 134Z", HAIR, 1.4, 'stroke-dasharray="3 5"'));
+    pins.forEach(([x, y], i) => o.push(box(x - 15, y - 13, 30, 26, PANEL, `stroke="${i === 2 ? CYAN : HAIR}"`), line(`M${x - 8} ${y + 6} v-8 l8 -6 l8 6 v8`, WHITE, 1.8)));
+    o.push(drawn("M247 134 C 276 134, 290 146, 292 164", CYAN, 2.4, 0.8), flow("M247 134 C 276 134, 290 146, 292 164", WHITE), dot(292, 168, 6, CYAN), ping(292, 168, 6, CYAN, 1.4));
+    return o.join("");
+  },
+  /* an online order filled from a store or a warehouse, and the next likely buy beside it */
+  "E-commerce and omnichannel"() {
+    const o: string[] = [box(18, 34, 74, 124, PANEL, `stroke="${ICE}" stroke-opacity=".6"`), line("M40 44 H70", ICE, 3)];
+    o.push(line("M34 76 h6 l6 24 h26 l6 -17 H44 M50 112 h.1 M70 112 h.1", WHITE, 2.6), box(30, 128, 50, 16, CYAN));
+    o.push(box(144, 26, 60, 48, PANEL, `stroke="${CYAN}"`), line("M156 64 v-18 l18 -10 l18 10 v18", WHITE, 2));
+    o.push(box(144, 116, 60, 48, PANEL, `stroke="${HAIR}"`), line("M154 156 v-26 h40 v26 M164 156 v-12 h20 v12", ICE, 2));
+    o.push(drawn("M92 78 C 118 78, 118 50, 144 50", CYAN, 2.4, 0.3), flow("M92 78 C 118 78, 118 50, 144 50", WHITE), line("M92 114 C 118 114, 118 140, 144 140", DUSK, 1.6, 'stroke-dasharray="3 5"'));
+    [0, 1, 2].forEach((i) => o.push(appear(0.9 + i * 0.25, `${box(232, 28 + i * 48, 70, 38, PANEL, `stroke="${i ? HAIR : WHITE}"`)}${dot(250, 47 + i * 48, 8, [CYAN, SKY, DUSK][i])}${line(`M266 ${47 + i * 48} H${292 - i * 8}`, ICE, 3.5)}`)));
+    o.push(ping(250, 47, 8, WHITE, 1.8));
     return o.join("");
   },
 

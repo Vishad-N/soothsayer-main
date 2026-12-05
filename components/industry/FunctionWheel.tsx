@@ -19,15 +19,20 @@ const place = (i: number): CSSProperties => {
   return { "--x": `${(50 + 35.5 * Math.cos(a)).toFixed(2)}%`, "--y": `${(50 + 35.5 * Math.sin(a)).toFixed(2)}%` } as CSSProperties;
 };
 
-/** Eight functions round one assistant. The last item is the centre. Arrow keys move between them. */
-export function FunctionWheel({ items, label }: { items: WheelItem[]; label: string }) {
+/**
+ * Eight functions round a centre. Arrow keys move between them. The centre is either `centreLabel`, words that do
+ * nothing, or else the last item, which is selected like the rest.
+ */
+export function FunctionWheel({ items, label, centreLabel }: { items: WheelItem[]; label: string; centreLabel?: string }) {
   const [selected, setSelected] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
-  const centre = items.length - 1;
+  /* where the selectable centre sits in the list; past the end when the centre is only a label */
+  const centre = centreLabel ? items.length : items.length - 1;
+  const last = items.length - 1;
 
   const key = (e: KeyboardEvent, i: number) => {
     const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
-    const next = e.key === "Home" ? 0 : e.key === "End" ? centre : step ? (i + step + items.length) % items.length : null;
+    const next = e.key === "Home" ? 0 : e.key === "End" ? last : step ? (i + step + items.length) % items.length : null;
     if (next === null) return;
     e.preventDefault();
     setSelected(next);
@@ -54,6 +59,7 @@ export function FunctionWheel({ items, label }: { items: WheelItem[]; label: str
             </button>
           ))}
         </div>
+        {centreLabel && <p className="fw-centre fw-label">{centreLabel}</p>}
       </div>
       <div className="fw-panels">
         {items.map((item, i) => (

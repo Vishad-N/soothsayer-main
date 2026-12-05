@@ -124,6 +124,9 @@ const PATHS = {
   search: "M10.500 4a6.500 6.500 0 1 0 .1 0 M15.500 15.500L21 21 M8 10.500h5",
   headset: "M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z",
   recover: "M4 12a8 8 0 1 1 3 6.200 M4 20v-5h5 M12 8v8 M14.500 9.500c-3-2-6 2 0 2.500s2 4.500-2.500 2.500",
+  tag: "M3 12V4h8l10 10-8 8z M7.500 8.500h.01",
+  cart: "M3 4h3l3 11h10l2-8H7 M10 20h.01 M18 20h.01",
+  store: "M4 10l2-6h12l2 6 M4 10h16 M5 10v10h14V10 M10 20v-6h4v6",
 } as const;
 
 export type IconName = keyof typeof PATHS;

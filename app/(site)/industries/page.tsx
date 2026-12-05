@@ -15,7 +15,7 @@ import "./industries.css";
 
 export const metadata: Metadata = {
   title: "Industries we serve | Soothsayer Analytics",
-  description: "AI for manufacturing, energy, supply chain and retail, finance, insurance and healthcare.",
+  description: "AI for manufacturing, energy, retail, finance, insurance and healthcare.",
 };
 
 /* seeds for the moving backgrounds, in the order they appear on the page */

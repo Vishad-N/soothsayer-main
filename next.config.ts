@@ -28,6 +28,8 @@ const nextConfig: NextConfig = {
     return [
       /* the old site also answered under /index.php */
       { source: "/index.php", destination: "/", permanent: true },
+      /* the retail page was /industries/supply-chain-retail; its copy document asks for a 301 */
+      { source: "/industries/supply-chain-retail", destination: "/industries/retail", statusCode: 301 },
       { source: "/index.php/:path*", destination: "/:path*", permanent: true },
       ...MOVED.map(([source, destination]) => ({ source, destination, permanent: true })),
       ...OLD_JOBS.map((slug) => ({ source: `/careers/${slug}`, destination: "/careers", permanent: true })),

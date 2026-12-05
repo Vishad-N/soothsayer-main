@@ -16,7 +16,7 @@ const page = (x: number, y: number, w: number, h: number, rows: number, stroke: 
 
 export type Motif =
   | "limit" | "converge" | "inspect" | "asset" | "simulate" | "answer" | "grid" | "structure" | "market" | "multiples"
-  | "rebalance" | "cluster" | "route" | "drivers" | "match" | "due" | "cycle" | "score" | "dedupe" | "split" | "gauge"
+  | "rebalance" | "cluster" | "fulfil" | "drivers" | "match" | "due" | "cycle" | "score" | "dedupe" | "split" | "gauge"
   | "extract" | "collusion" | "assistant" | "log" | "trajectory" | "queue" | "condition" | "capture" | "commit";
 
 const ART: Record<Motif, () => string> = {
@@ -170,15 +170,22 @@ const ART: Record<Motif, () => string> = {
     o.push(ping(350, 238, 30, WHITE, 1));
     return o.join("");
   },
-  /* the plan re-drawn around a blockage */
-  route() {
+  /* each online order sent from the right store or warehouse, and staff set against demand through the day */
+  fulfil() {
     const o: string[] = [];
-    for (let x = 42; x < 420; x += 68) o.push(line(`M${x} 20 V300`, HAIR, 1));
-    for (let y = 36; y < 320; y += 62) o.push(line(`M20 ${y} H400`, HAIR, 1));
-    o.push(line("M42 284 L110 284 L110 160 L246 160 L246 98 L378 98 L378 36", DUSK, 2.2, 'stroke-dasharray="4 7"'), appear(0.8, flag(246, 160)));
-    const live = "M42 284 L110 284 L110 222 L314 222 L314 160 L378 160 L378 36";
-    o.push(drawn(live, CYAN, 3.4, 0.9), `<circle r="7" fill="${WHITE}" class="iv-ride ha-loop" style="offset-path:path('${live}')"/>`);
-    for (const [x, y] of [[42, 284], [110, 222], [314, 160], [378, 36], [178, 98], [314, 284]] as const) o.push(dot(x, y, 9, DEEP, `stroke="${ICE}" stroke-width="2.2"`), dot(x, y, 3.2, CYAN));
+    const sites: [number, number, boolean][] = [[196, 24, false], [196, 108, true], [320, 66, false]];
+    o.push(box(24, 66, 78, 68, PANEL, `stroke="${ICE}" stroke-opacity=".6"`), line("M42 86 h7 l7 24 h24 l6 -17 H54 M60 122 h.1 M78 122 h.1", WHITE, 2.6));
+    sites.forEach(([x, y, chosen], i) => {
+      const d = `M102 100 C 150 100, 150 ${y + 28}, ${x} ${y + 28}`;
+      o.push(chosen ? `${drawn(d, CYAN, 3, 0.4)}${flow(d, WHITE, 2)}` : i === 0 ? line(d, DUSK, 1.8, 'stroke-dasharray="4 7"') : line("M254 136 C 292 136, 292 94, 320 94", DUSK, 1.8, 'stroke-dasharray="4 7"'));
+      o.push(box(x, y, 58, 56, PANEL, `stroke="${chosen ? CYAN : HAIR}"`), line(i === 2 ? `M${x + 10} ${y + 46} V${y + 18} H${x + 48} V${y + 46} M${x + 20} ${y + 46} v-14 h18 v14` : `M${x + 12} ${y + 46} v-22 l17 -12 l17 12 v22 M${x + 23} ${y + 46} v-12 h12 v12`, chosen ? WHITE : ICE, 2));
+    });
+    o.push(appear(1.2, `${dot(254, 108, 12, CYAN)}${tick(254, 108)}`), ping(254, 108, 12, CYAN, 1.8));
+    o.push(line("M24 292 H396", ICE, 1.6));
+    const demand = [24, 36, 58, 84, 70, 52, 66, 92, 60, 30];
+    demand.forEach((h, i) => o.push(`<rect class="ha-grow" ${delay(0.5 + i * 0.07)} x="${32 + i * 36}" y="${292 - h}" width="26" height="${h}" rx="4" fill="${DUSK}"/>`));
+    const staff = `M${demand.map((h, i) => `${32 + i * 36} ${292 - h - 8} H${58 + i * 36}`).join(" L")}`;
+    o.push(drawn(staff, CYAN, 3, 1.4));
     return o.join("");
   },
   /* outside drivers feeding the forecast of each unit */
@@ -401,8 +408,8 @@ const AREAS: Record<string, Motif> = {
   "manufacturing/The process": "limit", "manufacturing/What you buy": "converge", "manufacturing/The product": "inspect",
   "manufacturing/The equipment": "asset", "manufacturing/The design": "simulate", "manufacturing/What the plant knows": "answer",
   "energy/The network": "grid", "energy/The asset": "condition", "energy/The field": "structure", "energy/The market": "market", "energy/The knowledge": "capture",
-  "supply-chain-retail/The forecast": "multiples", "supply-chain-retail/The inventory": "rebalance", "supply-chain-retail/The customer": "cluster",
-  "supply-chain-retail/The network": "route", "supply-chain-retail/What you buy": "commit",
+  "retail/The forecast": "multiples", "retail/The inventory": "rebalance", "retail/The customer": "cluster",
+  "retail/The store and the channel": "fulfil", "retail/What you buy": "commit",
   "finance/The plan": "drivers", "finance/The ledger": "match", "finance/The cash": "due", "finance/The close": "cycle", "finance/The exposure": "score", "finance/The spend": "dedupe",
   "insurance/The claim": "split", "insurance/The submission": "gauge", "insurance/The evidence": "extract", "insurance/The pattern": "collusion", "insurance/The conversation": "assistant",
   "healthcare/The record": "log", "healthcare/The course of care": "trajectory", "healthcare/The back office": "queue",

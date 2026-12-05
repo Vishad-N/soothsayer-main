@@ -78,10 +78,9 @@ const STORIES: Record<string, () => StoryVisual> = {
   "energy/Energy Markets": () => figure("12", "electricity hubs forecast", units(12, 4, 22, 7)),
   "energy/Oil And Gas Integrity": () => scene("queue"),
 
-  "supply-chain-retail/Apparel Retail": () => figure("40%", "more accurate season forecast", compare(100, 140)),
-  "supply-chain-retail/Global Fulfilment": () => figure("1,000", "stores stocked and fulfilled", units(1000, 40, 3, 1.6)),
-  "supply-chain-retail/Food Distribution": () => figure("2×", "more than doubled forecast accuracy", compare(1, 2)),
-  "supply-chain-retail/Freight Brokerage": () => figure("95%", "of spot requests priced at the optimum", ringTo(95)),
+  "retail/Apparel Retail": () => figure("40%", "more accurate season forecast", compare(100, 140)),
+  "retail/Global Fulfillment": () => figure("1,000", "stores stocked and fulfilled", units(1000, 40, 3, 1.6)),
+  "retail/Food Distribution": () => figure("2×", "more than doubled forecast accuracy", compare(1, 2)),
 
   "finance/Accounts Payable": () => figure("99%", "less manual work on supplier invoices", compare(100, 1)),
   "finance/Order To Cash": () => figure("Minutes", "from customer order to order record", clock()),

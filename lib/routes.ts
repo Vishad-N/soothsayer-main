@@ -25,7 +25,7 @@ export const page = (key: PageKey) => PAGES.find((p) => p.key === key)!;
 export const INDUSTRY_LINKS: readonly { href: string; name: string; summary: string }[] = [
   { href: "/industries/manufacturing", name: "Manufacturing", summary: "Proven across the manufacturing landscape" },
   { href: "/industries/energy", name: "Energy", summary: "From the pipe wall to the power grid" },
-  { href: "/industries/supply-chain-retail", name: "Supply Chain & Retail", summary: "From the forecast to the front door" },
+  { href: "/industries/retail", name: "Retail", summary: "From the buy to the basket" },
   { href: "/industries/finance", name: "Finance", summary: "From the invoice to the investment case" },
   { href: "/industries/insurance", name: "Insurance", summary: "From the first notice of loss to the renewal" },
   { href: "/industries/healthcare", name: "Healthcare", summary: "From the bedside to the back office" },

@@ -12,6 +12,7 @@ import { Systems } from "@/components/industry/Systems";
 import { ArrowIcon } from "@/components/ui/ArrowIcon";
 import { FINANCE_ART } from "@/lib/art/industry-finance";
 import { INSURANCE_ART } from "@/lib/art/industry-insurance";
+import { RETAIL_ART } from "@/lib/art/industry-retail";
 import { HEALTH_ART, iconMarkup, type ExtendedArt } from "@/lib/art/industry-health";
 import { StoryCarousel } from "@/components/industry/StoryCarousel";
 import { Button } from "@/components/ui/Button";
@@ -27,7 +28,7 @@ import "./industry.css";
 import "./extended.css";
 
 /* each industry with `extended` copy needs its own drawings here */
-const EXTENDED_ART: Record<string, ExtendedArt> = { healthcare: HEALTH_ART, finance: FINANCE_ART, insurance: INSURANCE_ART };
+const EXTENDED_ART: Record<string, ExtendedArt> = { healthcare: HEALTH_ART, finance: FINANCE_ART, insurance: INSURANCE_ART, retail: RETAIL_ART };
 
 interface Props { params: Promise<{ slug: string }> }
 
@@ -71,7 +72,8 @@ export default async function IndustryPage({ params }: Props) {
   const wheel: WheelItem[] = x ? [
     ...x.functions.segments.map((s, i) => ({ ...s, icon: iconMarkup(drawings.segmentIcons[i]), /* a function covered on another industry page links there */
       href: s.see === "Finance page" ? "/industries/finance" : `#${anchor(s.see)}` })),
-    { ...x.functions.center, icon: iconMarkup("assistant"), href: `#${anchor(x.functions.center.see)}` },
+    /* a centre with somewhere to go is the ninth choice; without, it is the wheel's label */
+    ...(x.functions.center.see ? [{ ...x.functions.center, see: x.functions.center.see, icon: iconMarkup("assistant"), href: `#${anchor(x.functions.center.see)}` }] : []),
   ] : [];
   const art = `<svg viewBox="0 0 560 440">${industryHeroMarkup(industry.key)}</svg>`;
 
@@ -141,7 +143,7 @@ export default async function IndustryPage({ params }: Props) {
           <section className="s s-white" id="operation">
             <div className="wrap">
               <Head title={x.functions.heading} lede={x.functions.intro} />
-              <FunctionWheel items={wheel} label={x.functions.heading} />
+              <FunctionWheel items={wheel} label={x.functions.heading} centreLabel={x.functions.center.see ? undefined : x.functions.center.name} />
             </div>
           </section>
           <Divider kind="fan" from="white" to="mist" />

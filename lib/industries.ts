@@ -25,7 +25,7 @@ export interface Industry extends Omit<IndustryCopy, "stories"> {
    plainly matches a study in the library are linked; confirm these and add the rest when they are agreed. */
 const STORY_LINKS: Record<string, string> = {
   "energy/Transmission": "ai-driven-dynamic-grid-stability-check-for-a-large-power-utility",
-  "supply-chain-retail/Food Distribution": "demand-forecasting-for-a-large-distributor-of-school-meals",
+  "retail/Food Distribution": "demand-forecasting-for-a-large-distributor-of-school-meals",
   "insurance/Auto Claims Fraud": "fake-proof-of-purchase-detection-for-a-large-auto-service-provider",
 };
 
@@ -45,7 +45,7 @@ type Look = Pick<Industry, "key" | "divider" | "bullets" | "artLabel" | "mark">;
 const LOOKS: Record<string, Look> = {
   manufacturing: { key: "mfg", divider: "signal", bullets: "results", mark: "better decisions.", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
   energy: { key: "energy", divider: "network", bullets: "capabilities", artLabel: "Diagram: many grid cases are screened and a few are set aside for an engineer to review." },
-  "supply-chain-retail": { key: "retail", divider: "histogram", bullets: "capabilities", artLabel: "Diagram: a demand forecast with its range, compared with last year's plan." },
+  retail: { key: "retail", divider: "histogram", bullets: "capabilities", mark: "reaches the shelf.", artLabel: "Diagram: a demand forecast with its range, compared with last year's plan." },
   finance: { key: "finance", divider: "steps", bullets: "capabilities", mark: "reaches the ledger.", artLabel: "Diagram: incoming documents are matched to the ledger and the one that disagrees goes to a person." },
   insurance: { key: "ins", divider: "halftone", bullets: "capabilities", mark: "reaches the claim file.", artLabel: "Diagram: documents in different formats are assembled into one checked file, then routed." },
   healthcare: { key: "health", divider: "contour", bullets: "results", mark: "reaches the care team.", artLabel: "Diagram: record system logs become a view of where clinical time goes." },

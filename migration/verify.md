@@ -8,7 +8,7 @@ Run by `scripts/verify.ts` against a local `next start`. **1 failures.**
 | The CSV holds the expected number of rows for each action | 5 | 0 |
 | /index.php addresses arrive in no more than two permanent hops | 4 | 0 |
 | Unknown addresses return 404 | 5 | 0 |
-| No rendered link, image or form points to soothsayeranalytics.com | 18922 | 0 |
+| No rendered link, image or form points to soothsayeranalytics.com | 19011 | 0 |
 | Each page has exactly one h1 | 146 | 0 |
 | Every new-tab link has rel="noopener noreferrer" | 1005 | 0 |
 | Each page's canonical address is on the production domain | 144 | 0 |

@@ -1,8 +1,8 @@
 /**
  * Copy for the six industry pages, from "Soothsayer Website Industry Pages" dated 24 November 2026.
  * Generated from that document so the wording matches it. Layout choices live in lib/industries.ts.
- * Healthcare, Finance and Insurance follow their later "Industry Page: Copy and Layout" documents (3 December 2026),
- * which add the sections in `extended`. The same layout is meant for all six; add `extended` as each one's copy arrives.
+ * Healthcare, Insurance and Retail follow their "Industry Page: Copy and Layout" documents of 4 December 2026,
+ * and Finance the one of 3 December. Those add the sections in `extended`; add it to the other two as their copy arrives.
  */
 
 export interface IndustryCopy {
@@ -25,7 +25,8 @@ export interface ExtendedCopy {
   functions: {
     heading: string; intro: string;
     segments: { name: string; uses: string[]; see: string }[];
-    center: { name: string; text: string; see: string };
+    /** With `see` the centre can be selected like a function; without it, it is only a label. */
+    center: { name: string; text?: string; see?: string };
   };
   systems: {
     heading: string; intro: string;
@@ -263,51 +264,51 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
     "secondary": "Bring us a problem and we check your data"
   },
   {
-    "slug": "supply-chain-retail",
-    "name": "Supply Chain & Retail",
+    "slug": "retail",
+    "name": "Retail",
     "sectors": {
       "items": [
         {
-          "name": "Retail and e-commerce",
-          "text": "We help retailers forecast demand by item and location, place inventory where it sells and set promotion depth before margin leaks away."
+          "name": "Grocery and convenience",
+          "text": "We help grocers and convenience and fuel retailers forecast fresh and fast-moving items by store, so waste falls and shelves stay full."
         },
         {
-          "name": "Wholesale and B2B distribution",
-          "text": "We help distributors see which customers are growing, which are slipping and what each one should be offered next."
+          "name": "Apparel, footwear and specialty",
+          "text": "We help fashion and specialty retailers commit seasonal buys earlier and set markdowns before margin leaks away."
         },
         {
-          "name": "Logistics and freight",
-          "text": "We help carriers, brokers and port operators price work, route it and plan around disruption as it happens."
+          "name": "Home, furniture and pet",
+          "text": "We help retailers with long-tail assortments place slow-moving stock where it sells and decide what ships from where."
         },
         {
-          "name": "Field service and last mile",
-          "text": "We help operators schedule crews and vehicles against the day as it unfolds, not the plan drawn the night before."
+          "name": "E-commerce and omnichannel",
+          "text": "We help retailers fulfill online orders from the right store or warehouse and show each customer what they are likely to buy next."
         }
       ],
-      "heading": "From the forecast to the front door",
-      "closing": "Our portfolio also covers grocery, apparel, pet, furniture, hospitality, and convenience and fuel retail."
+      "heading": "From the buy to the basket",
+      "closing": "Our portfolio also covers hospitality and food service."
     },
     "work": {
       "areas": [
         {
           "theme": "The forecast",
-          "heading": "Planning horizons have stretched while the signal has got noisier.",
-          "body": "Assortments grow, channels multiply and promotions overlap, so last year's shape explains less than it used to. Most teams still forecast at a level the business does not operate at, then disaggregate by rule. Forecasting item by item and location by location changes which inventory, labor and transport decisions are even possible.",
+          "heading": "Planning horizons have stretched while the signal has gotten noisier.",
+          "body": "Assortments grow, channels multiply and promotions overlap, so last year's shape explains less than it used to. Most teams still forecast at a level the business does not operate at, then split the result by rule. Forecasting item by item and store by store changes which inventory, labor and markdown decisions are even possible.",
           "points": [
-            "Demand forecasting by item, location and channel",
+            "Demand forecasting by item, store and channel",
             "New product and seasonal forecasting",
             "Promotional lift and cannibalization",
-            "Long-horizon planning and capacity commitment"
+            "Long-horizon buying and open-to-buy"
           ]
         },
         {
           "theme": "The inventory",
           "heading": "Stock in the wrong place costs as much as stock you do not have.",
-          "body": "Service level, working capital and markdown are one decision seen three ways. Networks hold inventory across stores, warehouses and third parties, and the allocation rules rarely keep up with where demand has moved. Deciding placement from forecast demand rather than from historic splits releases cash and lifts fill rates at the same time.",
+          "body": "Service level, working capital and markdown are one decision seen three ways. Retailers hold inventory across stores, distribution centers and e-commerce warehouses, and the allocation rules rarely keep up with where demand has moved. Deciding placement from forecast demand rather than from historic splits releases cash and lifts in-stock rates at the same time.",
           "points": [
             "Inventory optimization and safety stock",
-            "Allocation and replenishment across the network",
-            "Order fulfilment and sourcing decisions",
+            "Allocation and replenishment across stores and DCs",
+            "Order sourcing across stores and warehouses",
             "Markdown and clearance planning"
           ]
         },
@@ -320,31 +321,30 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
             "Churn, lapse and next-purchase prediction",
             "Promotion and coupon depth optimization",
             "Personalization and recommendation",
-            "Cross-sell and share of wallet"
+            "Product descriptions and content at catalog scale"
           ]
         },
         {
-          "theme": "The network",
-          "heading": "Moving goods has become the volatile part of the cost base.",
-          "body": "Freight rates, port congestion and crew availability change faster than the routing plans built around them. Most networks are designed once a year and run every day. Models that re-plan against current conditions cut transport cost and protect the delivery promise at the same time.",
+          "theme": "The store and the channel",
+          "heading": "Fulfillment has become a store decision.",
+          "body": "Online orders, store pickup, ship from store and returns all draw on the same stock and the same staff. Store networks and labor plans are set once a year and run every day against demand that moves every hour. Deciding where each order ships from, and staffing stores against forecast demand, protects the delivery promise and the margin together.",
           "points": [
-            "Transport and route optimization",
-            "Network design and warehouse assignment",
-            "Freight pricing and spot quoting",
-            "Disruption monitoring and risk to delivery",
+            "Ship from store and order routing",
+            "Store labor forecasting and scheduling",
+            "Returns prediction and routing",
             "Site selection and catchment analysis"
           ]
         },
         {
           "theme": "What you buy",
           "heading": "Sourcing has become a risk decision as much as a cost decision.",
-          "body": "Lead times move, suppliers concentrate and tariffs change the arithmetic mid-year. Buying teams negotiate hard on price while the real exposure sits in availability. Forecasting supplier price and lead time together shows which commitments to make early and which to keep open.",
+          "body": "Lead times move, vendors concentrate and tariffs change the arithmetic mid-season. Buying teams negotiate hard on price while the real exposure sits in availability. Forecasting vendor price and lead time together shows which commitments to make early and which to keep open.",
           "points": [
-            "Supplier price and lead time forecasting",
-            "Procurement timing and contract strategy",
-            "Supplier risk and concentration analysis",
+            "Vendor price and lead time forecasting",
+            "Buy timing and contract strategy",
+            "Vendor risk and concentration analysis",
             "Spend analytics and catalog cleanup",
-            "Part and product identification"
+            "Product matching across vendor catalogs"
           ]
         }
       ]
@@ -356,32 +356,329 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         "body": "Seasonal buys were committed months ahead on last year's shape, and corrections came too late to matter. Models forecast the full season by item and store. Buyers commit earlier with less hedging."
       },
       {
-        "sector": "Global Fulfilment",
-        "headline": "Stock and fulfilment optimized across a thousand stores.",
+        "sector": "Global Fulfillment",
+        "headline": "Stock and fulfillment optimized across a thousand stores.",
         "body": "Orders were sourced by fixed rules across four continents, so the same item shipped from the wrong place. Allocation now follows forecast demand and cost to serve."
       },
       {
         "sector": "Food Distribution",
         "headline": "Every menu item at every school, forecast twice as accurately.",
         "body": "Demand was planned at the depot, then split by rule across hundreds of sites. Forecasting each item at each location more than doubled accuracy and cut waste."
-      },
-      {
-        "sector": "Freight Brokerage",
-        "headline": "95% of spot requests priced at the optimum.",
-        "body": "Spot quotes were priced from experience and recent lanes, with no measure of how wrong a quote could be. Every quote now carries a price and an error band."
       }
     ],
     "cta": {
       "heading": "Tell us which forecast your team trusts the least.",
       "button": "Book a working session"
     },
-    "title": "AI for Supply Chain and Retail: Demand, Inventory, Logistics and Sourcing | Soothsayer Analytics",
-    "description": "AI for retailers, distributors and logistics operators. Demand forecasting, inventory placement, customer analytics, route and freight optimization and sourcing, built on the transaction data you already hold.",
-    "h1": "Every supply chain decision is a bet on demand. AI makes it a better bet.",
-    "subhead": "We help retailers, distributors and logistics operators forecast demand, place inventory and move goods on evidence rather than on last year's plan.",
-    "body": "Networks got longer and less predictable while customers got less patient. Lead times stretch, assortments grow and promotions overlap, so planners commit further ahead on thinner signal. Forecasting, inventory and pricing decisions are made in the thousands every week, by teams that cannot inspect them all. Models can carry that volume, and planners can spend their judgment on the exceptions and the trade-offs that actually move margin.",
+    "title": "AI for Retail: Demand, Inventory, Pricing and Customer | Soothsayer Analytics",
+    "description": "AI for grocers, fashion and specialty retailers and omnichannel brands. Demand forecasting by item and store, inventory placement, promotion and markdown, customer analytics and fulfillment, built on the transaction data you already hold.",
+    "h1": "Enterprise AI that reaches the shelf.",
+    "subhead": "We help retailers forecast demand, place inventory, price and promote, and serve customers on evidence rather than on last year's plan.",
+    "body": "Assortments grow, channels multiply and promotions overlap, while customers expect the item on the shelf or at the door the moment they want it. Forecasting, replenishment, pricing and markdown decisions are made in the thousands every week, by teams that cannot inspect them all. AI can carry that volume, and merchants and planners can spend their judgment on the exceptions and the trade-offs that actually move margin.",
     "primary": "See what we work on",
-    "secondary": "Bring us a problem and we check your data"
+    "secondary": "Bring us a problem and we check your data",
+    "extended": {
+      "eyebrow": "Retail",
+      "lead": "Every retail decision is a bet on demand. AI makes it a better bet.",
+      "results": [
+        {
+          "figure": "40%",
+          "text": "more accurate full-season forecasts by item and store for an apparel retailer"
+        },
+        {
+          "figure": "1,000+",
+          "text": "stores with stock and fulfillment optimized for a global retailer"
+        },
+        {
+          "figure": "2x",
+          "text": "more accurate forecasts for every menu item at every school for a food distributor"
+        }
+      ],
+      "production": {
+        "heading": "Built to reach production.",
+        "intro": "AI pilots in retail stall for the same three reasons. We built how we work around all three.",
+        "cards": [
+          {
+            "title": "Your data lives in many systems",
+            "text": "POS, e-commerce, merchandising, loyalty and warehouse systems each hold part of the picture. We connect to them where they are."
+          },
+          {
+            "title": "Real work is full of exceptions",
+            "text": "New items, promotions and stockouts break simple rules. Every forecast and order ends up named: accepted, adjusted with the reason, or with a planner."
+          },
+          {
+            "title": "Someone has to own it after go-live",
+            "text": "Seasons, assortments and customers change every year. We keep the models accurate, or hand them to your team, code and all."
+          }
+        ],
+        "bandStrong": "We do not start from a blank page.",
+        "band": "We build on components already running in production for other clients, so the first version runs on your data sooner and goes live with fewer surprises."
+      },
+      "functions": {
+        "heading": "AI across your operation.",
+        "intro": "Eight functions, and we build AI for each one. Select a function to see where AI goes to work.",
+        "segments": [
+          {
+            "name": "Merchandising and Assortment",
+            "uses": [
+              "New product and seasonal forecasting",
+              "Assortment and space decisions",
+              "Product content at catalog scale"
+            ],
+            "see": "The forecast"
+          },
+          {
+            "name": "Planning and Replenishment",
+            "uses": [
+              "Demand forecasting by item and store",
+              "Replenishment and allocation",
+              "Safety stock and inventory targets"
+            ],
+            "see": "The inventory"
+          },
+          {
+            "name": "Pricing and Promotions",
+            "uses": [
+              "Promotional lift and cannibalization",
+              "Coupon and price depth",
+              "Markdown and clearance"
+            ],
+            "see": "The customer"
+          },
+          {
+            "name": "Stores and Fulfillment",
+            "uses": [
+              "Ship from store and order sourcing",
+              "Store labor forecasting",
+              "Site selection"
+            ],
+            "see": "The store and the channel"
+          },
+          {
+            "name": "E-commerce and Customer",
+            "uses": [
+              "Segmentation and lifetime value",
+              "Churn and next purchase",
+              "Personalization and recommendation"
+            ],
+            "see": "The customer"
+          },
+          {
+            "name": "Sourcing and Vendors",
+            "uses": [
+              "Supplier price and lead time",
+              "Open-to-buy and buy timing",
+              "Vendor risk and concentration"
+            ],
+            "see": "What you buy"
+          },
+          {
+            "name": "Customer Service",
+            "uses": [
+              "Service assistants grounded in order data",
+              "Returns and refund checks",
+              "Complaint analysis"
+            ],
+            "see": "The customer"
+          },
+          {
+            "name": "Finance and Accounting",
+            "uses": [
+              "Vendor invoices into the ERP",
+              "Sales and card reconciliation",
+              "Close and reporting"
+            ],
+            "see": "Finance page"
+          }
+        ],
+        "center": {
+          "name": "AI expertise across every function"
+        }
+      },
+      "systems": {
+        "heading": "Works with the systems you already run.",
+        "intro": "If it holds data, we connect to it. AI works on your data where it already lives, and results go back into the tools your people use every day.",
+        "sources": {
+          "title": "Your systems",
+          "groups": [
+            {
+              "title": "Stores and channels",
+              "items": [
+                "POS and payments",
+                "E-commerce and marketplaces",
+                "Store operations and labor",
+                "Loyalty and CRM"
+              ]
+            },
+            {
+              "title": "Merchandising and supply",
+              "items": [
+                "Merchandising and ERP",
+                "Planning and replenishment",
+                "Warehouse and order management",
+                "Pricing and promotions",
+                "Vendor EDI"
+              ]
+            },
+            {
+              "title": "Documents and people",
+              "items": [
+                "Product data and images",
+                "Vendor documents and invoices",
+                "Customer emails, chats and reviews",
+                "Policies and store procedures"
+              ]
+            }
+          ]
+        },
+        "connect": {
+          "title": "Connect",
+          "groups": [
+            {
+              "title": "How data comes in",
+              "items": [
+                "APIs and web services",
+                "Database connectors",
+                "POS polling and EDI 852",
+                "File exports, EDI and secure transfer",
+                "Email and document intake"
+              ]
+            },
+            {
+              "title": "How it runs",
+              "items": [
+                "Batch, scheduled or real time",
+                "Read-only access to source systems",
+                "Human approval before anything is written back"
+              ]
+            }
+          ]
+        },
+        "cloud": {
+          "title": "Data and AI on your cloud",
+          "foundation": {
+            "title": "Data foundation",
+            "text": "Cleaned, linked and governed data. Azure, Microsoft Fabric, Databricks, Snowflake, AWS or Google Cloud."
+          },
+          "ai": {
+            "title": "AI across the operation",
+            "items": [
+              "Predict: demand, churn, returns",
+              "Optimize: stock, price, labor",
+              "See: shelves and products from images",
+              "Read: vendor documents and reviews",
+              "Act: agents that answer and route",
+              "Answer: with the source shown"
+            ]
+          }
+        },
+        "results": {
+          "title": "Where results land",
+          "groups": [
+            {
+              "title": "In your systems",
+              "items": [
+                "Orders and allocations in merchandising",
+                "Prices and offers in pricing tools",
+                "Order routing in order management",
+                "Vouchers in ERP"
+              ]
+            },
+            {
+              "title": "With your people",
+              "items": [
+                "Planner and buyer workbenches",
+                "Store manager dashboards",
+                "Alerts in Teams, email or mobile"
+              ]
+            }
+          ]
+        },
+        "securityStrong": "Security and governance across every layer.",
+        "security": "Single sign-on, role-based access and audit trails. Customer data handled under your privacy rules. Your data stays in your environment."
+      },
+      "directory": {
+        "heading": "If it holds data, we connect to it.",
+        "intro": "New or decades old, cloud or on premises. Names in brackets are earlier names of the same systems.",
+        "cards": [
+          {
+            "title": "POS and commerce",
+            "items": [
+              "Oracle Retail Xstore (MICROS), NCR Voyix (NCR), Toshiba, LS Retail",
+              "Shopify, Salesforce Commerce Cloud (Demandware), Adobe Commerce (Magento), SAP Commerce (Hybris), BigCommerce",
+              "Amazon and marketplace seller feeds"
+            ]
+          },
+          {
+            "title": "Merchandising and ERP",
+            "items": [
+              "Oracle Retail Merchandising (RMS), SAP S/4HANA for Retail (IS-Retail)",
+              "Blue Yonder (JDA) and JDA MMS on IBM i, Aptos, JESTA",
+              "Microsoft Dynamics 365 Commerce (Dynamics AX for Retail), NetSuite, Infor"
+            ]
+          },
+          {
+            "title": "Planning, pricing and replenishment",
+            "items": [
+              "Blue Yonder (JDA), RELEX, o9, Oracle Retail RDF, SAP F&R",
+              "Revionics, PROS, Oracle Retail Price Management",
+              "Spreadsheets and homegrown planning tools"
+            ]
+          },
+          {
+            "title": "Warehouse and order management",
+            "items": [
+              "Manhattan Active, Blue Yonder WMS, SAP EWM, Körber (HighJump)",
+              "IBM Sterling Order Management, Fluent Commerce"
+            ]
+          },
+          {
+            "title": "Customer, loyalty and service",
+            "items": [
+              "Salesforce Marketing and Service Cloud, Adobe Experience Cloud",
+              "Braze, Klaviyo, loyalty platforms",
+              "Zendesk, Gorgias, contact center platforms"
+            ]
+          },
+          {
+            "title": "Store operations and labor",
+            "items": [
+              "UKG (Kronos), Legion, Zebra Reflexis",
+              "Store task and audit apps"
+            ]
+          },
+          {
+            "title": "Product data and vendors",
+            "items": [
+              "Akeneo, Salsify, Syndigo, Stibo STEP",
+              "SPS Commerce, TrueCommerce",
+              "EDI 850, 856, 810 and 852",
+              "Nielsen and Circana (IRI) data"
+            ]
+          },
+          {
+            "title": "Documents",
+            "items": [
+              "SharePoint, OneDrive and network file shares",
+              "Hyland OnBase, OpenText, Documentum, DocuWare, Laserfiche",
+              "Email inboxes, scanned paper and PDFs"
+            ]
+          },
+          {
+            "title": "Data, cloud and reporting",
+            "items": [
+              "Microsoft Azure, Microsoft Fabric, AWS, Google Cloud",
+              "Databricks, Snowflake, SQL Server, Oracle Database, IBM Db2, Teradata",
+              "Power BI, Tableau, Qlik, Excel",
+              "Google BigQuery, Looker"
+            ]
+          }
+        ],
+        "after": "Not on the list? If it has an API, a database, a file export or an inbox, we can work with it.",
+        "small": "Product names are trademarks of their owners and are shown as examples of systems we connect to."
+      },
+      "storiesLink": "See all case studies"
+    }
   },
   {
     "slug": "finance",
@@ -980,7 +1277,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
       },
       "functions": {
         "heading": "AI across your operation.",
-        "intro": "Eight functions, one knowledge assistant at the center. Select a function to see where AI goes to work.",
+        "intro": "Eight functions, and we build AI for each one. Select a function to see where AI goes to work.",
         "segments": [
           {
             "name": "Claims",
@@ -1055,11 +1352,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
             "see": "Finance page"
           }
         ],
-        "center": {
-          "name": "Policy and claims assistant",
-          "text": "One answer from policy wording, claim status and entitlement, with the source shown.",
-          "see": "The conversation"
-        }
+        "center": { "name": "AI expertise across every function" }
       },
       "systems": {
         "heading": "Works with the systems you already run.",
@@ -1368,7 +1661,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
       },
       "functions": {
         "heading": "AI across your operation.",
-        "intro": "Eight functions, one knowledge assistant at the center. Select a function to see where AI goes to work.",
+        "intro": "Eight functions, and we build AI for each one. Select a function to see where AI goes to work.",
         "segments": [
           {
             "name": "Clinical Operations",
@@ -1443,11 +1736,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
             "see": "The record"
           }
         ],
-        "center": {
-          "name": "Policy and procedure assistant",
-          "text": "Answers from clinical policies, procedures and protocols for staff, with the source shown.",
-          "see": "The record"
-        }
+        "center": { "name": "AI expertise across every function" }
       },
       "systems": {
         "heading": "Works with the systems you already run.",

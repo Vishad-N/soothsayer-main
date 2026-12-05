@@ -11,7 +11,7 @@ export const MOVED: readonly (readonly [from: string, to: string])[] = [
   ["/bespoke-a-i-solutions", "/bespoke-ai"],
   ["/augent-guided-evolution-of-neural-transformation", "/augent"],
   ["/manufacturing-and-automotive", "/industries/manufacturing"],
-  ["/specialized-consulting-retail", "/industries/supply-chain-retail"],
+  ["/specialized-consulting-retail", "/industries/retail"],
   ["/insurance", "/industries/insurance"],
   ["/specialized-consulting-energy", "/industries/energy"],
   ["/specialized-consulting-utilities", "/industries/energy"],
