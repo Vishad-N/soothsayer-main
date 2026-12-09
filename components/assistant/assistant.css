@@ -1,0 +1,135 @@
+/* /multilingual-virtual-assistant. Every selector is limited to .p-assistant without adding specificity, apart
+   from the few that must outrank the shared content styles. The hero and the figures are shared with the other
+   redesigned pages (components/content/feature.css). The drawings are in lib/art/assistant.ts. */
+
+/* ---- hero drawing (dark stage) ---- */
+:where(.p-assistant) .va-card { fill: rgba(14,52,76,.88); stroke: rgba(170,222,239,.38); stroke-width: 1.2; }
+:where(.p-assistant) .va-card-out { fill: rgba(20,78,104,.92); stroke: rgba(139,227,242,.55); }
+:where(.p-assistant) .va-text { fill: rgba(170,222,239,.36); }
+:where(.p-assistant) .va-strong { fill: #E4FBFF; }
+:where(.p-assistant) .va-accent { fill: #35D0EA; }
+:where(.p-assistant) .va-wave { fill: rgba(170,222,239,.5); transform-box: fill-box; transform-origin: center; }
+:where(.p-assistant) .va-wave.va-lit { fill: #8BE3F2; }
+:where(.p-assistant) .va-dot { fill: rgba(170,222,239,.7); }
+:where(.p-assistant) .va-ring { fill: rgba(53,208,234,.14); stroke: #35D0EA; stroke-width: 1.2; }
+:where(.p-assistant) .va-tick { fill: none; stroke: #E4FBFF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-assistant) .va-orbit { fill: none; stroke: rgba(139,227,242,.34); stroke-width: 1.2; stroke-dasharray: 3 8; vector-effect: non-scaling-stroke; }
+:where(.p-assistant) .va-faint { stroke: rgba(139,227,242,.16); stroke-dasharray: none; }
+:where(.p-assistant) .va-bead { fill: #8BE3F2; }
+:where(.p-assistant) .va-wire { fill: none; stroke-linecap: round; }
+:where(.p-assistant) .va-loose { stroke: rgba(139,227,242,.55); stroke-width: 1.6; stroke-dasharray: 2 7; }
+:where(.p-assistant) .va-bed { stroke: rgba(53,208,234,.3); stroke-width: 2; }
+:where(.p-assistant) .va-run { stroke: #DDFAFF; stroke-width: 3; stroke-dasharray: 10 150; }
+:where(.p-assistant) .va-port { fill: #0A2A42; stroke: #8BE3F2; stroke-width: 1.4; }
+:where(.p-assistant) .va-halo { fill: none; stroke: rgba(139,227,242,.22); stroke-width: 1.2; }
+:where(.p-assistant) .va-sphere { fill: url(#va-orb); stroke: rgba(228,251,255,.5); stroke-width: 1.2; }
+:where(.p-assistant) .va-meridian { fill: none; stroke: rgba(228,251,255,.22); stroke-width: 1; }
+:where(.p-assistant) .va-pulse { fill: #E4FBFF; transform-box: fill-box; transform-origin: center; }
+
+:where(.p-assistant) .va-stage.on .va-loose { animation: va-march 1.4s linear infinite; }
+:where(.p-assistant) .va-stage.on .va-run { animation: va-flow 2.4s linear calc(var(--n) * .5s) infinite; }
+:where(.p-assistant) .va-stage.on .va-drift { animation: va-bob 4.2s ease-in-out calc(var(--n) * -1.4s) infinite alternate; }
+:where(.p-assistant) .va-stage.on .va-spin { animation: va-turn 40s linear infinite; }
+:where(.p-assistant) .va-stage.on :is(.va-wave,.va-pulse) { animation: va-beat 1.6s ease-in-out calc(var(--n) * -.23s) infinite alternate; }
+:where(.p-assistant) .va-stage.on .va-dot { animation: va-blink 1s ease-in-out calc(var(--n) * .18s) infinite alternate; }
+:where(.p-assistant) .va-stage.on .va-tick { stroke-dasharray: 1; animation: va-tick .5s ease-out calc(.8s + var(--n) * .25s) both; }
+@keyframes va-march { to { stroke-dashoffset: -18; } }
+@keyframes va-flow { from { stroke-dashoffset: 160; } to { stroke-dashoffset: 0; } }
+@keyframes va-bob { from { translate: 0 -4px; } to { translate: 0 4px; } }
+@keyframes va-turn { to { rotate: 360deg; } }
+@keyframes va-beat { from { scale: 1 .35; } to { scale: 1 1; } }
+@keyframes va-blink { from { opacity: .25; } to { opacity: 1; } }
+@keyframes va-tick { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* ---- header drawings ---- */
+:where(.p-assistant) .va-head { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,420px); gap: 8px clamp(24px,4vw,64px); align-items: center; margin-bottom: clamp(26px,3vw,44px); }
+:where(.p-assistant) .va-head h2 { margin: 0; max-width: none; font-size: clamp(30px,3.4vw,48px); line-height: 1.1; }
+:where(.p-assistant) .va-head-art svg { display: block; width: 100%; height: auto; max-height: 230px; overflow: visible; }
+/* languages (light) */
+:where(.p-assistant) .vg-sphere { fill: #fff; stroke: #007E9C; stroke-width: 1.6; }
+:where(.p-assistant) .vg-line { fill: none; stroke: rgba(0,126,156,.4); stroke-width: 1.1; }
+:where(.p-assistant) .vg-line ellipse, :where(.p-assistant) .vg-line path { fill: none; }
+:where(.p-assistant) .vg-pin { fill: #007E9C; }
+:where(.p-assistant) .vg-orbit { fill: none; stroke: rgba(0,126,156,.3); stroke-width: 1.1; stroke-dasharray: 3 7; }
+:where(.p-assistant) .vg-link { stroke: rgba(0,126,156,.3); stroke-width: 1.2; stroke-dasharray: 2 5; }
+:where(.p-assistant) .vg-card { fill: #fff; stroke: rgba(0,126,156,.5); stroke-width: 1.3; filter: drop-shadow(0 8px 12px rgba(15,49,71,.12)); }
+:where(.p-assistant) .vg-text { fill: rgba(15,49,71,.22); }
+:where(.p-assistant) .vg-wave { fill: #007E9C; transform-box: fill-box; transform-origin: center; }
+:where(.p-assistant) .vg-dot { fill: #007E9C; }
+/* places (dark) */
+:where(.p-assistant) .vp-orbit { fill: none; stroke: rgba(139,227,242,.26); stroke-width: 1.1; stroke-dasharray: 3 7; }
+:where(.p-assistant) .vp-bed { stroke: rgba(53,208,234,.28); stroke-width: 1.6; }
+:where(.p-assistant) .vp-run { stroke: #DDFAFF; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: .12 1.23; }
+:where(.p-assistant) .vp-hub { fill: #35D0EA; stroke: rgba(228,251,255,.7); stroke-width: 1.4; }
+:where(.p-assistant) .vp-pulse { fill: #03121D; transform-box: fill-box; transform-origin: center; }
+:where(.p-assistant) .vp-tile { fill: rgba(14,52,76,.92); stroke: rgba(139,227,242,.5); stroke-width: 1.3; }
+:where(.p-assistant) .vp-mark { fill: #8BE3F2; }
+:where(.p-assistant) .va-stage.on .vp-run { animation: va-flow2 2.8s linear calc(var(--n) * .4s) infinite; }
+:where(.p-assistant) .va-stage.on :is(.vg-wave,.vp-pulse) { animation: va-beat 1.4s ease-in-out calc(var(--n) * -.2s) infinite alternate; }
+:where(.p-assistant) .va-stage.on .vg-dot { animation: va-blink 1s ease-in-out calc(var(--n) * .18s) infinite alternate; }
+@keyframes va-flow2 { from { stroke-dashoffset: 1.35; } to { stroke-dashoffset: 0; } }
+
+/* ---------- intro: the rest of the opening beside its video ---------- */
+:where(.p-assistant) .va-intro { padding-block: clamp(48px,5vw,84px); }
+:where(.p-assistant) .va-intro .wrap { display: grid; grid-template-columns: minmax(0,6fr) minmax(0,6fr); gap: 32px clamp(32px,5vw,72px); align-items: center; }
+:where(.p-assistant) .va-rest { margin: 0; padding-left: clamp(18px,2vw,28px); border-left: 4px solid #007E9C; font-size: clamp(18px,1.55vw,22px); line-height: 1.65; color: var(--ink); }
+:where(.p-assistant) .va-video .vid { margin: 0; }
+:where(.p-assistant) .va-video .vid-screen { border-radius: 20px; box-shadow: 0 1px 2px rgba(15,49,71,.08), 0 34px 60px -34px rgba(15,49,71,.6); }
+
+/* ---------- capabilities: ten cards, the first and last wider ---------- */
+:where(.p-assistant) .va-caps { padding-block: clamp(52px,5.5vw,88px); }
+:where(.p-assistant) .va-cap-grid, :where(.p-assistant) .va-app-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(14px,1.6vw,22px); }
+:where(.p-assistant) .va-cap-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+:where(.p-assistant) .va-cap-grid li:is(:first-child,:last-child) { grid-column: span 2; }
+:where(.p-assistant) .va-cap-grid li { position: relative; padding: clamp(22px,2vw,28px); border-radius: 20px; background: #fff; border: 1px solid rgba(15,49,71,.09); box-shadow: 0 1px 2px rgba(15,49,71,.05), 0 24px 44px -34px rgba(15,49,71,.5); transition: transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease; }
+:where(.p-assistant) .va-cap-grid li:is(:first-child,:last-child) { background: linear-gradient(150deg, #fff 55%, #E3F3F8); }
+:where(.p-assistant) .va-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 18px; border-radius: 16px; background: #E6F4F8; }
+:where(.p-assistant) .va-icon svg { width: 40px; height: 40px; overflow: visible; }
+:where(.p-assistant) .vi-s { fill: none; stroke: #0F3147; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+:where(.p-assistant) .vi-a { stroke: #007E9C; }
+:where(.p-assistant) .vi-f { fill: #007E9C; }
+:where(.p-content.p-assistant) .va-cap-grid h3, :where(.p-content.p-assistant) .va-app-grid h3 { margin: 0 0 8px; font-size: clamp(17px,1.35vw,20px); line-height: 1.3; }
+:where(.p-content.p-assistant) .va-cap-grid h3 { color: var(--ink); }
+:where(.p-content.p-assistant) .va-cap-grid p { margin: 0; font-size: 15.5px; line-height: 1.62; color: #3F5967; }
+
+/* ---------- applications: seven glass cards on the dark surface, three then four ---------- */
+:where(.p-assistant) .va-apps { padding-block: clamp(52px,5.5vw,88px); }
+:where(.p-assistant) .va-app-grid { grid-template-columns: repeat(12,minmax(0,1fr)); }
+:where(.p-assistant) .va-app-grid li { grid-column: span 3; padding: clamp(22px,2vw,28px); border-radius: 20px; border: 1px solid rgba(170,222,239,.16); background: linear-gradient(165deg, rgba(31,104,134,.28), rgba(9,40,60,.34)); transition: transform .3s cubic-bezier(.23,1,.32,1), border-color .3s ease; }
+:where(.p-assistant) .va-app-grid li:nth-child(-n+3) { grid-column: span 4; }
+:where(.p-assistant) .va-apps .va-icon { background: rgba(139,227,242,.12); }
+:where(.p-assistant) .va-apps .vi-s { stroke: #E4FBFF; }
+:where(.p-assistant) .va-apps .vi-a { stroke: #35D0EA; }
+:where(.p-assistant) .va-apps .vi-f { fill: #35D0EA; }
+:where(.p-content.p-assistant) .va-app-grid h3 { color: #fff; }
+:where(.p-content.p-assistant) .va-app-grid p { margin: 0; font-size: 15.5px; line-height: 1.62; color: #CFE2EC; }
+:where(.p-content.p-assistant) .va-apps h2 { color: #fff; }
+
+/* entrances wait until the grid is seen */
+:where(.p-assistant) .va-watch[data-watched]:not(.on) li { opacity: 0; translate: 0 18px; }
+:where(.p-assistant) .va-watch[data-watched] li { transition: opacity .6s ease calc(var(--i) * 70ms), translate .7s cubic-bezier(.23,1,.32,1) calc(var(--i) * 70ms), transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease, border-color .3s ease; }
+@media (hover:hover) and (pointer:fine) {
+  :where(.p-assistant) .va-cap-grid li:hover { transform: translateY(-5px); box-shadow: 0 1px 2px rgba(15,49,71,.05), 0 34px 54px -32px rgba(15,49,71,.6); }
+  :where(.p-assistant) .va-app-grid li:hover { transform: translateY(-5px); border-color: rgba(139,227,242,.45); }
+}
+@media (prefers-reduced-motion:reduce) {
+  :where(.p-assistant) .va-stage * { animation: none !important; }
+  :where(.p-assistant) .va-watch[data-watched]:not(.on) li { opacity: 1; translate: none; }
+  :where(.p-assistant) .va-watch[data-watched] li { transition: none; }
+}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:1100px) {
+  :where(.p-assistant) .va-cap-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  :where(.p-assistant) .va-app-grid li, :where(.p-assistant) .va-app-grid li:nth-child(-n+3) { grid-column: span 6; }
+  :where(.p-assistant) .va-app-grid li:last-child { grid-column: span 12; }
+}
+@media (max-width:900px) {
+  :where(.p-assistant) .va-intro .wrap, :where(.p-assistant) .va-head { grid-template-columns: minmax(0,1fr); }
+  :where(.p-assistant) .va-head-art { max-width: 380px; }
+}
+@media (max-width:640px) {
+  :where(.p-assistant) .va-cap-grid { grid-template-columns: minmax(0,1fr); }
+  :where(.p-assistant) .va-cap-grid li:is(:first-child,:last-child) { grid-column: auto; }
+  :where(.p-assistant) .va-app-grid li, :where(.p-assistant) .va-app-grid li:nth-child(-n+3), :where(.p-assistant) .va-app-grid li:last-child { grid-column: span 12; }
+}

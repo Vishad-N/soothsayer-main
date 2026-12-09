@@ -15,7 +15,9 @@ import { EnquiryAside } from "@/components/predictive/EnquiryAside";
 import { Examples } from "@/components/predictive/Examples";
 import { OutcomeBoard } from "@/components/predictive/OutcomeBoard";
 import { StrategySections, readStrategy } from "@/components/strategy/StrategySections";
+import { AssistantSections, readAssistant } from "@/components/assistant/AssistantSections";
 import { Button } from "@/components/ui/Button";
+import { ASSISTANT_ART } from "@/lib/art/assistant";
 import { CONSULTING_ART } from "@/lib/art/consulting";
 import { GEN_AI_ART } from "@/lib/art/gen-ai";
 import { BLUEPRINT_ART } from "@/lib/art/strategy";
@@ -30,6 +32,7 @@ import "@/components/content/feature.css";
 import "@/components/consulting/consulting.css";
 import "@/components/gen-ai/gen-ai.css";
 import "@/components/strategy/strategy.css";
+import "@/components/assistant/assistant.css";
 
 interface Props { params: Promise<{ page: string }> }
 
@@ -81,11 +84,12 @@ export default async function ContentPage({ params }: Props) {
   const genai = path === "/gen-ai-for-business-transformation" ? readGenAi(doc) : null;
   const strategy = path === "/strategy-blueprint" ? readStrategy(doc) : null;
   const consulting = path === "/data-science-consulting" ? readConsulting(doc) : null;
-  const feature = genai ?? strategy ?? consulting;
-  const featureArt = genai ? GEN_AI_ART : strategy ? BLUEPRINT_ART : CONSULTING_ART;
+  const assistant = path === "/multilingual-virtual-assistant" ? readAssistant(doc) : null;
+  const feature = genai ?? strategy ?? consulting ?? assistant;
+  const featureArt = genai ? GEN_AI_ART : strategy ? BLUEPRINT_ART : assistant ? ASSISTANT_ART : CONSULTING_ART;
 
   return (
-    <div className={`p-content${legal ? " p-legal" : ""}${predictive ? " p-predictive" : ""}${feature ? " p-feature" : ""}${genai ? " p-genai" : ""}${strategy ? " p-strategy" : ""}${consulting ? " p-consult" : ""}`}>
+    <div className={`p-content${legal ? " p-legal" : ""}${predictive ? " p-predictive" : ""}${feature ? " p-feature" : ""}${genai ? " p-genai" : ""}${strategy ? " p-strategy" : ""}${consulting ? " p-consult" : ""}${assistant ? " p-assistant" : ""}`}>
       <PageHero title={title} seed={seed} lede={feature ? feature.lede : lede}
         crumbs={[{ label: "Home", href: "/" }, ...(parent ? [parent] : []), { label: title }]}
         art={predictive ? <OutcomeBoard /> : feature ? <OnScreen className={genai ? "feature-stage ga-stage" : "feature-stage"} markup={featureArt} /> : capability && <CapabilityArt id={capability.id} />}>
@@ -94,7 +98,7 @@ export default async function ContentPage({ params }: Props) {
 
       <Divider kind={legal ? "ruler" : "signal"} from="deep" to="white" />
 
-      {genai ? <GenAiSections data={genai} /> : strategy ? <StrategySections data={strategy} /> : consulting ? <ConsultingSections data={consulting} /> : legal ? (
+      {assistant ? <AssistantSections data={assistant} /> : genai ? <GenAiSections data={genai} /> : strategy ? <StrategySections data={strategy} /> : consulting ? <ConsultingSections data={consulting} /> : legal ? (
         <section className="s s-white">
           <div className="wrap">
             {doc.sections.map((s) => (s.type === "text" ? <RichText key={s.blocks[0]?._key} blocks={s.blocks} className="pc-read" /> : null))}

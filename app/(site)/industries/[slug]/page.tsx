@@ -12,6 +12,7 @@ import { Systems } from "@/components/industry/Systems";
 import { ArrowIcon } from "@/components/ui/ArrowIcon";
 import { FINANCE_ART } from "@/lib/art/industry-finance";
 import { INSURANCE_ART } from "@/lib/art/industry-insurance";
+import { MFG_ART } from "@/lib/art/industry-mfg";
 import { RETAIL_ART } from "@/lib/art/industry-retail";
 import { HEALTH_ART, iconMarkup, type ExtendedArt } from "@/lib/art/industry-health";
 import { StoryCarousel } from "@/components/industry/StoryCarousel";
@@ -28,7 +29,7 @@ import "./industry.css";
 import "./extended.css";
 
 /* each industry with `extended` copy needs its own drawings here */
-const EXTENDED_ART: Record<string, ExtendedArt> = { healthcare: HEALTH_ART, finance: FINANCE_ART, insurance: INSURANCE_ART, retail: RETAIL_ART };
+const EXTENDED_ART: Record<string, ExtendedArt> = { healthcare: HEALTH_ART, finance: FINANCE_ART, insurance: INSURANCE_ART, retail: RETAIL_ART, manufacturing: MFG_ART };
 
 interface Props { params: Promise<{ slug: string }> }
 
@@ -69,6 +70,8 @@ export default async function IndustryPage({ params }: Props) {
   /* the longer layout from the later copy document; industries without it keep the shorter page */
   const x = industry.extended;
   const drawings = EXTENDED_ART[industry.slug];
+  /* the 8 December documents run Production after the systems and carry no directory of product names */
+  const late = !!x && !x.directory;
   const wheel: WheelItem[] = x ? [
     ...x.functions.segments.map((s, i) => ({ ...s, icon: iconMarkup(drawings.segmentIcons[i]), /* a function covered on another industry page links there */
       href: s.see === "Finance page" ? "/industries/finance" : `#${anchor(s.see)}` })),
@@ -118,7 +121,7 @@ export default async function IndustryPage({ params }: Props) {
 
       <Divider kind="signal" from="deep" to="white" />
 
-      {x && <><Production copy={x.production} art={drawings} /><Divider kind="signal" from="white" to="mist" /></>}
+      {x && !late && <><Production copy={x.production} art={drawings} /><Divider kind="signal" from="white" to="mist" /></>}
 
       <section className={x ? "s s-mist sectors" : "s s-white sectors"} id="sectors">
         <div className="wrap">
@@ -182,7 +185,13 @@ export default async function IndustryPage({ params }: Props) {
       {x ? (
         <>
           <Systems copy={x.systems} directory={x.directory} art={drawings} />
-          <Divider kind="signal" from="mist" to="ink" />
+          {late ? (
+            <>
+              <Divider kind="signal" from="mist" to="white" />
+              <Production copy={x.production} art={drawings} />
+              <Divider kind="signal" from="white" to="ink" />
+            </>
+          ) : <Divider kind="signal" from="mist" to="ink" />}
         </>
       ) : <Divider kind="signal" from="mist" to="ink" />}
 

@@ -126,6 +126,10 @@ const PATHS = {
   recover: "M4 12a8 8 0 1 1 3 6.200 M4 20v-5h5 M12 8v8 M14.500 9.500c-3-2-6 2 0 2.500s2 4.500-2.500 2.500",
   tag: "M3 12V4h8l10 10-8 8z M7.500 8.500h.01",
   cart: "M3 4h3l3 11h10l2-8H7 M10 20h.01 M18 20h.01",
+  gear: "M12 5.500a6.500 6.500 0 1 0 .1 0 M12 9.500a2.500 2.500 0 1 0 .1 0 M12 2.500v3 M12 18.500v3 M2.500 12h3 M18.500 12h3 M5.300 5.300l2.100 2.100 M16.600 16.600l2.100 2.100 M18.700 5.300l-2.100 2.100 M7.400 16.600l-2.100 2.100",
+  flask: "M9 3h6 M10 3v6L4.500 19a1.500 1.500 0 0 0 1.300 2h12.400a1.500 1.500 0 0 0 1.300-2L14 9V3 M7.500 15h9",
+  wrench: "M14.700 6.300a1 1 0 0 0 0 1.400l1.600 1.600a1 1 0 0 0 1.400 0l3.770-3.770a6 6 0 0 1-7.940 7.940l-6.910 6.910a2.120 2.120 0 0 1-3-3l6.910-6.910a6 6 0 0 1 7.940-7.940z",
+  drafting: "M4 20L13 4l3 1.700L7 21.700z M13.500 4.500l3 1.700 M10 14l2.500 1.400 M18 14h3 M18 18h3",
   store: "M4 10l2-6h12l2 6 M4 10h16 M5 10v10h14V10 M10 20v-6h4v6",
 } as const;
 
@@ -141,6 +145,7 @@ export interface ExtendedArt {
   band: string;
   results: readonly string[];
   segmentIcons: readonly IconName[];
+  /** Empty where the page has no directory. */
   directoryIcons: readonly IconName[];
   /** Predict, Optimize, See, Read, Act, Answer. */
   aiIcons: readonly IconName[];

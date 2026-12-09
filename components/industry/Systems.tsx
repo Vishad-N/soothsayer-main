@@ -29,7 +29,7 @@ const Link = () => (
 const Bracketed = ({ text }: { text: string }) => <>{text.split(/(\([^)]*\))/).map((part, i) => (i % 2 ? <span key={i} className="sy-was">{part}</span> : part))}</>;
 
 /** The systems diagram, left to right, and under it the directory of what we connect to. */
-export function Systems({ copy, directory, art }: { copy: ExtendedCopy["systems"]; directory: ExtendedCopy["directory"]; art: ExtendedArt }) {
+export function Systems({ copy, directory, art }: { copy: ExtendedCopy["systems"]; directory?: ExtendedCopy["directory"]; art: ExtendedArt }) {
   const { cloud } = copy;
   return (
     <section className="s s-mist sy" id="systems">
@@ -62,7 +62,7 @@ export function Systems({ copy, directory, art }: { copy: ExtendedCopy["systems"
         </div>
         <p className="sy-security"><Icon name="lock" /><span><strong>{copy.securityStrong}</strong> {copy.security}</span></p>
 
-        <div className="sy-dir">
+        {directory && <div className="sy-dir">
           <h3>{directory.heading}</h3>
           <p>{directory.intro}</p>
           <ul className="sy-cards">
@@ -75,7 +75,7 @@ export function Systems({ copy, directory, art }: { copy: ExtendedCopy["systems"
           </ul>
           <p className="sy-after">{directory.after}</p>
           <p className="sy-small">{directory.small}</p>
-        </div>
+        </div>}
       </div>
     </section>
   );

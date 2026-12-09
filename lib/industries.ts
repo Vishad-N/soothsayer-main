@@ -40,7 +40,7 @@ const MANUFACTURING_STUDIES = [
 type Look = Pick<Industry, "key" | "bullets" | "artLabel" | "mark">;
 
 const LOOKS: Record<string, Look> = {
-  manufacturing: { key: "mfg", bullets: "results", mark: "better decisions.", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
+  manufacturing: { key: "mfg", bullets: "results", mark: "reaches the plant floor.", artLabel: "Diagram: a process reading is forecast to cross its limit, giving warning ahead of time." },
   energy: { key: "energy", bullets: "capabilities", artLabel: "Diagram: many grid cases are screened and a few are set aside for an engineer to review." },
   retail: { key: "retail", bullets: "capabilities", mark: "reaches the shelf.", artLabel: "Diagram: a demand forecast with its range, compared with last year's plan." },
   finance: { key: "finance", bullets: "capabilities", mark: "reaches the ledger.", artLabel: "Diagram: incoming documents are matched to the ledger and the one that disagrees goes to a person." },

@@ -1,8 +1,8 @@
 /**
  * Copy for the six industry pages, from "Soothsayer Website Industry Pages" dated 24 November 2026.
  * Generated from that document so the wording matches it. Layout choices live in lib/industries.ts.
- * Healthcare, Insurance and Retail follow their "Industry Page: Copy and Layout" documents of 4 December 2026,
- * and Finance the one of 3 December. Those add the sections in `extended`; add it to the other two as their copy arrives.
+ * Healthcare and Insurance follow their "Industry Page: Copy and Layout" documents of 4 December 2026,
+ * and Finance the one of 3 December. Manufacturing and Retail follow their documents of 8 December. Those add the sections in `extended`; add it to the other two as their copy arrives.
  */
 
 export interface IndustryCopy {
@@ -36,7 +36,8 @@ export interface ExtendedCopy {
     results: { title: string; groups: Titled[] };
     securityStrong: string; security: string;
   };
-  directory: { heading: string; intro: string; cards: Titled[]; after: string; small: string };
+  /** The 8 December documents drop the directory of named products; their pages also run the sections in the document order. */
+  directory?: { heading: string; intro: string; cards: Titled[]; after: string; small: string };
   storiesLink: string;
 }
 
@@ -64,7 +65,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         }
       ],
       "heading": "Proven across the manufacturing landscape",
-      "lead": "Continuous plants and discrete lines fail in different ways. The data is also different. These four are the sectors where we have built and delivered.",
+      "lead": "Continuous plants and discrete lines fail in different ways, and their data is different too. These four are the sectors where we have built and delivered.",
       "closing": "Our portfolio also includes chemicals, paper, consumer appliances, cable and ductile iron pipe."
     },
     "work": {
@@ -72,12 +73,13 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         {
           "theme": "The process",
           "heading": "Keep the plant inside its limits.",
-          "body": "In a continuous plant the instrument shows the problem too late. By then it has cost yield, quality or compliance. We forecast the deviation some hours ahead. The alert goes into the system the plant already runs.",
+          "body": "In a continuous plant the instrument shows the problem too late. By then it has cost yield, quality or compliance. We forecast the deviation hours ahead, and the alert goes into the system the plant already runs.",
           "points": [
             "Forty models give two olefin plants one to four hours of warning",
             "Operators read steel chemistry live and do not wait for the lab",
             "A reactor makes less waste gas and holds product quality",
-            "We traced emission exceedances to the settings that cause them"
+            "We traced emission exceedances to the settings that cause them",
+            "Furnace and quench tower efficiency analyzed for a Fortune 500 chemicals company"
           ]
         },
         {
@@ -95,7 +97,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         {
           "theme": "The product",
           "heading": "Catch the defect, then name its cause.",
-          "body": "On a discrete line, detection alone removes bad parts at the end. If the system names the cause, engineers can correct the process upstream. We build both. The system holds line speed and a low false alarm rate.",
+          "body": "On a discrete line, detection alone removes bad parts at the end. If the system names the cause, engineers can correct the process upstream. We build both, and the system holds line speed with a low false alarm rate.",
           "points": [
             "We predict final pipe straightness 40 minutes before the sensor reads it",
             "Cameras classify wiring connections pass or fail above 95% accuracy",
@@ -106,7 +108,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         {
           "theme": "The equipment",
           "heading": "Watch the asset, and have the part ready.",
-          "body": "Equipment fails on its own schedule. An unplanned trip costs far more than the repair. We forecast the conditions that damage an asset, and we make the spare easy to find when somebody needs it.",
+          "body": "Equipment fails on its own schedule, and an unplanned trip costs far more than the repair. We forecast the conditions that damage an asset, and we make the spare easy to find when somebody needs it.",
           "points": [
             "A compressor drum level is forecast before it reaches an unsafe limit",
             "Line losses were traced across availability, performance and quality",
@@ -116,7 +118,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         {
           "theme": "The design",
           "heading": "Decide the design before you build it.",
-          "body": "A simulation run takes hours. It does not tell you why the result moved. We build models that predict the result, and that show which design features drive it. Test rigs get the same treatment.",
+          "body": "A simulation run takes hours, and it does not tell you why the result moved. We build models that predict the result and show which design features drive it. Test rigs get the same treatment.",
           "points": [
             "An automaker now runs one in ten of its design simulations",
             "We predict driver thermal comfort above 80% accuracy",
@@ -126,7 +128,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         {
           "theme": "What the plant knows",
           "heading": "Make the written record answerable.",
-          "body": "Procedures, policies and engineering knowledge sit in documents. Nobody has time to read them. We make the documents answerable, and each answer shows the source passage.",
+          "body": "Procedures, policies and engineering knowledge sit in documents nobody has time to read. We make the documents answerable, and each answer shows the source passage.",
           "points": [
             "Non-specialists can now query a library of quality procedures",
             "An assistant answers from internal policies and product knowledge",
@@ -143,11 +145,234 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
     },
     "title": "AI for Manufacturing: Process, Quality and Procurement | Soothsayer Analytics",
     "description": "AI for process and discrete manufacturers, from petrochemicals, steel and aluminum to automotive and medical devices. Process monitoring, inspection, procurement and engineering, built on the data your plants already record.",
-    "h1": "The next leap in manufacturing productivity will come from better decisions.",
+    "h1": "Enterprise AI that reaches the plant floor.",
     "subhead": "We help manufacturers turn the data they already have into measurable gains in yield, quality, cost and uptime.",
     "body": "Manufacturers are being asked to do more with less: tighter margins, volatile supply chains, rising energy costs, stricter emission limits and a shrinking pool of experienced people. Plants have spent decades digitizing, yet most of that data still goes unused while critical decisions rest on instinct. The manufacturers that pull ahead will be the ones that turn what they already know into faster, better decisions across the entire operation.",
     "primary": "See what we work on",
-    "secondary": "Bring us a problem and we check your data"
+    "secondary": "Bring us a problem and we check your data",
+    "extended": {
+      "eyebrow": "Manufacturing",
+      "lead": "The next leap in manufacturing productivity will come from better decisions.",
+      "results": [
+        {
+          "figure": "1 to 4 hours",
+          "text": "of warning before process deviations, from 40 models at two olefin plants"
+        },
+        {
+          "figure": "~$13M",
+          "text": "saved per plant on coal purchasing, compared with manual ordering, at an aluminum and copper producer"
+        },
+        {
+          "figure": "9 in 10",
+          "text": "flagged duplicates confirmed by reviewers across 1.7 million materials at a global chemicals manufacturer"
+        }
+      ],
+      "production": {
+        "heading": "Built to reach production.",
+        "intro": "AI pilots in manufacturing stall for the same three reasons. We built how we work around all three.",
+        "cards": [
+          {
+            "title": "Your data lives in many systems",
+            "text": "We connect to the DCS, historian, LIMS, MES, ERP and shared drives from day one and build on the data where it already lives."
+          },
+          {
+            "title": "Real work is full of exceptions",
+            "text": "Every alert, part and purchase ends up somewhere named: done, waiting, or with a person and the reason."
+          },
+          {
+            "title": "Someone has to own it after go-live",
+            "text": "We run it, tune it and keep it accurate as the plant changes. Or we hand it to your team, code and all."
+          }
+        ],
+        "bandStrong": "We do not start from a blank page.",
+        "band": "We build on components already running in production for other clients, so the first version runs on your data sooner and goes live with fewer surprises."
+      },
+      "functions": {
+        "heading": "AI across your operation.",
+        "intro": "Eight functions, and we build AI for each one. Select a function to see where AI goes to work.",
+        "segments": [
+          {
+            "name": "Engineering and R&D",
+            "uses": [
+              "Simulation surrogate models",
+              "Crack measurement on test rigs",
+              "Engineering knowledge search"
+            ],
+            "see": "The design"
+          },
+          {
+            "name": "Production and Process",
+            "uses": [
+              "Early warning on process deviations",
+              "Furnace, quench tower and column performance",
+              "Emissions control"
+            ],
+            "see": "The process"
+          },
+          {
+            "name": "Quality",
+            "uses": [
+              "Inline camera inspection",
+              "Defect cause analysis",
+              "Quality predicted before the sensor reads it"
+            ],
+            "see": "The product"
+          },
+          {
+            "name": "Maintenance and Reliability",
+            "uses": [
+              "Forecasting damaging conditions",
+              "Line loss analysis",
+              "Spare parts that are easy to find"
+            ],
+            "see": "The equipment"
+          },
+          {
+            "name": "Procurement and Sourcing",
+            "uses": [
+              "Price and consumption forecasting",
+              "Duplicate materials cleanup",
+              "Raw material blending"
+            ],
+            "see": "What you buy"
+          },
+          {
+            "name": "Supply Chain Planning",
+            "uses": [
+              "Demand forecasting",
+              "Inventory targets",
+              "Supplier delay warnings"
+            ],
+            "see": "What you buy"
+          },
+          {
+            "name": "Sales and Customer Service",
+            "uses": [
+              "Customer orders into the ERP",
+              "Quotes from RFQs and drawings",
+              "Customer inquiry replies"
+            ],
+            "see": "Finance page"
+          },
+          {
+            "name": "Finance and Accounting",
+            "uses": [
+              "Supplier invoices into the ERP",
+              "Cash application",
+              "Close and reporting"
+            ],
+            "see": "Finance page"
+          }
+        ],
+        "center": {
+          "name": "AI expertise across every function"
+        }
+      },
+      "systems": {
+        "heading": "Works with the systems you already run.",
+        "intro": "AI works on your data where it already lives, and results go back into the tools your people use every day.",
+        "sources": {
+          "title": "Your systems",
+          "groups": [
+            {
+              "title": "Plant floor",
+              "items": [
+                "Sensors, PLCs and SCADA",
+                "DCS and historian",
+                "Process models and advanced control",
+                "MES and LIMS"
+              ]
+            },
+            {
+              "title": "Enterprise",
+              "items": [
+                "ERP and MRP",
+                "PLM and engineering",
+                "QMS",
+                "CMMS and EAM",
+                "Planning and procurement"
+              ]
+            },
+            {
+              "title": "Documents and people",
+              "items": [
+                "Drawings and specifications",
+                "SOPs, manuals and work instructions",
+                "Emails, PDFs and scans",
+                "Images and video"
+              ]
+            }
+          ]
+        },
+        "connect": {
+          "title": "Connect",
+          "groups": [
+            {
+              "title": "How data comes in",
+              "items": [
+                "APIs and web services",
+                "Database connectors",
+                "OPC UA and MQTT",
+                "File exports",
+                "EDI and secure transfer",
+                "Email and document intake"
+              ]
+            },
+            {
+              "title": "How it runs",
+              "items": [
+                "Batch, scheduled or real time",
+                "Read-only access to source systems",
+                "Human approval before anything is written back"
+              ]
+            }
+          ]
+        },
+        "cloud": {
+          "title": "Data and AI on your cloud",
+          "foundation": {
+            "title": "Data foundation",
+            "text": "Cleaned, linked and governed data. Azure, Microsoft Fabric, Databricks, Snowflake, AWS or Google Cloud."
+          },
+          "ai": {
+            "title": "AI across the operation",
+            "items": [
+              "Predict: deviations, failures, prices",
+              "Optimize: furnaces, setpoints, blends",
+              "See: defects and cracks from images",
+              "Read: drawings, certificates, invoices",
+              "Act: agents that draft and route work",
+              "Answer: with the source shown"
+            ]
+          }
+        },
+        "results": {
+          "title": "Where results land",
+          "groups": [
+            {
+              "title": "In your systems",
+              "items": [
+                "Alerts in the DCS or historian",
+                "Work orders in CMMS or EAM",
+                "Holds and records in MES and QMS",
+                "Requisitions and orders in ERP"
+              ]
+            },
+            {
+              "title": "With your people",
+              "items": [
+                "Operator screens",
+                "Dashboards in Power BI",
+                "Alerts in Teams, email or mobile"
+              ]
+            }
+          ]
+        },
+        "securityStrong": "Security and governance across every layer.",
+        "security": "Single sign-on, role-based access and audit trails. Read-only access to control systems. Your data stays in your environment."
+      },
+      "storiesLink": "See our case studies"
+    }
   },
   {
     "slug": "energy",
@@ -367,7 +592,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
       }
     ],
     "cta": {
-      "heading": "Tell us which forecast your team trusts the least.",
+      "heading": "Tell us which decision you want to improve.",
       "button": "Book a working session"
     },
     "title": "AI for Retail: Demand, Inventory, Pricing and Customer | Soothsayer Analytics",
@@ -497,7 +722,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
       },
       "systems": {
         "heading": "Works with the systems you already run.",
-        "intro": "If it holds data, we connect to it. AI works on your data where it already lives, and results go back into the tools your people use every day.",
+        "intro": "AI works on your data where it already lives, and results go back into the tools your people use every day.",
         "sources": {
           "title": "Your systems",
           "groups": [
@@ -507,7 +732,7 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
                 "POS and payments",
                 "E-commerce and marketplaces",
                 "Store operations and labor",
-                "Loyalty and CRM"
+                "Loyalty, CRM and customer service"
               ]
             },
             {
@@ -596,86 +821,6 @@ export const INDUSTRY_COPY: readonly IndustryCopy[] = [
         },
         "securityStrong": "Security and governance across every layer.",
         "security": "Single sign-on, role-based access and audit trails. Customer data handled under your privacy rules. Your data stays in your environment."
-      },
-      "directory": {
-        "heading": "If it holds data, we connect to it.",
-        "intro": "New or decades old, cloud or on premises. Names in brackets are earlier names of the same systems.",
-        "cards": [
-          {
-            "title": "POS and commerce",
-            "items": [
-              "Oracle Retail Xstore (MICROS), NCR Voyix (NCR), Toshiba, LS Retail",
-              "Shopify, Salesforce Commerce Cloud (Demandware), Adobe Commerce (Magento), SAP Commerce (Hybris), BigCommerce",
-              "Amazon and marketplace seller feeds"
-            ]
-          },
-          {
-            "title": "Merchandising and ERP",
-            "items": [
-              "Oracle Retail Merchandising (RMS), SAP S/4HANA for Retail (IS-Retail)",
-              "Blue Yonder (JDA) and JDA MMS on IBM i, Aptos, JESTA",
-              "Microsoft Dynamics 365 Commerce (Dynamics AX for Retail), NetSuite, Infor"
-            ]
-          },
-          {
-            "title": "Planning, pricing and replenishment",
-            "items": [
-              "Blue Yonder (JDA), RELEX, o9, Oracle Retail RDF, SAP F&R",
-              "Revionics, PROS, Oracle Retail Price Management",
-              "Spreadsheets and homegrown planning tools"
-            ]
-          },
-          {
-            "title": "Warehouse and order management",
-            "items": [
-              "Manhattan Active, Blue Yonder WMS, SAP EWM, Körber (HighJump)",
-              "IBM Sterling Order Management, Fluent Commerce"
-            ]
-          },
-          {
-            "title": "Customer, loyalty and service",
-            "items": [
-              "Salesforce Marketing and Service Cloud, Adobe Experience Cloud",
-              "Braze, Klaviyo, loyalty platforms",
-              "Zendesk, Gorgias, contact center platforms"
-            ]
-          },
-          {
-            "title": "Store operations and labor",
-            "items": [
-              "UKG (Kronos), Legion, Zebra Reflexis",
-              "Store task and audit apps"
-            ]
-          },
-          {
-            "title": "Product data and vendors",
-            "items": [
-              "Akeneo, Salsify, Syndigo, Stibo STEP",
-              "SPS Commerce, TrueCommerce",
-              "EDI 850, 856, 810 and 852",
-              "Nielsen and Circana (IRI) data"
-            ]
-          },
-          {
-            "title": "Documents",
-            "items": [
-              "SharePoint, OneDrive and network file shares",
-              "Hyland OnBase, OpenText, Documentum, DocuWare, Laserfiche",
-              "Email inboxes, scanned paper and PDFs"
-            ]
-          },
-          {
-            "title": "Data, cloud and reporting",
-            "items": [
-              "Microsoft Azure, Microsoft Fabric, AWS, Google Cloud",
-              "Databricks, Snowflake, SQL Server, Oracle Database, IBM Db2, Teradata",
-              "Power BI, Tableau, Qlik, Excel",
-              "Google BigQuery, Looker"
-            ]
-          }
-        ],
-        "after": "Not on the list? If it has an API, a database, a file export or an inbox, we can work with it.",
-        "small": "Product names are trademarks of their owners and are shown as examples of systems we connect to."
       },
       "storiesLink": "See all case studies"
     }

@@ -10,7 +10,8 @@
     "snapshot": "node scripts/snapshot.ts",
     "migrate": "node --env-file-if-exists=.env.local scripts/migrate.ts",
     "extract:pages": "node scripts/extract-pages.ts",
-    "verify": "node scripts/verify.ts"
+    "verify": "node scripts/verify.ts",
+    "test:decoys": "node scripts/test-decoys.ts"
   },
   "dependencies": {
     "@sanity/client": "^8.17.0",
